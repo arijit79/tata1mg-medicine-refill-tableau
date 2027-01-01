@@ -1,0 +1,2941 @@
+record_id,date,therapy_area,patient_segment,order_value_inr,days_late_refill,refilled_on_time,rating
+1,2025-01-01,Thyroid Care,New Patient,7233.16,64.44,0,3.0
+2,2025-01-01,Vitamins,Caregiver Order,5855.17,29.79,1,4.6
+3,2025-01-01,Asthma Care,Caregiver Order,5411.35,24.89,1,3.6
+4,2025-01-01,Vitamins,Caregiver Order,8361.5,47.35,1,4.8
+5,2025-01-01,Heart Care,Caregiver Order,2638.82,17.28,1,4.0
+6,2025-01-01,Thyroid Care,New Patient,6463.8,25.35,1,4.6
+7,2025-01-01,Skin Care,Senior Citizen,5918.14,31.37,1,3.1
+8,2025-01-01,Vitamins,Caregiver Order,7799.23,22.35,0,5.0
+9,2025-01-01,Thyroid Care,Senior Citizen,5088.34,33.89,0,3.1
+10,2025-01-02,Skin Care,Senior Citizen,5413.19,32.77,0,5.0
+11,2025-01-02,Asthma Care,Caregiver Order,3495.31,47.5,1,4.0
+12,2025-01-02,Thyroid Care,Caregiver Order,5364.66,24.98,1,4.7
+13,2025-01-02,Skin Care,New Patient,4175.79,32.28,0,3.9
+14,2025-01-02,Thyroid Care,New Patient,2468.41,21.62,1,5.0
+15,2025-01-03,Skin Care,Caregiver Order,9053.26,38.47,1,3.6
+16,2025-01-03,Diabetes Care,New Patient,3264.97,12.58,1,4.0
+17,2025-01-03,Diabetes Care,Caregiver Order,2023.48,34.98,1,4.6
+18,2025-01-03,Diabetes Care,Chronic Care,3735.39,32.15,1,3.6
+19,2025-01-03,Diabetes Care,Senior Citizen,1875.75,32.62,0,3.8
+20,2025-01-03,Diabetes Care,New Patient,3183.39,27.2,0,3.9
+21,2025-01-03,Heart Care,New Patient,5414.33,42.32,1,3.5
+22,2025-01-03,Diabetes Care,Caregiver Order,4596.66,25.28,1,4.0
+23,2025-01-03,Diabetes Care,Senior Citizen,4801.06,20.42,0,4.1
+24,2025-01-03,Skin Care,Caregiver Order,7901.76,29.9,1,3.0
+25,2025-01-03,Thyroid Care,Caregiver Order,2809.47,19.85,1,3.6
+26,2025-01-03,Skin Care,Caregiver Order,5011.12,39.37,1,4.1
+27,2025-01-04,Thyroid Care,Chronic Care,3357.63,36.94,1,4.2
+28,2025-01-04,Skin Care,Senior Citizen,10191.75,41.99,0,4.2
+29,2025-01-04,Diabetes Care,Senior Citizen,2139.95,22.16,0,3.0
+30,2025-01-04,Skin Care,Caregiver Order,10348.85,39.86,0,4.2
+31,2025-01-04,Asthma Care,Senior Citizen,8570.31,23.97,1,3.9
+32,2025-01-04,Diabetes Care,Chronic Care,2345.87,30.6,1,4.3
+33,2025-01-04,Vitamins,New Patient,8382.35,35.36,0,4.1
+34,2025-01-04,Diabetes Care,Caregiver Order,4738.29,37.39,0,3.9
+35,2025-01-04,Diabetes Care,Caregiver Order,3203.84,11.78,1,4.5
+36,2025-01-05,Skin Care,Chronic Care,6568.36,44.78,1,3.9
+37,2025-01-05,Diabetes Care,Senior Citizen,2664.9,7.63,0,3.4
+38,2025-01-05,Diabetes Care,New Patient,1380.16,22.78,1,3.7
+39,2025-01-05,Asthma Care,Chronic Care,4842.41,33.99,0,2.9
+40,2025-01-05,Diabetes Care,Caregiver Order,2508.41,22.73,0,3.4
+41,2025-01-05,Vitamins,Chronic Care,1132.53,37.02,1,3.9
+42,2025-01-05,Vitamins,Senior Citizen,9310.0,36.43,0,2.8
+43,2025-01-05,Thyroid Care,New Patient,4305.25,38.45,1,2.8
+44,2025-01-05,Heart Care,New Patient,3726.86,14.04,0,4.0
+45,2025-01-05,Diabetes Care,Caregiver Order,2485.27,29.83,1,4.1
+46,2025-01-06,Diabetes Care,New Patient,2893.02,33.59,1,4.1
+47,2025-01-06,Heart Care,Caregiver Order,3165.51,41.96,0,3.6
+48,2025-01-06,Heart Care,Senior Citizen,6090.82,37.52,1,4.3
+49,2025-01-06,Diabetes Care,Senior Citizen,4931.46,19.99,1,4.8
+50,2025-01-06,Vitamins,New Patient,6443.21,30.18,1,4.7
+51,2025-01-06,Vitamins,New Patient,9306.15,30.12,1,4.9
+52,2025-01-06,Thyroid Care,Caregiver Order,2758.14,9.78,0,4.2
+53,2025-01-07,Thyroid Care,Caregiver Order,4584.1,43.63,1,3.8
+54,2025-01-07,Diabetes Care,New Patient,1955.6,32.02,0,4.0
+55,2025-01-07,Heart Care,Senior Citizen,3125.36,27.31,0,4.0
+56,2025-01-07,Diabetes Care,New Patient,3796.38,7.94,1,4.6
+57,2025-01-07,Vitamins,Chronic Care,6555.01,38.51,1,4.8
+58,2025-01-07,Heart Care,Senior Citizen,4757.37,30.76,1,3.3
+59,2025-01-07,Thyroid Care,New Patient,5587.34,16.45,0,3.2
+60,2025-01-08,Heart Care,Senior Citizen,4133.82,33.07,0,4.6
+61,2025-01-08,Skin Care,New Patient,4016.56,29.68,0,4.0
+62,2025-01-08,Heart Care,New Patient,1286.52,40.83,0,4.0
+63,2025-01-08,Thyroid Care,New Patient,1833.94,32.51,0,3.4
+64,2025-01-08,Diabetes Care,New Patient,3836.01,11.62,1,4.2
+65,2025-01-08,Diabetes Care,Senior Citizen,3169.35,27.81,1,3.4
+66,2025-01-08,Heart Care,Chronic Care,4931.26,49.29,0,3.7
+67,2025-01-08,Asthma Care,Caregiver Order,2235.94,45.41,1,5.0
+68,2025-01-08,Vitamins,Caregiver Order,7972.14,39.6,1,3.9
+69,2025-01-09,Asthma Care,Senior Citizen,9535.11,32.3,1,3.6
+70,2025-01-09,Diabetes Care,Caregiver Order,2388.87,32.14,0,4.0
+71,2025-01-09,Heart Care,Caregiver Order,4340.62,16.89,0,3.4
+72,2025-01-09,Thyroid Care,Chronic Care,2574.7,25.41,1,4.5
+73,2025-01-09,Diabetes Care,Senior Citizen,3746.86,25.39,0,4.5
+74,2025-01-09,Thyroid Care,Caregiver Order,4979.87,41.79,0,3.4
+75,2025-01-09,Thyroid Care,Senior Citizen,6505.32,42.92,0,3.6
+76,2025-01-09,Thyroid Care,Senior Citizen,2498.39,24.84,0,4.6
+77,2025-01-09,Heart Care,Caregiver Order,7643.88,8.19,0,5.0
+78,2025-01-09,Thyroid Care,New Patient,4771.15,4.92,0,4.0
+79,2025-01-10,Skin Care,New Patient,8430.64,49.85,1,3.9
+80,2025-01-10,Heart Care,Caregiver Order,5524.07,34.68,0,1.9
+81,2025-01-10,Diabetes Care,Caregiver Order,4157.48,25.88,0,3.3
+82,2025-01-10,Thyroid Care,Caregiver Order,5636.55,29.31,1,4.3
+83,2025-01-10,Diabetes Care,Chronic Care,4008.62,26.21,1,5.0
+84,2025-01-10,Asthma Care,Chronic Care,7269.06,45.13,0,4.7
+85,2025-01-10,Diabetes Care,New Patient,4340.33,25.96,1,3.9
+86,2025-01-10,Diabetes Care,Chronic Care,3008.95,0.0,0,4.6
+87,2025-01-10,Thyroid Care,Chronic Care,6641.66,29.25,1,4.0
+88,2025-01-11,Diabetes Care,Senior Citizen,3554.42,34.92,0,3.4
+89,2025-01-11,Heart Care,Chronic Care,4843.86,48.48,1,3.8
+90,2025-01-11,Thyroid Care,Caregiver Order,5760.25,29.74,0,3.4
+91,2025-01-11,Heart Care,Caregiver Order,5062.82,19.35,1,3.6
+92,2025-01-11,Diabetes Care,Chronic Care,4345.92,7.87,0,4.2
+93,2025-01-12,Skin Care,New Patient,5444.95,28.32,0,3.5
+94,2025-01-12,Heart Care,Chronic Care,106.37,32.05,0,4.5
+95,2025-01-12,Vitamins,Caregiver Order,9330.72,31.41,1,4.4
+96,2025-01-12,Skin Care,Chronic Care,3824.77,13.61,0,3.3
+97,2025-01-12,Thyroid Care,New Patient,3426.34,27.86,0,4.6
+98,2025-01-12,Vitamins,Caregiver Order,5583.19,34.35,0,3.2
+99,2025-01-12,Vitamins,New Patient,9622.97,47.37,1,4.8
+100,2025-01-12,Thyroid Care,Senior Citizen,4272.07,39.71,0,4.9
+101,2025-01-12,Heart Care,Chronic Care,6099.43,51.6,1,5.0
+102,2025-01-13,Diabetes Care,Senior Citizen,1929.4,28.74,0,2.2
+103,2025-01-13,Asthma Care,New Patient,2554.82,39.93,1,3.4
+104,2025-01-13,Asthma Care,New Patient,5576.05,29.26,0,3.0
+105,2025-01-13,Heart Care,Senior Citizen,2922.71,29.53,1,4.1
+106,2025-01-13,Vitamins,Caregiver Order,7748.33,27.55,0,4.6
+107,2025-01-13,Thyroid Care,Caregiver Order,7560.36,30.49,1,5.0
+108,2025-01-14,Heart Care,Chronic Care,4523.31,22.58,1,4.2
+109,2025-01-14,Diabetes Care,Chronic Care,4180.86,23.5,0,4.8
+110,2025-01-14,Diabetes Care,New Patient,4202.4,12.71,0,3.7
+111,2025-01-14,Thyroid Care,Chronic Care,6452.31,18.86,1,4.5
+112,2025-01-14,Skin Care,Chronic Care,6260.38,39.66,0,4.5
+113,2025-01-14,Diabetes Care,Senior Citizen,2159.58,16.88,0,4.8
+114,2025-01-14,Thyroid Care,Chronic Care,3005.72,37.33,0,3.0
+115,2025-01-14,Thyroid Care,Chronic Care,7255.33,12.52,1,4.0
+116,2025-01-14,Skin Care,Caregiver Order,5217.83,19.77,1,3.8
+117,2025-01-15,Diabetes Care,New Patient,2158.43,12.76,1,3.5
+118,2025-01-15,Heart Care,Chronic Care,5024.52,11.44,1,3.5
+119,2025-01-15,Diabetes Care,New Patient,1382.54,24.81,0,3.5
+120,2025-01-15,Vitamins,Caregiver Order,8449.54,40.01,0,4.9
+121,2025-01-15,Diabetes Care,Senior Citizen,4654.25,29.46,0,4.4
+122,2025-01-16,Vitamins,Chronic Care,6592.61,48.06,1,5.0
+123,2025-01-16,Vitamins,Senior Citizen,114.65,0.0,1,5.0
+124,2025-01-16,Vitamins,Caregiver Order,10180.33,37.76,0,3.6
+125,2025-01-16,Diabetes Care,Caregiver Order,3958.43,23.75,0,4.3
+126,2025-01-16,Asthma Care,New Patient,9080.06,36.3,0,3.5
+127,2025-01-16,Skin Care,New Patient,10348.85,46.75,1,4.0
+128,2025-01-16,Vitamins,New Patient,8448.02,33.23,1,4.5
+129,2025-01-16,Vitamins,Chronic Care,6032.09,38.52,1,4.6
+130,2025-01-17,Diabetes Care,Senior Citizen,2865.27,21.48,1,3.7
+131,2025-01-17,Vitamins,Chronic Care,8273.51,34.35,0,3.4
+132,2025-01-17,Vitamins,Chronic Care,3752.67,35.83,0,4.2
+133,2025-01-17,Vitamins,Chronic Care,2815.72,29.7,1,4.6
+134,2025-01-17,Vitamins,Senior Citizen,7360.92,58.15,0,4.0
+135,2025-01-17,Skin Care,New Patient,5737.4,45.45,1,2.7
+136,2025-01-17,Thyroid Care,Chronic Care,5181.07,15.77,1,4.6
+137,2025-01-18,Skin Care,Caregiver Order,4434.16,21.45,1,4.2
+138,2025-01-18,Skin Care,New Patient,3835.59,12.82,0,3.7
+139,2025-01-18,Skin Care,Senior Citizen,8926.02,32.27,1,5.0
+140,2025-01-18,Thyroid Care,Senior Citizen,3755.29,20.79,0,4.3
+141,2025-01-18,Vitamins,Chronic Care,8915.56,29.11,0,4.2
+142,2025-01-18,Diabetes Care,New Patient,2883.67,6.47,1,4.6
+143,2025-01-18,Skin Care,New Patient,5581.8,50.56,1,4.8
+144,2025-01-18,Asthma Care,Caregiver Order,5177.27,0.0,0,3.3
+145,2025-01-18,Heart Care,Caregiver Order,4760.3,13.14,0,3.5
+146,2025-01-18,Diabetes Care,Caregiver Order,3022.63,30.35,0,3.0
+147,2025-01-18,Diabetes Care,Senior Citizen,2255.88,37.29,1,3.5
+148,2025-01-18,Diabetes Care,Senior Citizen,3667.92,58.31,1,3.4
+149,2025-01-19,Asthma Care,Senior Citizen,8795.07,9.46,0,4.1
+150,2025-01-19,Skin Care,Senior Citizen,9341.87,33.86,1,4.2
+151,2025-01-19,Diabetes Care,Chronic Care,3810.19,35.76,1,4.8
+152,2025-01-19,Vitamins,New Patient,7785.34,38.1,0,5.0
+153,2025-01-19,Vitamins,New Patient,10348.85,50.54,1,4.0
+154,2025-01-19,Thyroid Care,Senior Citizen,5656.07,38.12,1,4.2
+155,2025-01-19,Heart Care,Chronic Care,3774.89,21.27,0,4.0
+156,2025-01-19,Thyroid Care,New Patient,4880.68,41.08,1,4.1
+157,2025-01-19,Skin Care,Senior Citizen,10272.26,52.73,1,3.9
+158,2025-01-20,Vitamins,New Patient,8289.7,13.31,0,3.7
+159,2025-01-20,Skin Care,Caregiver Order,9171.62,50.7,1,4.3
+160,2025-01-20,Heart Care,Senior Citizen,5621.73,30.12,0,4.7
+161,2025-01-20,Thyroid Care,Senior Citizen,5069.24,35.43,0,2.6
+162,2025-01-20,Diabetes Care,New Patient,5547.2,41.91,0,3.7
+163,2025-01-20,Heart Care,New Patient,3896.59,27.14,0,3.8
+164,2025-01-20,Heart Care,Caregiver Order,4752.35,32.52,1,2.3
+165,2025-01-20,Thyroid Care,Chronic Care,3250.25,12.8,0,3.2
+166,2025-01-21,Skin Care,Caregiver Order,2161.15,31.96,1,3.8
+167,2025-01-21,Asthma Care,New Patient,8668.27,40.27,0,3.7
+168,2025-01-21,Vitamins,New Patient,7422.85,28.89,0,5.0
+169,2025-01-21,Asthma Care,Chronic Care,2220.74,28.89,0,3.7
+170,2025-01-21,Skin Care,New Patient,6408.85,33.67,0,3.5
+171,2025-01-21,Vitamins,New Patient,3975.82,0.0,0,4.1
+172,2025-01-21,Heart Care,Chronic Care,4312.42,38.04,1,4.3
+173,2025-01-21,Diabetes Care,Caregiver Order,928.71,18.33,0,4.7
+174,2025-01-22,Skin Care,New Patient,10348.85,32.4,1,4.0
+175,2025-01-22,Vitamins,Caregiver Order,10348.85,32.82,1,5.0
+176,2025-01-22,Diabetes Care,Senior Citizen,3560.02,23.53,0,3.4
+177,2025-01-22,Vitamins,Chronic Care,5167.22,27.81,0,3.7
+178,2025-01-22,Skin Care,Chronic Care,3825.17,26.22,0,3.0
+179,2025-01-22,Heart Care,Chronic Care,2619.0,22.06,0,3.9
+180,2025-01-22,Asthma Care,New Patient,5934.8,49.51,1,4.4
+181,2025-01-23,Vitamins,Caregiver Order,6246.05,15.43,0,3.8
+182,2025-01-23,Asthma Care,New Patient,6166.7,33.47,0,4.4
+183,2025-01-23,Asthma Care,New Patient,5394.74,48.7,1,4.8
+184,2025-01-23,Thyroid Care,New Patient,4298.29,43.0,1,3.8
+185,2025-01-23,Heart Care,Senior Citizen,3192.84,8.08,0,3.5
+186,2025-01-23,Thyroid Care,Chronic Care,5668.97,32.63,1,3.4
+187,2025-01-23,Asthma Care,Caregiver Order,8112.06,30.62,0,2.9
+188,2025-01-23,Skin Care,Senior Citizen,2477.47,23.66,1,4.4
+189,2025-01-24,Diabetes Care,New Patient,3221.55,36.45,1,4.1
+190,2025-01-24,Skin Care,New Patient,6898.23,38.0,0,3.3
+191,2025-01-24,Thyroid Care,Caregiver Order,3633.33,24.83,1,5.0
+192,2025-01-24,Heart Care,Chronic Care,8314.6,30.92,1,4.7
+193,2025-01-24,Diabetes Care,Senior Citizen,6352.23,32.13,0,3.6
+194,2025-01-24,Asthma Care,Senior Citizen,5826.56,31.79,1,3.0
+195,2025-01-24,Heart Care,Caregiver Order,5231.14,49.59,0,4.4
+196,2025-01-24,Skin Care,Chronic Care,7145.1,28.97,0,4.5
+197,2025-01-24,Asthma Care,New Patient,5322.71,48.51,1,4.1
+198,2025-01-24,Vitamins,Chronic Care,5568.4,22.7,1,3.5
+199,2025-01-24,Diabetes Care,Senior Citizen,3853.76,27.1,1,4.2
+200,2025-01-24,Skin Care,Senior Citizen,5858.96,62.49,1,4.0
+201,2025-01-24,Thyroid Care,Caregiver Order,4065.44,25.24,1,5.0
+202,2025-01-25,Diabetes Care,Chronic Care,4311.25,18.02,0,4.0
+203,2025-01-25,Heart Care,Senior Citizen,4057.15,37.23,0,3.4
+204,2025-01-25,Heart Care,Senior Citizen,4027.22,6.26,0,3.5
+205,2025-01-25,Diabetes Care,Senior Citizen,3991.27,4.45,1,4.0
+206,2025-01-25,Skin Care,Chronic Care,4670.8,36.3,0,3.7
+207,2025-01-25,Skin Care,Senior Citizen,6103.98,45.05,1,4.3
+208,2025-01-25,Asthma Care,Caregiver Order,5316.5,34.64,1,5.0
+209,2025-01-25,Vitamins,New Patient,10348.85,48.98,1,3.3
+210,2025-01-26,Diabetes Care,New Patient,3316.76,1.87,1,5.0
+211,2025-01-26,Asthma Care,New Patient,6387.24,51.45,1,3.5
+212,2025-01-26,Diabetes Care,Chronic Care,6071.07,23.23,0,4.5
+213,2025-01-26,Asthma Care,Caregiver Order,6861.37,28.57,1,3.8
+214,2025-01-26,Diabetes Care,Caregiver Order,2357.33,3.42,1,3.7
+215,2025-01-26,Asthma Care,Chronic Care,4678.58,21.04,0,3.6
+216,2025-01-27,Diabetes Care,Senior Citizen,3334.55,7.6,0,4.9
+217,2025-01-27,Thyroid Care,Chronic Care,5507.64,10.82,0,3.6
+218,2025-01-27,Heart Care,Senior Citizen,2020.74,40.46,0,3.1
+219,2025-01-27,Thyroid Care,New Patient,3936.17,27.24,0,3.7
+220,2025-01-27,Asthma Care,Chronic Care,6233.06,31.55,0,3.9
+221,2025-01-27,Skin Care,Senior Citizen,3457.22,21.84,0,4.3
+222,2025-01-27,Heart Care,Chronic Care,4241.11,9.58,1,3.4
+223,2025-01-28,Asthma Care,Caregiver Order,4548.68,34.36,0,3.2
+224,2025-01-28,Asthma Care,Senior Citizen,5261.16,23.12,1,3.5
+225,2025-01-28,Diabetes Care,New Patient,3925.33,47.19,1,4.9
+226,2025-01-28,Skin Care,New Patient,1874.83,38.71,1,4.3
+227,2025-01-28,Diabetes Care,Caregiver Order,4382.72,18.4,0,4.3
+228,2025-01-29,Thyroid Care,New Patient,5378.54,34.38,0,3.1
+229,2025-01-29,Vitamins,New Patient,4892.5,20.99,0,3.2
+230,2025-01-29,Heart Care,Senior Citizen,5193.79,10.02,0,4.3
+231,2025-01-29,Thyroid Care,Senior Citizen,2411.69,34.28,0,3.1
+232,2025-01-29,Skin Care,Chronic Care,7677.69,39.14,0,3.7
+233,2025-01-29,Heart Care,New Patient,4524.64,33.82,1,3.9
+234,2025-01-30,Heart Care,Chronic Care,6596.63,10.74,1,4.4
+235,2025-01-30,Thyroid Care,Caregiver Order,8565.69,25.81,0,4.4
+236,2025-01-30,Thyroid Care,Caregiver Order,2838.02,17.27,1,4.0
+237,2025-01-30,Diabetes Care,Caregiver Order,4722.36,36.49,1,5.0
+238,2025-01-30,Thyroid Care,New Patient,5507.58,47.39,0,3.0
+239,2025-01-30,Heart Care,Chronic Care,3006.27,21.55,1,4.6
+240,2025-01-30,Asthma Care,Caregiver Order,4567.72,20.81,0,4.9
+241,2025-01-30,Diabetes Care,Senior Citizen,1314.41,33.43,1,4.7
+242,2025-01-30,Vitamins,Chronic Care,6838.39,41.19,1,3.5
+243,2025-01-30,Skin Care,Caregiver Order,7647.83,33.69,0,2.7
+244,2025-01-30,Vitamins,Chronic Care,5177.77,17.45,1,4.8
+245,2025-01-30,Vitamins,Chronic Care,10348.85,32.3,1,4.6
+246,2025-01-31,Thyroid Care,Caregiver Order,5792.97,47.92,0,4.1
+247,2025-01-31,Asthma Care,Senior Citizen,9577.95,66.0,1,4.0
+248,2025-01-31,Thyroid Care,New Patient,3826.73,10.23,1,4.8
+249,2025-01-31,Thyroid Care,Senior Citizen,2915.95,23.55,1,3.7
+250,2025-01-31,Vitamins,Caregiver Order,7877.56,30.03,1,4.4
+251,2025-01-31,Diabetes Care,Senior Citizen,3808.92,42.74,1,4.9
+252,2025-01-31,Vitamins,Senior Citizen,8099.5,40.03,1,4.8
+253,2025-01-31,Thyroid Care,New Patient,4517.74,19.55,1,4.0
+254,2025-01-31,Diabetes Care,Caregiver Order,3662.79,27.19,0,3.3
+255,2025-01-31,Vitamins,Senior Citizen,5706.98,27.57,1,4.2
+256,2025-01-31,Heart Care,Caregiver Order,3573.33,42.77,0,4.2
+257,2025-02-01,Thyroid Care,Chronic Care,4213.6,34.22,1,4.4
+258,2025-02-01,Diabetes Care,Senior Citizen,4162.02,19.95,0,3.1
+259,2025-02-01,Diabetes Care,Caregiver Order,1864.49,13.49,1,4.0
+260,2025-02-01,Asthma Care,Senior Citizen,6123.23,39.9,1,5.0
+261,2025-02-01,Vitamins,New Patient,1707.92,11.73,1,3.4
+262,2025-02-02,Heart Care,New Patient,2409.07,38.52,0,4.9
+263,2025-02-02,Skin Care,Senior Citizen,2488.0,16.02,1,5.0
+264,2025-02-02,Thyroid Care,Chronic Care,5211.38,16.95,1,4.4
+265,2025-02-02,Diabetes Care,New Patient,3882.13,28.57,0,4.0
+266,2025-02-02,Vitamins,Senior Citizen,6170.33,36.82,1,4.5
+267,2025-02-02,Vitamins,New Patient,9095.41,49.69,1,5.0
+268,2025-02-03,Heart Care,Caregiver Order,6464.43,24.15,0,3.9
+269,2025-02-03,Diabetes Care,Senior Citizen,2694.07,0.0,1,3.9
+270,2025-02-03,Asthma Care,Chronic Care,5568.44,32.99,1,3.8
+271,2025-02-03,Asthma Care,Caregiver Order,7125.18,25.4,0,4.1
+272,2025-02-03,Asthma Care,New Patient,6029.93,26.84,1,3.1
+273,2025-02-03,Diabetes Care,Chronic Care,4401.31,15.66,1,3.3
+274,2025-02-03,Asthma Care,New Patient,2790.25,37.59,1,4.6
+275,2025-02-03,Skin Care,Caregiver Order,3869.36,18.84,1,4.5
+276,2025-02-04,Diabetes Care,Caregiver Order,6038.51,25.03,0,4.1
+277,2025-02-04,Diabetes Care,New Patient,6124.4,53.4,1,3.8
+278,2025-02-04,Heart Care,New Patient,748.01,28.69,1,3.9
+279,2025-02-04,Skin Care,New Patient,5280.55,33.77,0,4.6
+280,2025-02-04,Heart Care,New Patient,4687.67,32.11,0,2.9
+281,2025-02-04,Vitamins,New Patient,3864.41,17.92,1,3.5
+282,2025-02-04,Heart Care,Caregiver Order,4221.47,30.28,1,4.7
+283,2025-02-05,Diabetes Care,Caregiver Order,3945.95,23.0,1,3.6
+284,2025-02-05,Diabetes Care,Senior Citizen,2208.25,23.03,0,4.0
+285,2025-02-05,Skin Care,New Patient,4910.32,38.03,1,3.9
+286,2025-02-05,Diabetes Care,Chronic Care,6494.58,29.37,0,4.5
+287,2025-02-05,Diabetes Care,Caregiver Order,3858.33,28.53,1,4.4
+288,2025-02-06,Skin Care,Senior Citizen,8167.76,27.21,1,4.5
+289,2025-02-06,Thyroid Care,Senior Citizen,4114.54,11.16,1,4.2
+290,2025-02-06,Heart Care,Caregiver Order,6283.09,49.03,1,3.5
+291,2025-02-07,Thyroid Care,Caregiver Order,5839.38,42.65,1,4.3
+292,2025-02-07,Skin Care,Chronic Care,8498.03,46.96,1,4.3
+293,2025-02-07,Asthma Care,Chronic Care,7527.89,17.01,0,3.2
+294,2025-02-07,Heart Care,Chronic Care,2898.38,15.49,1,3.0
+295,2025-02-07,Thyroid Care,Chronic Care,3127.21,31.81,0,4.0
+296,2025-02-07,Diabetes Care,New Patient,3292.98,3.32,1,4.6
+297,2025-02-08,Thyroid Care,Senior Citizen,6137.64,38.64,0,4.0
+298,2025-02-08,Diabetes Care,New Patient,3086.28,25.75,1,3.8
+299,2025-02-08,Diabetes Care,Senior Citizen,3386.93,23.7,1,5.0
+300,2025-02-08,Thyroid Care,Chronic Care,1564.19,35.39,0,4.9
+301,2025-02-08,Thyroid Care,Caregiver Order,5501.88,60.61,0,4.3
+302,2025-02-08,Skin Care,Caregiver Order,4759.62,44.07,0,3.4
+303,2025-02-08,Skin Care,Chronic Care,8734.43,30.05,1,4.0
+304,2025-02-08,Diabetes Care,New Patient,1053.22,0.0,0,4.2
+305,2025-02-08,Vitamins,Senior Citizen,5905.28,13.31,1,2.6
+306,2025-02-09,Skin Care,New Patient,5312.35,2.5,1,3.4
+307,2025-02-09,Asthma Care,Chronic Care,5921.77,31.4,1,4.9
+308,2025-02-09,Skin Care,Caregiver Order,8647.87,55.02,0,4.5
+309,2025-02-09,Vitamins,New Patient,10348.85,42.63,1,4.2
+310,2025-02-09,Diabetes Care,Caregiver Order,4060.56,41.83,1,3.7
+311,2025-02-09,Thyroid Care,New Patient,5809.71,5.29,1,4.7
+312,2025-02-09,Diabetes Care,New Patient,3653.11,32.23,1,4.9
+313,2025-02-09,Diabetes Care,New Patient,2530.09,36.02,0,4.8
+314,2025-02-09,Diabetes Care,New Patient,5042.8,35.19,1,4.2
+315,2025-02-10,Asthma Care,Senior Citizen,6054.98,30.21,0,3.7
+316,2025-02-10,Thyroid Care,New Patient,5334.57,24.11,1,3.8
+317,2025-02-10,Diabetes Care,Senior Citizen,4967.57,14.26,1,4.0
+318,2025-02-10,Asthma Care,Senior Citizen,2331.72,18.55,1,3.5
+319,2025-02-10,Diabetes Care,Senior Citizen,1513.32,3.62,1,3.2
+320,2025-02-10,Vitamins,Chronic Care,10348.85,55.85,1,3.6
+321,2025-02-10,Diabetes Care,Senior Citizen,4208.42,28.29,1,4.8
+322,2025-02-10,Asthma Care,New Patient,4262.65,9.28,1,3.9
+323,2025-02-11,Asthma Care,Caregiver Order,3474.83,8.1,1,4.0
+324,2025-02-11,Diabetes Care,Senior Citizen,2633.01,5.97,0,3.5
+325,2025-02-11,Skin Care,Chronic Care,5113.83,9.63,1,3.8
+326,2025-02-11,Vitamins,Senior Citizen,9810.16,31.04,1,4.6
+327,2025-02-11,Diabetes Care,Chronic Care,54.45,10.74,1,4.5
+328,2025-02-11,Skin Care,Chronic Care,9542.44,41.17,1,3.9
+329,2025-02-11,Vitamins,Senior Citizen,7174.07,25.99,1,1.9
+330,2025-02-11,Diabetes Care,New Patient,1563.91,4.32,1,3.8
+331,2025-02-11,Skin Care,New Patient,8338.38,33.02,0,4.5
+332,2025-02-11,Heart Care,Chronic Care,3091.78,34.88,0,4.6
+333,2025-02-11,Asthma Care,Chronic Care,6447.68,9.84,1,4.3
+334,2025-02-11,Asthma Care,New Patient,7742.03,34.64,1,4.3
+335,2025-02-11,Vitamins,Caregiver Order,4141.49,5.48,0,2.9
+336,2025-02-12,Thyroid Care,Senior Citizen,2000.73,48.39,0,4.4
+337,2025-02-12,Asthma Care,New Patient,7489.11,27.83,0,4.4
+338,2025-02-12,Skin Care,Senior Citizen,10348.85,39.1,1,4.2
+339,2025-02-12,Heart Care,Senior Citizen,3483.29,14.3,1,3.8
+340,2025-02-12,Heart Care,Caregiver Order,3618.52,24.92,1,4.8
+341,2025-02-12,Vitamins,Senior Citizen,8316.57,18.89,1,4.1
+342,2025-02-12,Asthma Care,Chronic Care,7314.09,39.01,1,4.0
+343,2025-02-13,Thyroid Care,Chronic Care,4444.25,27.46,0,5.0
+344,2025-02-13,Thyroid Care,Senior Citizen,4508.65,20.67,1,3.6
+345,2025-02-13,Diabetes Care,Caregiver Order,2643.14,43.0,1,2.6
+346,2025-02-13,Thyroid Care,Caregiver Order,4914.57,37.97,0,2.7
+347,2025-02-13,Diabetes Care,Senior Citizen,2671.06,10.43,1,3.4
+348,2025-02-13,Diabetes Care,Chronic Care,2807.04,9.42,1,4.8
+349,2025-02-13,Asthma Care,New Patient,6493.27,57.4,0,2.1
+350,2025-02-13,Heart Care,Senior Citizen,1191.03,47.89,1,3.6
+351,2025-02-13,Vitamins,Chronic Care,10348.85,25.53,1,4.2
+352,2025-02-13,Diabetes Care,Senior Citizen,4079.09,15.02,0,5.0
+353,2025-02-13,Vitamins,Caregiver Order,3254.66,31.53,1,3.8
+354,2025-02-13,Asthma Care,Caregiver Order,4384.78,23.32,1,3.2
+355,2025-02-14,Thyroid Care,New Patient,2954.3,37.3,1,5.0
+356,2025-02-14,Skin Care,Caregiver Order,5778.87,20.12,1,4.4
+357,2025-02-14,Asthma Care,Caregiver Order,4417.63,14.37,0,4.3
+358,2025-02-14,Heart Care,Senior Citizen,3751.49,17.9,1,4.9
+359,2025-02-14,Diabetes Care,New Patient,3437.35,32.9,0,3.4
+360,2025-02-14,Diabetes Care,Senior Citizen,2540.06,38.61,0,4.4
+361,2025-02-15,Skin Care,Chronic Care,7075.29,36.51,1,5.0
+362,2025-02-15,Vitamins,Caregiver Order,3377.72,16.84,1,5.0
+363,2025-02-15,Asthma Care,Caregiver Order,2469.81,24.18,1,4.1
+364,2025-02-15,Skin Care,Senior Citizen,10283.49,31.99,1,4.7
+365,2025-02-15,Diabetes Care,Caregiver Order,5165.81,48.32,1,3.7
+366,2025-02-15,Heart Care,New Patient,5063.23,38.55,1,4.1
+367,2025-02-15,Skin Care,Senior Citizen,2928.84,38.11,1,4.2
+368,2025-02-15,Thyroid Care,Senior Citizen,4950.36,41.52,1,3.9
+369,2025-02-15,Skin Care,New Patient,10348.85,52.69,0,3.0
+370,2025-02-15,Diabetes Care,Chronic Care,4102.29,15.55,1,4.0
+371,2025-02-16,Thyroid Care,New Patient,6791.28,34.54,1,4.4
+372,2025-02-16,Asthma Care,Chronic Care,4704.58,52.76,1,4.1
+373,2025-02-16,Vitamins,Caregiver Order,6854.76,38.41,1,2.8
+374,2025-02-16,Asthma Care,New Patient,2145.25,32.81,1,3.5
+375,2025-02-16,Diabetes Care,Caregiver Order,5605.79,23.93,0,4.0
+376,2025-02-16,Asthma Care,Chronic Care,4718.84,35.76,1,4.5
+377,2025-02-16,Diabetes Care,Caregiver Order,5144.31,32.68,0,4.1
+378,2025-02-16,Thyroid Care,New Patient,5095.71,45.73,1,4.0
+379,2025-02-16,Asthma Care,New Patient,3809.97,12.45,1,4.3
+380,2025-02-16,Thyroid Care,New Patient,6740.77,48.72,1,4.0
+381,2025-02-16,Asthma Care,Caregiver Order,1072.45,26.66,1,4.9
+382,2025-02-16,Thyroid Care,Senior Citizen,7082.61,29.43,0,3.7
+383,2025-02-17,Vitamins,New Patient,10348.85,50.25,0,5.0
+384,2025-02-17,Diabetes Care,New Patient,4170.42,30.02,0,4.9
+385,2025-02-17,Thyroid Care,New Patient,4889.01,36.41,1,3.1
+386,2025-02-17,Heart Care,Senior Citizen,6062.96,28.8,1,4.5
+387,2025-02-17,Vitamins,Caregiver Order,7134.38,36.2,1,3.2
+388,2025-02-17,Diabetes Care,Senior Citizen,4955.31,52.93,1,3.6
+389,2025-02-17,Diabetes Care,New Patient,3253.83,22.54,1,4.9
+390,2025-02-18,Diabetes Care,Senior Citizen,3761.66,28.43,1,3.8
+391,2025-02-18,Thyroid Care,Caregiver Order,4496.18,39.42,1,4.0
+392,2025-02-18,Vitamins,Caregiver Order,10348.85,41.95,1,4.6
+393,2025-02-18,Diabetes Care,Chronic Care,2984.95,43.7,0,4.0
+394,2025-02-18,Diabetes Care,New Patient,4815.7,39.76,1,4.2
+395,2025-02-18,Asthma Care,Chronic Care,3476.37,36.7,1,5.0
+396,2025-02-18,Skin Care,Caregiver Order,1745.4,14.91,1,3.9
+397,2025-02-18,Thyroid Care,Caregiver Order,7208.53,22.64,1,4.0
+398,2025-02-19,Diabetes Care,Caregiver Order,3326.16,18.0,0,3.8
+399,2025-02-19,Vitamins,Senior Citizen,9615.33,61.98,1,3.8
+400,2025-02-19,Diabetes Care,Caregiver Order,1984.17,40.62,1,3.3
+401,2025-02-19,Thyroid Care,Senior Citizen,7252.44,25.08,1,4.5
+402,2025-02-19,Heart Care,Caregiver Order,5345.29,23.78,0,4.1
+403,2025-02-19,Skin Care,Senior Citizen,4061.77,31.42,1,3.3
+404,2025-02-19,Asthma Care,Caregiver Order,5317.28,28.54,1,4.1
+405,2025-02-19,Heart Care,Caregiver Order,4107.02,33.3,0,4.9
+406,2025-02-19,Vitamins,New Patient,10348.85,35.6,0,4.7
+407,2025-02-20,Diabetes Care,Senior Citizen,1725.74,31.26,0,4.4
+408,2025-02-20,Heart Care,Chronic Care,4187.58,21.63,1,5.0
+409,2025-02-20,Asthma Care,Caregiver Order,4754.4,53.84,1,4.7
+410,2025-02-20,Asthma Care,Caregiver Order,7696.51,54.25,1,3.4
+411,2025-02-20,Diabetes Care,Chronic Care,4774.73,35.55,0,2.9
+412,2025-02-20,Diabetes Care,Senior Citizen,5088.78,39.6,1,2.8
+413,2025-02-20,Diabetes Care,Caregiver Order,4223.5,34.07,0,4.0
+414,2025-02-20,Diabetes Care,New Patient,5276.62,44.31,0,4.6
+415,2025-02-21,Heart Care,Chronic Care,5615.0,38.97,1,4.9
+416,2025-02-21,Heart Care,Caregiver Order,3147.68,17.35,0,4.5
+417,2025-02-21,Heart Care,Caregiver Order,5798.2,35.81,1,4.1
+418,2025-02-21,Thyroid Care,Caregiver Order,3222.42,15.19,1,4.8
+419,2025-02-21,Asthma Care,Senior Citizen,5919.65,17.67,0,4.7
+420,2025-02-21,Asthma Care,New Patient,4049.84,51.29,1,2.0
+421,2025-02-21,Skin Care,Senior Citizen,9743.97,41.92,0,4.5
+422,2025-02-21,Thyroid Care,Senior Citizen,9518.99,35.38,1,4.5
+423,2025-02-21,Diabetes Care,New Patient,2158.24,9.12,1,4.0
+424,2025-02-21,Heart Care,Senior Citizen,4255.96,29.98,1,3.8
+425,2025-02-21,Heart Care,Senior Citizen,4131.4,14.17,1,4.4
+426,2025-02-21,Thyroid Care,Chronic Care,5632.67,25.3,1,4.7
+427,2025-02-21,Vitamins,New Patient,9320.36,50.49,1,3.7
+428,2025-02-21,Thyroid Care,Caregiver Order,5111.23,36.72,0,4.1
+429,2025-02-22,Asthma Care,New Patient,2775.58,35.83,1,3.9
+430,2025-02-22,Diabetes Care,Caregiver Order,2928.46,17.11,1,4.5
+431,2025-02-22,Skin Care,Caregiver Order,1824.07,40.01,1,4.9
+432,2025-02-22,Diabetes Care,Senior Citizen,6577.53,46.27,1,4.0
+433,2025-02-22,Diabetes Care,Caregiver Order,2521.81,9.68,1,5.0
+434,2025-02-22,Asthma Care,Caregiver Order,6089.61,47.63,1,3.7
+435,2025-02-23,Thyroid Care,Senior Citizen,4807.15,26.91,1,5.0
+436,2025-02-23,Vitamins,Senior Citizen,5859.73,31.72,1,4.5
+437,2025-02-23,Diabetes Care,Chronic Care,5520.21,37.67,1,4.2
+438,2025-02-23,Heart Care,Caregiver Order,1039.89,9.08,0,3.7
+439,2025-02-23,Heart Care,Caregiver Order,3811.57,25.26,0,3.7
+440,2025-02-23,Diabetes Care,Senior Citizen,4130.53,5.8,1,4.0
+441,2025-02-23,Asthma Care,New Patient,5991.84,24.49,1,3.9
+442,2025-02-24,Asthma Care,New Patient,7689.91,34.73,0,3.3
+443,2025-02-24,Skin Care,Chronic Care,2839.72,32.7,0,3.6
+444,2025-02-24,Asthma Care,Caregiver Order,6373.57,31.71,0,3.8
+445,2025-02-24,Asthma Care,Chronic Care,2742.09,24.31,1,5.0
+446,2025-02-24,Asthma Care,Senior Citizen,3514.48,12.29,1,4.9
+447,2025-02-24,Asthma Care,Senior Citizen,9289.33,29.19,1,4.1
+448,2025-02-25,Asthma Care,Chronic Care,5003.44,39.78,1,4.6
+449,2025-02-25,Vitamins,Caregiver Order,9557.69,42.01,1,4.7
+450,2025-02-25,Diabetes Care,New Patient,4480.48,18.34,0,4.0
+451,2025-02-25,Asthma Care,Caregiver Order,7575.18,62.24,1,4.4
+452,2025-02-25,Diabetes Care,Senior Citizen,2416.16,33.0,0,3.2
+453,2025-02-25,Heart Care,Caregiver Order,4578.5,15.37,1,4.2
+454,2025-02-25,Heart Care,New Patient,3126.04,37.01,0,3.3
+455,2025-02-25,Skin Care,Caregiver Order,8754.96,56.13,1,4.5
+456,2025-02-25,Asthma Care,Caregiver Order,8961.26,24.98,1,4.6
+457,2025-02-25,Vitamins,Senior Citizen,8998.08,38.69,1,4.8
+458,2025-02-25,Skin Care,New Patient,9574.45,34.91,1,4.3
+459,2025-02-25,Heart Care,Chronic Care,1370.95,5.16,0,4.1
+460,2025-02-25,Thyroid Care,Caregiver Order,3028.68,22.3,1,3.9
+461,2025-02-25,Asthma Care,Chronic Care,5089.33,32.97,1,2.7
+462,2025-02-25,Diabetes Care,Caregiver Order,4273.13,3.09,1,3.7
+463,2025-02-26,Vitamins,Caregiver Order,9375.6,37.61,0,3.6
+464,2025-02-26,Asthma Care,New Patient,1844.99,13.55,1,3.8
+465,2025-02-26,Vitamins,Chronic Care,5833.17,29.18,1,3.6
+466,2025-02-26,Vitamins,Caregiver Order,4358.67,20.66,0,3.1
+467,2025-02-26,Asthma Care,Chronic Care,6915.58,28.62,1,5.0
+468,2025-02-26,Diabetes Care,Caregiver Order,2951.6,21.88,0,3.8
+469,2025-02-26,Vitamins,Caregiver Order,5295.2,45.96,1,4.0
+470,2025-02-27,Heart Care,Chronic Care,78.16,47.88,0,3.1
+471,2025-02-27,Asthma Care,Caregiver Order,7023.86,30.85,0,3.0
+472,2025-02-27,Diabetes Care,Senior Citizen,5497.43,13.63,0,3.7
+473,2025-02-27,Skin Care,New Patient,8637.62,42.11,0,2.9
+474,2025-02-27,Skin Care,New Patient,10348.85,42.37,0,4.3
+475,2025-02-27,Asthma Care,Senior Citizen,5336.72,38.54,1,4.2
+476,2025-02-27,Diabetes Care,Senior Citizen,3581.11,20.82,0,4.7
+477,2025-02-27,Diabetes Care,Senior Citizen,4508.71,13.53,0,3.6
+478,2025-02-27,Skin Care,Senior Citizen,10348.85,46.03,1,4.3
+479,2025-02-27,Asthma Care,Chronic Care,6779.87,23.96,0,3.3
+480,2025-02-27,Skin Care,New Patient,5004.25,26.95,1,3.7
+481,2025-02-28,Heart Care,Chronic Care,5801.6,52.17,1,4.6
+482,2025-02-28,Skin Care,Chronic Care,4962.74,15.19,1,5.0
+483,2025-02-28,Heart Care,Caregiver Order,2662.14,46.99,1,4.2
+484,2025-02-28,Diabetes Care,Chronic Care,2610.39,21.1,0,3.4
+485,2025-02-28,Heart Care,New Patient,2000.31,18.96,1,4.2
+486,2025-02-28,Diabetes Care,Senior Citizen,949.21,42.8,1,4.6
+487,2025-02-28,Thyroid Care,New Patient,4003.54,16.99,1,3.8
+488,2025-02-28,Asthma Care,Chronic Care,8189.65,47.91,1,5.0
+489,2025-02-28,Vitamins,Caregiver Order,10348.85,53.48,0,3.8
+490,2025-03-01,Vitamins,Caregiver Order,2946.29,0.0,1,4.0
+491,2025-03-01,Asthma Care,Senior Citizen,9348.58,34.82,0,2.7
+492,2025-03-01,Thyroid Care,New Patient,4491.69,45.26,1,3.9
+493,2025-03-01,Asthma Care,Caregiver Order,7339.61,37.89,0,3.2
+494,2025-03-01,Vitamins,Senior Citizen,10348.85,44.39,1,5.0
+495,2025-03-02,Vitamins,Senior Citizen,4028.74,26.95,1,4.3
+496,2025-03-02,Heart Care,Chronic Care,4209.9,12.44,1,4.2
+497,2025-03-02,Asthma Care,Caregiver Order,4558.18,24.31,1,4.0
+498,2025-03-02,Vitamins,New Patient,8029.46,48.76,1,3.3
+499,2025-03-02,Diabetes Care,Caregiver Order,2684.56,45.17,0,4.8
+500,2025-03-02,Heart Care,Senior Citizen,2690.23,2.34,1,3.5
+501,2025-03-02,Skin Care,Caregiver Order,1502.72,28.05,0,4.2
+502,2025-03-02,Vitamins,New Patient,8594.43,29.91,1,5.0
+503,2025-03-02,Diabetes Care,Senior Citizen,2295.03,22.51,0,4.6
+504,2025-03-03,Thyroid Care,New Patient,6036.16,50.22,1,5.0
+505,2025-03-03,Vitamins,Chronic Care,9406.74,36.18,1,4.4
+506,2025-03-03,Skin Care,Senior Citizen,10099.57,3.91,0,4.1
+507,2025-03-03,Heart Care,Senior Citizen,3754.01,29.27,1,4.1
+508,2025-03-03,Vitamins,Chronic Care,10348.85,48.69,0,3.9
+509,2025-03-03,Heart Care,Senior Citizen,7014.58,31.67,1,4.3
+510,2025-03-04,Asthma Care,Senior Citizen,6135.86,39.13,1,5.0
+511,2025-03-04,Heart Care,Caregiver Order,5553.71,13.07,1,3.6
+512,2025-03-04,Diabetes Care,Chronic Care,1989.48,22.51,1,3.5
+513,2025-03-04,Heart Care,Senior Citizen,5483.44,47.85,1,3.8
+514,2025-03-04,Thyroid Care,Caregiver Order,4693.18,8.85,1,4.0
+515,2025-03-04,Heart Care,Senior Citizen,4605.33,37.88,1,3.8
+516,2025-03-04,Skin Care,Caregiver Order,1959.71,17.89,0,4.3
+517,2025-03-04,Thyroid Care,New Patient,7040.5,18.77,0,4.2
+518,2025-03-04,Heart Care,Chronic Care,4696.86,26.5,0,3.0
+519,2025-03-04,Skin Care,New Patient,4891.37,42.59,1,4.5
+520,2025-03-04,Vitamins,Caregiver Order,10348.85,19.92,1,4.1
+521,2025-03-05,Asthma Care,Chronic Care,6596.68,22.66,1,3.6
+522,2025-03-05,Thyroid Care,Chronic Care,2920.3,32.54,1,3.0
+523,2025-03-05,Asthma Care,Caregiver Order,6633.11,30.03,0,4.8
+524,2025-03-05,Thyroid Care,Chronic Care,4200.78,0.18,1,3.4
+525,2025-03-05,Diabetes Care,Caregiver Order,4425.71,37.02,1,2.9
+526,2025-03-05,Thyroid Care,Chronic Care,459.56,0.0,0,3.9
+527,2025-03-06,Skin Care,Caregiver Order,8269.82,50.11,1,3.8
+528,2025-03-06,Thyroid Care,Caregiver Order,5631.83,46.32,1,4.8
+529,2025-03-06,Vitamins,Chronic Care,5790.23,36.32,0,4.8
+530,2025-03-06,Diabetes Care,New Patient,5384.68,29.09,0,3.9
+531,2025-03-06,Skin Care,Senior Citizen,7304.45,15.98,1,2.7
+532,2025-03-06,Thyroid Care,Caregiver Order,6274.23,22.69,0,3.7
+533,2025-03-06,Heart Care,Chronic Care,5221.73,33.94,1,4.6
+534,2025-03-06,Diabetes Care,Senior Citizen,2981.88,24.26,1,3.9
+535,2025-03-06,Heart Care,Chronic Care,336.06,14.17,0,3.6
+536,2025-03-06,Asthma Care,Senior Citizen,6183.56,36.29,1,4.2
+537,2025-03-07,Vitamins,Senior Citizen,8053.15,55.79,1,4.1
+538,2025-03-07,Skin Care,Senior Citizen,7244.88,4.28,0,4.3
+539,2025-03-07,Diabetes Care,Chronic Care,3276.41,27.43,1,4.3
+540,2025-03-07,Asthma Care,Chronic Care,6172.23,31.86,1,5.0
+541,2025-03-07,Thyroid Care,Senior Citizen,6873.78,31.8,1,4.4
+542,2025-03-07,Thyroid Care,New Patient,6813.11,16.86,1,3.0
+543,2025-03-07,Diabetes Care,New Patient,1968.98,25.86,0,4.0
+544,2025-03-07,Thyroid Care,Senior Citizen,4342.76,19.23,0,5.0
+545,2025-03-08,Thyroid Care,New Patient,4360.53,15.27,1,4.4
+546,2025-03-08,Thyroid Care,Senior Citizen,5588.42,24.96,0,4.3
+547,2025-03-08,Diabetes Care,New Patient,54.45,0.0,1,3.2
+548,2025-03-08,Heart Care,Caregiver Order,5706.24,29.29,1,3.3
+549,2025-03-08,Diabetes Care,Chronic Care,2278.29,46.92,1,2.6
+550,2025-03-08,Diabetes Care,New Patient,3967.19,32.92,0,3.6
+551,2025-03-09,Vitamins,Chronic Care,7162.58,26.76,1,4.2
+552,2025-03-09,Asthma Care,Senior Citizen,4701.52,21.83,0,4.0
+553,2025-03-09,Vitamins,New Patient,8492.16,34.76,1,3.1
+554,2025-03-09,Heart Care,Caregiver Order,4243.22,41.95,0,3.9
+555,2025-03-09,Heart Care,Senior Citizen,4784.13,43.2,1,4.6
+556,2025-03-09,Heart Care,New Patient,5063.92,8.24,1,4.2
+557,2025-03-09,Thyroid Care,New Patient,4445.03,18.44,1,4.4
+558,2025-03-09,Skin Care,Senior Citizen,9447.36,57.14,1,3.4
+559,2025-03-09,Asthma Care,Caregiver Order,54.45,29.18,1,3.9
+560,2025-03-10,Thyroid Care,Chronic Care,5767.63,28.87,1,5.0
+561,2025-03-10,Asthma Care,New Patient,6189.79,29.62,0,4.8
+562,2025-03-10,Vitamins,Chronic Care,7064.95,51.32,1,4.4
+563,2025-03-10,Vitamins,New Patient,9706.66,52.46,1,4.8
+564,2025-03-10,Heart Care,New Patient,3953.55,35.86,1,3.4
+565,2025-03-10,Asthma Care,Caregiver Order,6174.41,30.78,0,4.1
+566,2025-03-10,Skin Care,Chronic Care,10348.85,52.79,0,3.6
+567,2025-03-10,Thyroid Care,Chronic Care,5200.3,45.05,0,4.7
+568,2025-03-10,Skin Care,New Patient,5914.34,55.3,0,4.6
+569,2025-03-11,Thyroid Care,Chronic Care,4346.2,41.4,1,3.9
+570,2025-03-11,Vitamins,New Patient,4407.72,25.56,0,4.3
+571,2025-03-11,Diabetes Care,Chronic Care,4253.4,26.3,0,4.0
+572,2025-03-11,Thyroid Care,Chronic Care,6326.0,17.25,0,3.9
+573,2025-03-11,Vitamins,Caregiver Order,5392.16,37.37,1,4.6
+574,2025-03-11,Diabetes Care,Chronic Care,2002.59,6.85,1,4.3
+575,2025-03-11,Diabetes Care,Chronic Care,3628.61,13.19,1,4.6
+576,2025-03-11,Heart Care,Senior Citizen,3619.59,24.48,1,3.7
+577,2025-03-12,Diabetes Care,Caregiver Order,3261.6,36.08,1,5.0
+578,2025-03-12,Heart Care,New Patient,6291.06,28.19,0,4.3
+579,2025-03-12,Heart Care,Chronic Care,5916.84,33.04,1,3.5
+580,2025-03-12,Diabetes Care,Chronic Care,4045.46,23.96,0,4.3
+581,2025-03-12,Thyroid Care,Senior Citizen,2836.53,15.16,0,3.9
+582,2025-03-12,Diabetes Care,Senior Citizen,2047.9,19.17,1,3.1
+583,2025-03-12,Thyroid Care,Caregiver Order,4158.43,45.35,0,3.2
+584,2025-03-13,Thyroid Care,Chronic Care,2114.38,6.05,0,3.4
+585,2025-03-13,Vitamins,Chronic Care,10348.85,38.12,0,3.8
+586,2025-03-13,Diabetes Care,Chronic Care,3817.26,45.23,1,4.0
+587,2025-03-13,Diabetes Care,New Patient,4243.07,42.41,1,3.4
+588,2025-03-13,Vitamins,Chronic Care,8835.42,19.25,1,4.8
+589,2025-03-13,Diabetes Care,Caregiver Order,3018.27,25.46,0,4.3
+590,2025-03-13,Thyroid Care,Chronic Care,6107.7,28.1,0,4.6
+591,2025-03-13,Skin Care,New Patient,6750.29,44.98,1,4.0
+592,2025-03-13,Asthma Care,Senior Citizen,6757.76,43.77,1,4.1
+593,2025-03-14,Asthma Care,Chronic Care,5707.27,37.37,0,4.6
+594,2025-03-14,Heart Care,Caregiver Order,4570.01,39.39,1,4.5
+595,2025-03-14,Diabetes Care,Caregiver Order,5455.08,23.54,1,3.3
+596,2025-03-14,Thyroid Care,Chronic Care,4720.36,28.41,1,4.2
+597,2025-03-14,Diabetes Care,Caregiver Order,2646.53,33.73,1,3.5
+598,2025-03-14,Diabetes Care,Chronic Care,3589.63,40.25,1,3.9
+599,2025-03-14,Thyroid Care,New Patient,6575.16,45.85,0,3.8
+600,2025-03-15,Heart Care,Chronic Care,2307.52,13.31,0,5.0
+601,2025-03-15,Vitamins,Chronic Care,6894.82,57.06,1,3.3
+602,2025-03-15,Heart Care,Caregiver Order,4779.34,37.86,1,3.9
+603,2025-03-15,Heart Care,New Patient,4513.7,38.04,0,2.8
+604,2025-03-15,Vitamins,Senior Citizen,9451.01,42.33,0,2.5
+605,2025-03-15,Skin Care,New Patient,4793.42,22.68,0,3.8
+606,2025-03-15,Thyroid Care,Caregiver Order,7047.08,37.82,0,3.0
+607,2025-03-15,Thyroid Care,Senior Citizen,5787.82,27.28,1,4.5
+608,2025-03-16,Diabetes Care,New Patient,2428.54,8.85,1,5.0
+609,2025-03-16,Thyroid Care,Senior Citizen,2944.01,23.43,0,3.4
+610,2025-03-16,Heart Care,Caregiver Order,3691.41,24.94,1,5.0
+611,2025-03-16,Thyroid Care,Chronic Care,508.09,20.89,0,3.0
+612,2025-03-16,Vitamins,Caregiver Order,4114.27,46.0,1,4.0
+613,2025-03-16,Skin Care,Chronic Care,5730.54,50.26,0,3.7
+614,2025-03-16,Heart Care,Caregiver Order,4070.21,9.84,0,3.6
+615,2025-03-16,Heart Care,New Patient,811.87,5.25,0,3.9
+616,2025-03-16,Diabetes Care,Chronic Care,803.51,16.46,1,4.7
+617,2025-03-17,Diabetes Care,Senior Citizen,1802.57,33.4,1,4.0
+618,2025-03-17,Heart Care,Caregiver Order,4585.52,23.22,0,4.3
+619,2025-03-17,Diabetes Care,New Patient,1624.67,21.1,1,3.5
+620,2025-03-17,Skin Care,Senior Citizen,6048.86,28.45,0,3.6
+621,2025-03-17,Thyroid Care,Chronic Care,7771.74,38.7,1,4.6
+622,2025-03-17,Vitamins,New Patient,7174.19,50.87,0,4.7
+623,2025-03-17,Vitamins,Caregiver Order,7368.43,39.89,1,3.7
+624,2025-03-17,Thyroid Care,Caregiver Order,5164.86,18.69,1,4.8
+625,2025-03-17,Skin Care,New Patient,8219.47,41.89,1,4.8
+626,2025-03-17,Thyroid Care,Senior Citizen,6596.13,34.36,0,3.4
+627,2025-03-17,Heart Care,Chronic Care,2297.14,15.7,1,2.9
+628,2025-03-17,Diabetes Care,Senior Citizen,4176.09,33.11,1,3.8
+629,2025-03-17,Diabetes Care,Chronic Care,3531.1,19.48,0,3.5
+630,2025-03-18,Skin Care,Senior Citizen,1466.84,28.87,1,3.2
+631,2025-03-18,Vitamins,Caregiver Order,7173.12,35.74,1,4.3
+632,2025-03-18,Diabetes Care,Chronic Care,4039.68,52.37,1,3.7
+633,2025-03-18,Vitamins,Caregiver Order,6779.13,65.51,1,3.7
+634,2025-03-18,Skin Care,Chronic Care,4284.02,24.21,1,4.3
+635,2025-03-18,Diabetes Care,New Patient,3079.13,24.48,0,3.5
+636,2025-03-18,Diabetes Care,Chronic Care,4084.91,15.51,1,3.1
+637,2025-03-18,Asthma Care,Senior Citizen,4531.47,11.76,1,3.9
+638,2025-03-19,Thyroid Care,Senior Citizen,6670.1,22.04,1,2.3
+639,2025-03-19,Asthma Care,New Patient,5101.7,37.0,0,4.4
+640,2025-03-19,Thyroid Care,Caregiver Order,5849.53,46.01,0,3.5
+641,2025-03-19,Vitamins,New Patient,4635.27,21.97,1,4.7
+642,2025-03-19,Asthma Care,Chronic Care,5037.13,12.14,1,3.9
+643,2025-03-19,Thyroid Care,Senior Citizen,4362.47,27.28,1,3.5
+644,2025-03-19,Heart Care,Chronic Care,2664.32,19.54,1,4.5
+645,2025-03-20,Heart Care,Chronic Care,5531.46,13.04,0,4.8
+646,2025-03-20,Vitamins,Senior Citizen,7113.19,28.84,0,4.1
+647,2025-03-20,Heart Care,Senior Citizen,4445.69,11.98,1,3.2
+648,2025-03-20,Skin Care,New Patient,4850.18,34.33,1,4.6
+649,2025-03-21,Diabetes Care,Caregiver Order,2477.72,32.16,1,4.2
+650,2025-03-21,Asthma Care,Caregiver Order,6276.79,56.16,1,5.0
+651,2025-03-21,Thyroid Care,Senior Citizen,5421.76,26.35,1,4.5
+652,2025-03-21,Skin Care,Chronic Care,6846.19,37.89,1,4.5
+653,2025-03-21,Thyroid Care,Chronic Care,2905.55,19.57,1,4.4
+654,2025-03-21,Heart Care,New Patient,7937.73,31.51,0,2.4
+655,2025-03-22,Diabetes Care,Caregiver Order,4472.89,12.13,0,4.9
+656,2025-03-22,Asthma Care,Caregiver Order,7327.46,56.94,1,3.2
+657,2025-03-22,Asthma Care,Senior Citizen,8850.69,36.05,1,4.0
+658,2025-03-22,Asthma Care,New Patient,5704.99,33.57,1,4.0
+659,2025-03-22,Thyroid Care,New Patient,4265.58,14.32,1,4.3
+660,2025-03-22,Asthma Care,Senior Citizen,2660.56,48.94,1,4.9
+661,2025-03-22,Asthma Care,Chronic Care,3491.16,25.57,0,3.9
+662,2025-03-22,Diabetes Care,New Patient,4495.67,39.75,1,4.0
+663,2025-03-22,Thyroid Care,Caregiver Order,4292.31,26.54,0,3.7
+664,2025-03-22,Heart Care,Caregiver Order,3709.08,34.61,1,4.0
+665,2025-03-23,Vitamins,Chronic Care,10348.85,25.85,1,5.0
+666,2025-03-23,Asthma Care,Caregiver Order,3471.78,44.05,0,2.8
+667,2025-03-23,Asthma Care,Chronic Care,5815.86,32.91,0,4.1
+668,2025-03-23,Thyroid Care,Caregiver Order,2917.11,4.33,1,4.7
+669,2025-03-23,Thyroid Care,Caregiver Order,1906.09,12.27,1,4.5
+670,2025-03-23,Diabetes Care,Caregiver Order,4210.14,23.76,0,4.0
+671,2025-03-23,Thyroid Care,Senior Citizen,5025.42,21.9,1,5.0
+672,2025-03-23,Diabetes Care,Chronic Care,3300.34,23.91,1,4.5
+673,2025-03-23,Diabetes Care,New Patient,6042.99,15.51,1,4.1
+674,2025-03-23,Diabetes Care,Senior Citizen,2458.67,11.93,0,4.1
+675,2025-03-23,Diabetes Care,Caregiver Order,3748.76,23.98,0,4.5
+676,2025-03-24,Thyroid Care,Caregiver Order,3232.43,33.98,0,3.5
+677,2025-03-24,Diabetes Care,Senior Citizen,172.41,36.96,0,4.6
+678,2025-03-24,Skin Care,New Patient,5150.84,32.41,1,5.0
+679,2025-03-24,Thyroid Care,New Patient,7848.41,53.54,1,3.8
+680,2025-03-24,Heart Care,Chronic Care,4197.81,27.92,1,3.9
+681,2025-03-24,Thyroid Care,Caregiver Order,7087.28,31.62,1,3.4
+682,2025-03-24,Heart Care,Chronic Care,1774.07,19.59,1,3.2
+683,2025-03-24,Diabetes Care,Chronic Care,1775.71,4.5,1,4.4
+684,2025-03-24,Heart Care,Senior Citizen,4728.47,21.94,1,3.6
+685,2025-03-24,Diabetes Care,Senior Citizen,1941.97,28.4,0,3.8
+686,2025-03-25,Thyroid Care,Chronic Care,3341.21,30.01,1,4.4
+687,2025-03-25,Thyroid Care,Senior Citizen,4192.45,23.45,0,4.5
+688,2025-03-25,Asthma Care,Chronic Care,6421.32,24.62,1,3.4
+689,2025-03-25,Vitamins,New Patient,10348.85,45.1,1,3.5
+690,2025-03-25,Asthma Care,Senior Citizen,8324.36,53.19,1,4.8
+691,2025-03-25,Asthma Care,Chronic Care,3512.35,30.32,1,3.9
+692,2025-03-25,Asthma Care,Senior Citizen,5031.05,16.39,0,3.5
+693,2025-03-25,Diabetes Care,New Patient,5619.93,55.01,1,4.3
+694,2025-03-25,Skin Care,Senior Citizen,7730.13,22.97,1,4.2
+695,2025-03-25,Asthma Care,Chronic Care,7605.22,57.96,0,4.2
+696,2025-03-25,Thyroid Care,Caregiver Order,3827.08,43.86,1,4.0
+697,2025-03-26,Skin Care,Chronic Care,5214.23,48.99,1,4.9
+698,2025-03-26,Heart Care,New Patient,3160.37,21.89,0,4.6
+699,2025-03-26,Thyroid Care,Caregiver Order,5698.03,21.28,1,4.3
+700,2025-03-26,Diabetes Care,Caregiver Order,5239.08,34.49,1,4.1
+701,2025-03-26,Thyroid Care,Senior Citizen,2043.9,18.05,0,3.9
+702,2025-03-26,Heart Care,Chronic Care,4163.29,18.97,1,4.5
+703,2025-03-26,Vitamins,Senior Citizen,5224.44,34.93,1,4.6
+704,2025-03-26,Skin Care,New Patient,5180.05,49.72,0,4.2
+705,2025-03-26,Diabetes Care,Senior Citizen,4871.75,28.19,1,4.6
+706,2025-03-26,Asthma Care,New Patient,8827.27,43.91,0,3.2
+707,2025-03-27,Vitamins,Caregiver Order,10348.85,64.81,1,4.0
+708,2025-03-27,Heart Care,New Patient,2911.65,33.62,0,2.9
+709,2025-03-27,Asthma Care,Senior Citizen,5020.83,40.38,0,4.2
+710,2025-03-27,Thyroid Care,Chronic Care,3994.74,23.57,0,4.0
+711,2025-03-27,Asthma Care,Chronic Care,4153.56,4.97,0,4.5
+712,2025-03-27,Heart Care,Chronic Care,4100.71,2.35,0,3.9
+713,2025-03-27,Vitamins,New Patient,5542.12,17.53,0,4.8
+714,2025-03-27,Heart Care,Caregiver Order,2818.55,39.4,1,3.4
+715,2025-03-27,Diabetes Care,New Patient,1467.64,12.61,0,4.5
+716,2025-03-27,Thyroid Care,Caregiver Order,4888.19,27.38,0,4.5
+717,2025-03-27,Skin Care,Caregiver Order,8095.38,31.49,1,4.9
+718,2025-03-28,Diabetes Care,Senior Citizen,4152.29,34.09,1,4.8
+719,2025-03-28,Skin Care,Chronic Care,6609.17,47.28,0,3.8
+720,2025-03-28,Thyroid Care,Senior Citizen,5927.56,20.06,1,4.1
+721,2025-03-28,Asthma Care,Caregiver Order,4811.52,33.34,1,4.3
+722,2025-03-28,Diabetes Care,Senior Citizen,3630.71,36.74,1,4.5
+723,2025-03-28,Vitamins,New Patient,6084.48,0.0,1,5.0
+724,2025-03-28,Heart Care,Chronic Care,5117.32,48.16,1,4.9
+725,2025-03-28,Asthma Care,Caregiver Order,5384.11,52.34,1,3.9
+726,2025-03-29,Skin Care,Caregiver Order,8403.44,56.71,1,4.8
+727,2025-03-29,Vitamins,Senior Citizen,9658.86,47.32,0,3.1
+728,2025-03-29,Skin Care,Caregiver Order,3156.02,41.32,1,3.4
+729,2025-03-29,Heart Care,Chronic Care,2742.89,21.66,1,4.8
+730,2025-03-29,Diabetes Care,Caregiver Order,5982.35,37.14,0,5.0
+731,2025-03-29,Skin Care,Senior Citizen,10348.85,48.66,1,3.2
+732,2025-03-29,Diabetes Care,Chronic Care,3928.51,13.64,1,3.8
+733,2025-03-30,Thyroid Care,Caregiver Order,5042.77,33.97,1,3.9
+734,2025-03-30,Heart Care,New Patient,1140.76,25.38,1,4.5
+735,2025-03-30,Skin Care,Senior Citizen,6025.95,32.75,0,4.0
+736,2025-03-30,Skin Care,Senior Citizen,6143.78,20.48,1,3.8
+737,2025-03-30,Asthma Care,New Patient,4917.52,19.61,0,3.0
+738,2025-03-30,Asthma Care,Chronic Care,6006.73,32.1,0,4.3
+739,2025-03-30,Diabetes Care,Caregiver Order,5453.83,7.39,0,4.6
+740,2025-03-30,Heart Care,Senior Citizen,3472.7,0.0,1,4.6
+741,2025-03-30,Vitamins,New Patient,5516.76,34.48,1,5.0
+742,2025-03-30,Vitamins,New Patient,8438.66,43.89,1,4.2
+743,2025-03-30,Skin Care,New Patient,8218.86,28.15,1,4.0
+744,2025-03-30,Skin Care,Caregiver Order,8245.29,27.95,0,4.0
+745,2025-03-30,Asthma Care,Chronic Care,3059.14,34.76,0,4.8
+746,2025-03-30,Diabetes Care,Caregiver Order,1783.61,32.01,1,4.7
+747,2025-03-31,Diabetes Care,Caregiver Order,2079.79,18.51,1,2.7
+748,2025-03-31,Heart Care,Caregiver Order,4825.12,10.77,0,4.7
+749,2025-03-31,Heart Care,Senior Citizen,5649.49,19.88,0,4.3
+750,2025-03-31,Skin Care,New Patient,5517.25,18.46,1,3.6
+751,2025-03-31,Heart Care,Senior Citizen,6011.69,20.96,0,3.8
+752,2025-04-01,Thyroid Care,Caregiver Order,4163.47,15.33,0,4.1
+753,2025-04-01,Heart Care,Senior Citizen,5218.16,18.5,1,3.2
+754,2025-04-01,Asthma Care,Senior Citizen,1349.91,31.04,1,5.0
+755,2025-04-01,Skin Care,New Patient,10189.27,22.7,1,4.7
+756,2025-04-01,Vitamins,Caregiver Order,8538.74,61.81,0,3.5
+757,2025-04-01,Heart Care,New Patient,6577.78,44.54,0,2.9
+758,2025-04-01,Vitamins,Chronic Care,5721.89,22.48,1,3.3
+759,2025-04-01,Heart Care,New Patient,3730.71,14.22,0,3.2
+760,2025-04-01,Vitamins,Senior Citizen,4028.76,28.95,1,4.2
+761,2025-04-02,Diabetes Care,Senior Citizen,277.0,2.36,0,3.1
+762,2025-04-02,Asthma Care,New Patient,54.45,9.65,1,5.0
+763,2025-04-02,Diabetes Care,Senior Citizen,2455.05,0.0,1,4.9
+764,2025-04-02,Thyroid Care,Chronic Care,4447.9,48.22,0,5.0
+765,2025-04-02,Skin Care,New Patient,10217.35,29.51,1,4.1
+766,2025-04-02,Thyroid Care,Senior Citizen,3693.21,47.06,0,3.7
+767,2025-04-02,Asthma Care,Senior Citizen,9164.71,66.0,0,4.7
+768,2025-04-02,Thyroid Care,Caregiver Order,2865.26,27.47,0,4.4
+769,2025-04-02,Diabetes Care,Senior Citizen,3240.87,34.08,0,4.6
+770,2025-04-02,Vitamins,Senior Citizen,9738.72,53.36,1,3.2
+771,2025-04-02,Heart Care,Caregiver Order,4991.35,23.69,0,4.7
+772,2025-04-03,Vitamins,Caregiver Order,6775.19,28.85,0,3.6
+773,2025-04-03,Asthma Care,Chronic Care,7255.56,50.64,1,5.0
+774,2025-04-03,Asthma Care,New Patient,5303.55,31.19,1,5.0
+775,2025-04-03,Heart Care,Senior Citizen,6336.3,42.5,1,4.5
+776,2025-04-03,Diabetes Care,New Patient,2381.94,30.3,1,4.8
+777,2025-04-03,Vitamins,New Patient,4759.64,43.13,0,4.3
+778,2025-04-03,Thyroid Care,Caregiver Order,7675.46,46.52,1,3.6
+779,2025-04-03,Thyroid Care,Caregiver Order,8272.43,45.52,1,3.8
+780,2025-04-03,Diabetes Care,Caregiver Order,2912.64,33.22,1,4.9
+781,2025-04-03,Thyroid Care,Chronic Care,2952.54,30.62,1,3.7
+782,2025-04-04,Asthma Care,Senior Citizen,4442.04,33.76,1,4.7
+783,2025-04-04,Vitamins,Chronic Care,3538.46,42.36,1,3.5
+784,2025-04-04,Diabetes Care,Senior Citizen,1669.88,0.0,1,3.1
+785,2025-04-05,Heart Care,Senior Citizen,6488.36,24.93,0,3.7
+786,2025-04-05,Thyroid Care,New Patient,3650.03,44.4,0,3.9
+787,2025-04-05,Diabetes Care,Caregiver Order,2244.44,1.87,1,4.5
+788,2025-04-05,Thyroid Care,New Patient,7122.11,39.5,0,4.6
+789,2025-04-06,Diabetes Care,New Patient,4263.28,20.37,0,5.0
+790,2025-04-06,Heart Care,Chronic Care,5407.2,32.06,0,3.0
+791,2025-04-06,Skin Care,Senior Citizen,7130.54,50.47,1,4.5
+792,2025-04-06,Asthma Care,Caregiver Order,5791.12,45.41,1,5.0
+793,2025-04-06,Heart Care,New Patient,3928.82,14.24,1,3.7
+794,2025-04-06,Diabetes Care,New Patient,2726.41,24.07,0,5.0
+795,2025-04-07,Diabetes Care,Chronic Care,1877.23,2.99,0,3.9
+796,2025-04-07,Thyroid Care,New Patient,3867.46,30.63,1,5.0
+797,2025-04-07,Diabetes Care,Chronic Care,2552.17,22.42,0,5.0
+798,2025-04-07,Thyroid Care,New Patient,3585.5,34.52,0,3.4
+799,2025-04-07,Thyroid Care,Chronic Care,5605.3,29.13,0,5.0
+800,2025-04-07,Vitamins,Chronic Care,8491.21,40.59,1,4.2
+801,2025-04-07,Thyroid Care,Caregiver Order,4190.47,23.0,1,4.0
+802,2025-04-08,Thyroid Care,Chronic Care,5051.34,16.88,0,3.6
+803,2025-04-08,Vitamins,Chronic Care,4263.18,14.37,1,3.8
+804,2025-04-08,Thyroid Care,Chronic Care,7843.31,39.94,1,4.2
+805,2025-04-08,Thyroid Care,Senior Citizen,3410.0,4.01,0,3.5
+806,2025-04-08,Asthma Care,Senior Citizen,6785.86,23.8,1,3.4
+807,2025-04-08,Vitamins,Chronic Care,7332.29,28.7,1,3.5
+808,2025-04-09,Skin Care,New Patient,1917.78,24.28,0,2.5
+809,2025-04-09,Vitamins,Senior Citizen,8983.61,28.95,1,4.0
+810,2025-04-09,Diabetes Care,Chronic Care,3733.11,33.44,0,3.8
+811,2025-04-09,Asthma Care,New Patient,7854.03,44.62,1,4.3
+812,2025-04-09,Vitamins,Chronic Care,8356.87,25.89,0,3.6
+813,2025-04-09,Thyroid Care,New Patient,4618.13,39.76,0,3.2
+814,2025-04-09,Skin Care,New Patient,6257.74,56.23,1,5.0
+815,2025-04-10,Vitamins,Senior Citizen,8674.37,13.33,1,4.3
+816,2025-04-10,Heart Care,Chronic Care,3410.76,0.0,0,4.3
+817,2025-04-10,Diabetes Care,Caregiver Order,54.45,23.49,0,4.3
+818,2025-04-10,Skin Care,Caregiver Order,2119.96,41.6,1,3.5
+819,2025-04-10,Thyroid Care,Chronic Care,6175.34,40.49,1,3.1
+820,2025-04-10,Asthma Care,Chronic Care,8279.36,42.74,0,4.0
+821,2025-04-10,Asthma Care,Chronic Care,994.07,34.46,0,3.9
+822,2025-04-10,Skin Care,Caregiver Order,5807.08,18.43,1,4.4
+823,2025-04-11,Thyroid Care,Caregiver Order,482.65,16.32,1,4.1
+824,2025-04-11,Vitamins,Chronic Care,10348.85,35.78,0,3.4
+825,2025-04-11,Heart Care,New Patient,4845.4,31.89,1,4.5
+826,2025-04-11,Vitamins,Caregiver Order,1758.96,6.02,1,3.9
+827,2025-04-11,Diabetes Care,New Patient,2248.85,14.81,0,3.2
+828,2025-04-11,Diabetes Care,Chronic Care,847.47,32.09,1,5.0
+829,2025-04-11,Skin Care,Caregiver Order,5954.6,21.44,1,4.4
+830,2025-04-11,Heart Care,Caregiver Order,1687.53,11.83,1,5.0
+831,2025-04-11,Diabetes Care,Chronic Care,4442.98,47.76,0,4.1
+832,2025-04-11,Heart Care,New Patient,4364.53,19.62,0,4.0
+833,2025-04-11,Skin Care,Caregiver Order,10348.85,36.72,0,3.2
+834,2025-04-12,Heart Care,Caregiver Order,3938.55,32.97,0,3.7
+835,2025-04-12,Diabetes Care,Caregiver Order,2155.61,21.23,0,3.0
+836,2025-04-12,Skin Care,Caregiver Order,8157.72,22.97,0,3.4
+837,2025-04-12,Heart Care,Chronic Care,3936.54,24.67,1,4.0
+838,2025-04-12,Skin Care,Chronic Care,10054.38,52.62,0,3.8
+839,2025-04-13,Asthma Care,Senior Citizen,3880.17,25.17,1,4.6
+840,2025-04-13,Diabetes Care,Caregiver Order,4702.49,14.21,0,3.8
+841,2025-04-13,Thyroid Care,Caregiver Order,4908.2,37.61,1,5.0
+842,2025-04-13,Vitamins,Senior Citizen,8971.75,45.86,1,4.2
+843,2025-04-13,Skin Care,Chronic Care,7965.33,20.15,1,5.0
+844,2025-04-13,Asthma Care,Caregiver Order,8614.3,19.9,1,4.3
+845,2025-04-14,Diabetes Care,Caregiver Order,2275.1,0.0,0,3.2
+846,2025-04-14,Diabetes Care,Senior Citizen,2059.19,17.57,0,3.4
+847,2025-04-14,Diabetes Care,New Patient,2640.88,7.67,0,4.5
+848,2025-04-14,Skin Care,Chronic Care,9946.51,40.04,1,3.9
+849,2025-04-14,Asthma Care,Senior Citizen,8650.69,48.05,1,2.9
+850,2025-04-14,Vitamins,Chronic Care,6857.5,49.05,1,4.7
+851,2025-04-14,Heart Care,Senior Citizen,465.34,6.07,1,4.5
+852,2025-04-14,Asthma Care,Caregiver Order,5525.16,24.04,0,3.8
+853,2025-04-14,Asthma Care,Senior Citizen,5704.51,38.18,1,5.0
+854,2025-04-14,Asthma Care,Chronic Care,4347.37,0.88,0,3.1
+855,2025-04-15,Heart Care,Chronic Care,3276.45,23.31,1,5.0
+856,2025-04-15,Vitamins,New Patient,6736.2,30.37,1,4.4
+857,2025-04-15,Skin Care,Caregiver Order,7157.46,37.74,0,3.4
+858,2025-04-15,Skin Care,Caregiver Order,7676.72,65.98,1,3.9
+859,2025-04-15,Diabetes Care,Caregiver Order,4037.62,33.55,0,4.6
+860,2025-04-15,Vitamins,Caregiver Order,10110.42,50.55,0,4.8
+861,2025-04-15,Diabetes Care,Caregiver Order,1432.71,20.78,1,3.9
+862,2025-04-15,Heart Care,Chronic Care,5336.6,26.92,0,4.0
+863,2025-04-15,Vitamins,New Patient,8138.67,40.2,1,3.7
+864,2025-04-15,Thyroid Care,Senior Citizen,5006.6,48.43,0,4.3
+865,2025-04-15,Diabetes Care,Senior Citizen,4532.85,10.46,1,4.2
+866,2025-04-16,Vitamins,Chronic Care,10348.85,31.75,0,4.3
+867,2025-04-16,Diabetes Care,Chronic Care,6156.2,44.76,0,2.7
+868,2025-04-16,Thyroid Care,Caregiver Order,3025.55,26.24,1,4.6
+869,2025-04-16,Vitamins,New Patient,1390.26,34.3,1,4.9
+870,2025-04-16,Thyroid Care,Chronic Care,1430.21,5.44,0,3.3
+871,2025-04-16,Asthma Care,New Patient,4318.78,21.73,0,5.0
+872,2025-04-16,Thyroid Care,Senior Citizen,5858.99,43.55,0,3.8
+873,2025-04-17,Heart Care,New Patient,6825.82,19.46,1,4.7
+874,2025-04-17,Diabetes Care,Chronic Care,3626.67,13.37,1,4.1
+875,2025-04-17,Diabetes Care,Chronic Care,2935.84,37.78,1,3.9
+876,2025-04-17,Heart Care,Caregiver Order,6184.75,31.05,1,4.0
+877,2025-04-17,Diabetes Care,Senior Citizen,3825.21,6.34,0,3.8
+878,2025-04-17,Heart Care,Senior Citizen,7679.31,34.41,1,5.0
+879,2025-04-17,Vitamins,New Patient,5998.64,28.57,1,5.0
+880,2025-04-17,Thyroid Care,Chronic Care,203.1,38.83,1,4.0
+881,2025-04-17,Asthma Care,Chronic Care,7105.96,7.35,0,4.8
+882,2025-04-17,Skin Care,Caregiver Order,10348.85,49.52,1,4.2
+883,2025-04-17,Thyroid Care,Caregiver Order,8302.89,48.0,0,4.4
+884,2025-04-17,Asthma Care,Senior Citizen,7306.87,55.71,1,4.3
+885,2025-04-17,Skin Care,Chronic Care,4709.51,10.13,1,4.2
+886,2025-04-17,Diabetes Care,Caregiver Order,6145.13,44.49,1,4.1
+887,2025-04-18,Heart Care,Chronic Care,3616.79,24.0,0,3.8
+888,2025-04-18,Asthma Care,Chronic Care,7296.8,55.36,1,3.7
+889,2025-04-18,Heart Care,Caregiver Order,5901.61,42.8,1,4.7
+890,2025-04-18,Thyroid Care,New Patient,7993.84,41.68,1,4.2
+891,2025-04-18,Asthma Care,New Patient,4786.11,48.88,1,4.5
+892,2025-04-18,Thyroid Care,Caregiver Order,4661.28,34.8,1,3.8
+893,2025-04-18,Vitamins,Senior Citizen,6873.49,13.63,1,3.1
+894,2025-04-18,Asthma Care,Caregiver Order,6242.12,38.83,1,4.1
+895,2025-04-18,Asthma Care,Caregiver Order,1749.86,36.47,0,3.7
+896,2025-04-18,Diabetes Care,Caregiver Order,3485.9,15.21,1,3.3
+897,2025-04-18,Skin Care,Caregiver Order,3197.79,34.4,1,4.4
+898,2025-04-19,Skin Care,Caregiver Order,5175.39,39.21,0,3.4
+899,2025-04-19,Asthma Care,Senior Citizen,8329.37,45.33,1,3.4
+900,2025-04-19,Vitamins,Chronic Care,3520.8,18.27,0,3.5
+901,2025-04-19,Diabetes Care,Senior Citizen,782.46,40.18,1,3.0
+902,2025-04-19,Vitamins,Chronic Care,10348.85,36.09,1,3.6
+903,2025-04-19,Thyroid Care,Senior Citizen,2921.29,52.34,1,4.4
+904,2025-04-19,Thyroid Care,Senior Citizen,7610.32,51.44,1,3.7
+905,2025-04-19,Diabetes Care,Senior Citizen,2290.54,21.11,0,2.6
+906,2025-04-20,Thyroid Care,New Patient,1053.64,13.62,0,4.3
+907,2025-04-20,Thyroid Care,Caregiver Order,3989.61,54.82,0,2.3
+908,2025-04-20,Skin Care,New Patient,8382.65,63.56,1,4.5
+909,2025-04-20,Vitamins,New Patient,6376.6,43.76,1,4.5
+910,2025-04-20,Vitamins,Caregiver Order,7525.38,36.41,0,4.5
+911,2025-04-20,Diabetes Care,New Patient,6371.33,25.6,0,4.1
+912,2025-04-20,Heart Care,Senior Citizen,6256.54,34.93,1,4.8
+913,2025-04-20,Asthma Care,Caregiver Order,5919.66,17.55,0,3.5
+914,2025-04-20,Diabetes Care,Chronic Care,3125.71,1.36,1,3.8
+915,2025-04-21,Diabetes Care,Caregiver Order,2584.97,28.87,0,4.5
+916,2025-04-21,Diabetes Care,Senior Citizen,4265.24,48.65,1,4.2
+917,2025-04-21,Diabetes Care,Chronic Care,3303.25,20.58,0,3.3
+918,2025-04-21,Vitamins,Senior Citizen,8263.46,12.14,1,3.2
+919,2025-04-21,Diabetes Care,New Patient,3315.36,19.27,0,3.8
+920,2025-04-21,Diabetes Care,Chronic Care,4359.28,28.02,0,4.7
+921,2025-04-21,Diabetes Care,Caregiver Order,4324.11,26.44,0,4.0
+922,2025-04-21,Asthma Care,Senior Citizen,6396.77,32.99,1,5.0
+923,2025-04-22,Heart Care,Caregiver Order,4695.46,34.03,1,3.5
+924,2025-04-22,Diabetes Care,Chronic Care,3028.73,29.92,0,3.3
+925,2025-04-22,Asthma Care,New Patient,4371.21,25.61,1,4.1
+926,2025-04-22,Diabetes Care,Senior Citizen,4268.01,20.84,1,3.5
+927,2025-04-22,Asthma Care,Caregiver Order,5906.59,9.13,0,4.3
+928,2025-04-22,Heart Care,New Patient,5008.78,20.06,1,5.0
+929,2025-04-22,Heart Care,Chronic Care,3179.08,10.37,1,3.8
+930,2025-04-22,Diabetes Care,Chronic Care,4633.16,47.79,1,4.4
+931,2025-04-22,Asthma Care,Senior Citizen,8242.28,46.31,1,5.0
+932,2025-04-22,Diabetes Care,Caregiver Order,4708.42,16.38,1,4.4
+933,2025-04-22,Vitamins,New Patient,8022.58,45.1,1,4.4
+934,2025-04-23,Vitamins,Caregiver Order,7462.64,23.35,1,5.0
+935,2025-04-23,Thyroid Care,Chronic Care,6556.84,38.57,1,3.4
+936,2025-04-23,Thyroid Care,Chronic Care,4326.25,35.23,0,3.9
+937,2025-04-24,Thyroid Care,Senior Citizen,7275.95,21.83,0,4.5
+938,2025-04-24,Heart Care,Senior Citizen,5316.73,37.68,1,3.8
+939,2025-04-24,Asthma Care,Chronic Care,7010.08,66.0,0,4.2
+940,2025-04-24,Thyroid Care,Senior Citizen,3731.56,2.61,0,4.7
+941,2025-04-24,Skin Care,Caregiver Order,3577.6,26.26,0,5.0
+942,2025-04-24,Heart Care,Chronic Care,1701.85,0.0,1,5.0
+943,2025-04-24,Diabetes Care,New Patient,3377.98,37.42,0,2.8
+944,2025-04-24,Diabetes Care,Caregiver Order,3833.39,25.23,0,3.9
+945,2025-04-25,Skin Care,New Patient,10339.7,29.72,1,4.0
+946,2025-04-25,Diabetes Care,New Patient,2532.59,21.11,1,4.4
+947,2025-04-25,Diabetes Care,Chronic Care,3817.94,48.31,1,3.6
+948,2025-04-25,Thyroid Care,New Patient,5460.66,38.27,1,4.3
+949,2025-04-25,Heart Care,Chronic Care,4083.75,42.69,1,4.3
+950,2025-04-25,Diabetes Care,New Patient,1698.35,21.78,0,3.4
+951,2025-04-25,Thyroid Care,Caregiver Order,3687.63,0.0,0,5.0
+952,2025-04-25,Diabetes Care,Senior Citizen,3055.52,20.43,0,4.0
+953,2025-04-25,Diabetes Care,Chronic Care,2870.54,22.13,1,5.0
+954,2025-04-26,Skin Care,Caregiver Order,4778.45,42.21,0,3.6
+955,2025-04-26,Skin Care,New Patient,8696.46,28.09,1,4.4
+956,2025-04-26,Thyroid Care,Senior Citizen,4242.73,33.89,1,4.0
+957,2025-04-27,Thyroid Care,Senior Citizen,7318.19,49.79,1,4.7
+958,2025-04-27,Diabetes Care,Chronic Care,2738.49,33.91,1,4.4
+959,2025-04-27,Asthma Care,Chronic Care,4143.46,61.74,1,4.1
+960,2025-04-27,Heart Care,Caregiver Order,2512.55,13.38,1,3.7
+961,2025-04-27,Diabetes Care,Chronic Care,1749.66,18.86,1,4.2
+962,2025-04-27,Asthma Care,Chronic Care,7655.12,43.36,1,4.8
+963,2025-04-28,Heart Care,Chronic Care,3253.48,12.36,1,3.6
+964,2025-04-28,Diabetes Care,Caregiver Order,2505.69,0.0,1,4.9
+965,2025-04-28,Heart Care,Caregiver Order,2660.57,26.68,1,4.7
+966,2025-04-28,Thyroid Care,New Patient,1358.8,18.43,1,5.0
+967,2025-04-28,Diabetes Care,Caregiver Order,3930.89,32.41,1,4.0
+968,2025-04-28,Thyroid Care,Senior Citizen,3495.6,33.42,1,4.5
+969,2025-04-28,Diabetes Care,New Patient,4510.39,57.43,0,4.6
+970,2025-04-28,Thyroid Care,Senior Citizen,5705.63,31.67,1,5.0
+971,2025-04-29,Skin Care,New Patient,7344.1,30.57,1,5.0
+972,2025-04-29,Thyroid Care,Caregiver Order,6533.28,33.27,1,4.0
+973,2025-04-29,Vitamins,Senior Citizen,6920.2,34.66,0,4.5
+974,2025-04-29,Thyroid Care,New Patient,8341.74,24.02,1,4.5
+975,2025-04-29,Heart Care,Senior Citizen,3035.66,38.2,1,4.2
+976,2025-04-29,Thyroid Care,Senior Citizen,3496.68,58.95,0,3.6
+977,2025-04-29,Vitamins,Senior Citizen,7503.45,33.6,1,4.9
+978,2025-04-29,Thyroid Care,New Patient,6887.9,30.51,1,4.2
+979,2025-04-30,Vitamins,New Patient,5977.43,58.54,0,3.6
+980,2025-04-30,Vitamins,Chronic Care,8562.34,59.47,1,4.2
+981,2025-04-30,Thyroid Care,Chronic Care,3005.93,17.03,1,3.8
+982,2025-04-30,Skin Care,Senior Citizen,6559.04,38.11,0,4.1
+983,2025-04-30,Skin Care,Chronic Care,5823.84,52.27,1,4.8
+984,2025-04-30,Skin Care,Caregiver Order,10348.85,25.98,0,3.9
+985,2025-04-30,Thyroid Care,Chronic Care,6031.85,29.97,1,4.9
+986,2025-04-30,Asthma Care,Caregiver Order,5523.11,29.16,1,3.6
+987,2025-05-01,Thyroid Care,New Patient,3723.41,22.67,1,3.3
+988,2025-05-01,Diabetes Care,Chronic Care,1927.55,4.09,1,4.5
+989,2025-05-01,Diabetes Care,Caregiver Order,4963.27,0.71,0,4.7
+990,2025-05-01,Asthma Care,Senior Citizen,6074.41,20.84,0,2.5
+991,2025-05-01,Thyroid Care,New Patient,2330.29,27.98,0,5.0
+992,2025-05-01,Vitamins,Caregiver Order,9420.2,60.82,1,3.0
+993,2025-05-02,Diabetes Care,Senior Citizen,3050.26,31.58,1,3.8
+994,2025-05-02,Asthma Care,Chronic Care,4148.88,41.87,1,4.4
+995,2025-05-02,Asthma Care,New Patient,5672.02,33.25,0,3.6
+996,2025-05-02,Heart Care,Chronic Care,4233.69,12.02,0,4.7
+997,2025-05-02,Thyroid Care,Senior Citizen,6800.59,32.39,1,4.7
+998,2025-05-02,Diabetes Care,Chronic Care,3928.21,54.51,1,4.1
+999,2025-05-02,Diabetes Care,Chronic Care,4383.38,16.84,1,4.9
+1000,2025-05-02,Vitamins,Caregiver Order,6164.8,30.75,0,4.6
+1001,2025-05-03,Asthma Care,Senior Citizen,6978.12,33.9,0,4.3
+1002,2025-05-03,Skin Care,Senior Citizen,5162.77,27.79,1,3.5
+1003,2025-05-03,Diabetes Care,New Patient,3452.06,14.9,0,3.7
+1004,2025-05-03,Heart Care,Caregiver Order,5212.98,46.74,1,4.0
+1005,2025-05-03,Heart Care,Chronic Care,3747.48,6.25,1,4.6
+1006,2025-05-03,Vitamins,Caregiver Order,10348.85,33.42,1,3.7
+1007,2025-05-03,Diabetes Care,Caregiver Order,3762.63,26.94,1,3.8
+1008,2025-05-03,Skin Care,Caregiver Order,7538.5,43.38,0,3.5
+1009,2025-05-03,Diabetes Care,Senior Citizen,4190.43,55.58,1,4.7
+1010,2025-05-03,Thyroid Care,Senior Citizen,1679.03,41.84,1,4.3
+1011,2025-05-04,Diabetes Care,Caregiver Order,4168.94,19.4,0,4.3
+1012,2025-05-04,Diabetes Care,Chronic Care,2947.86,23.38,1,4.3
+1013,2025-05-04,Vitamins,Senior Citizen,10310.79,31.0,0,2.8
+1014,2025-05-04,Diabetes Care,New Patient,4278.16,6.33,1,4.3
+1015,2025-05-04,Vitamins,Chronic Care,5514.13,60.27,1,5.0
+1016,2025-05-04,Skin Care,Senior Citizen,6406.83,45.2,1,4.3
+1017,2025-05-04,Vitamins,Chronic Care,7297.66,51.34,1,5.0
+1018,2025-05-04,Asthma Care,Senior Citizen,5594.56,30.56,1,5.0
+1019,2025-05-05,Diabetes Care,Chronic Care,3056.56,7.6,0,3.5
+1020,2025-05-05,Diabetes Care,Senior Citizen,4130.24,35.94,1,3.3
+1021,2025-05-05,Diabetes Care,Senior Citizen,3136.59,3.36,0,3.9
+1022,2025-05-05,Diabetes Care,Senior Citizen,4905.65,12.49,1,4.4
+1023,2025-05-05,Asthma Care,Chronic Care,6338.64,24.98,1,4.0
+1024,2025-05-05,Asthma Care,New Patient,5747.3,24.69,1,4.0
+1025,2025-05-05,Vitamins,Caregiver Order,7684.55,26.99,0,3.4
+1026,2025-05-06,Diabetes Care,Chronic Care,4305.55,27.57,0,2.8
+1027,2025-05-06,Diabetes Care,Chronic Care,3877.47,49.27,1,4.6
+1028,2025-05-06,Skin Care,Caregiver Order,4288.51,60.94,1,3.9
+1029,2025-05-06,Asthma Care,Chronic Care,6135.99,31.44,1,4.4
+1030,2025-05-06,Diabetes Care,Caregiver Order,4484.56,41.58,0,4.5
+1031,2025-05-06,Vitamins,New Patient,6325.53,39.23,1,4.3
+1032,2025-05-06,Diabetes Care,Chronic Care,2046.64,23.58,1,4.3
+1033,2025-05-06,Heart Care,Caregiver Order,3676.42,7.22,0,4.5
+1034,2025-05-06,Diabetes Care,New Patient,3636.09,26.41,1,3.8
+1035,2025-05-06,Vitamins,Senior Citizen,7607.43,45.37,1,4.5
+1036,2025-05-07,Skin Care,Senior Citizen,7965.8,30.72,1,4.7
+1037,2025-05-07,Diabetes Care,Caregiver Order,3146.16,19.66,0,4.3
+1038,2025-05-07,Diabetes Care,Chronic Care,3167.55,22.8,0,4.0
+1039,2025-05-08,Skin Care,Chronic Care,5781.09,21.72,0,3.0
+1040,2025-05-08,Thyroid Care,Caregiver Order,2936.21,24.4,0,3.0
+1041,2025-05-08,Heart Care,Chronic Care,2238.78,32.51,0,3.6
+1042,2025-05-08,Asthma Care,Chronic Care,6734.3,33.24,0,3.0
+1043,2025-05-08,Heart Care,New Patient,2161.63,42.94,1,3.9
+1044,2025-05-08,Diabetes Care,New Patient,2800.17,30.47,0,3.8
+1045,2025-05-09,Heart Care,New Patient,3239.44,0.0,1,5.0
+1046,2025-05-09,Skin Care,New Patient,7730.9,22.3,1,3.5
+1047,2025-05-09,Heart Care,Senior Citizen,4572.75,34.27,1,4.9
+1048,2025-05-09,Skin Care,Senior Citizen,6594.79,42.91,1,4.3
+1049,2025-05-10,Skin Care,New Patient,6582.46,30.4,1,3.9
+1050,2025-05-10,Heart Care,Senior Citizen,2197.52,15.75,1,4.1
+1051,2025-05-10,Diabetes Care,New Patient,1389.93,15.51,0,4.4
+1052,2025-05-10,Thyroid Care,Caregiver Order,2710.44,25.44,0,4.1
+1053,2025-05-10,Skin Care,Chronic Care,3882.37,21.35,0,4.3
+1054,2025-05-10,Diabetes Care,Caregiver Order,1490.7,44.82,1,4.9
+1055,2025-05-10,Thyroid Care,Caregiver Order,2105.82,1.67,1,4.7
+1056,2025-05-10,Heart Care,Caregiver Order,2060.34,21.09,0,3.8
+1057,2025-05-10,Diabetes Care,Caregiver Order,3116.1,27.84,0,3.3
+1058,2025-05-10,Diabetes Care,New Patient,1811.34,0.0,1,3.8
+1059,2025-05-10,Vitamins,Senior Citizen,6934.46,12.35,1,4.0
+1060,2025-05-10,Vitamins,New Patient,8083.46,32.9,0,3.9
+1061,2025-05-10,Diabetes Care,Caregiver Order,4306.58,58.26,0,3.5
+1062,2025-05-10,Vitamins,Senior Citizen,4921.51,18.99,1,5.0
+1063,2025-05-10,Asthma Care,Senior Citizen,3960.54,22.55,0,3.3
+1064,2025-05-10,Heart Care,Senior Citizen,5564.81,15.16,1,4.4
+1065,2025-05-11,Vitamins,Senior Citizen,6401.06,37.69,0,4.2
+1066,2025-05-11,Skin Care,New Patient,6879.61,27.0,1,3.6
+1067,2025-05-11,Diabetes Care,New Patient,2366.29,31.11,0,4.4
+1068,2025-05-11,Skin Care,New Patient,8473.43,31.53,1,3.6
+1069,2025-05-11,Thyroid Care,Chronic Care,6768.89,40.64,0,4.7
+1070,2025-05-11,Asthma Care,Chronic Care,5016.63,30.12,1,3.9
+1071,2025-05-12,Diabetes Care,Caregiver Order,4387.65,32.97,1,4.3
+1072,2025-05-12,Asthma Care,Senior Citizen,9092.68,43.39,0,3.7
+1073,2025-05-12,Diabetes Care,Caregiver Order,3417.37,29.09,0,3.6
+1074,2025-05-12,Heart Care,Senior Citizen,3265.52,25.1,1,4.9
+1075,2025-05-12,Heart Care,Chronic Care,4722.82,30.55,1,4.2
+1076,2025-05-13,Vitamins,Caregiver Order,9365.38,52.33,1,4.0
+1077,2025-05-13,Skin Care,Chronic Care,7206.96,46.45,1,4.9
+1078,2025-05-13,Vitamins,Chronic Care,3414.25,22.06,0,3.9
+1079,2025-05-13,Thyroid Care,Chronic Care,5767.56,22.29,1,3.1
+1080,2025-05-13,Heart Care,Chronic Care,5589.16,24.57,1,3.9
+1081,2025-05-13,Diabetes Care,Chronic Care,817.87,17.21,1,5.0
+1082,2025-05-14,Diabetes Care,New Patient,4625.3,42.01,1,4.6
+1083,2025-05-14,Vitamins,New Patient,7837.06,26.46,0,4.0
+1084,2025-05-14,Diabetes Care,Chronic Care,4540.59,18.6,1,5.0
+1085,2025-05-14,Vitamins,Caregiver Order,9319.66,27.18,1,4.2
+1086,2025-05-14,Heart Care,Caregiver Order,3314.08,4.32,1,4.2
+1087,2025-05-14,Skin Care,Caregiver Order,3306.77,18.11,0,5.0
+1088,2025-05-14,Asthma Care,New Patient,3820.16,25.54,0,4.3
+1089,2025-05-14,Diabetes Care,New Patient,3805.15,17.13,1,5.0
+1090,2025-05-15,Skin Care,Senior Citizen,4751.33,13.1,0,3.7
+1091,2025-05-15,Skin Care,Chronic Care,10348.85,58.52,1,5.0
+1092,2025-05-15,Skin Care,Chronic Care,5971.34,66.0,1,4.5
+1093,2025-05-15,Thyroid Care,Caregiver Order,5685.72,34.37,1,3.7
+1094,2025-05-16,Skin Care,Caregiver Order,4767.18,27.54,0,3.9
+1095,2025-05-16,Diabetes Care,Senior Citizen,3062.43,24.08,0,4.0
+1096,2025-05-16,Diabetes Care,New Patient,3312.17,7.31,0,4.2
+1097,2025-05-16,Asthma Care,Chronic Care,4601.14,32.42,0,3.9
+1098,2025-05-16,Diabetes Care,Senior Citizen,4113.09,53.84,1,2.9
+1099,2025-05-16,Skin Care,Caregiver Order,7932.36,52.73,1,4.0
+1100,2025-05-17,Diabetes Care,Chronic Care,4638.8,38.48,0,4.2
+1101,2025-05-17,Diabetes Care,New Patient,4083.04,26.13,1,4.0
+1102,2025-05-17,Skin Care,Caregiver Order,5917.0,35.41,0,3.2
+1103,2025-05-17,Asthma Care,Caregiver Order,5359.87,20.74,1,3.9
+1104,2025-05-17,Heart Care,Chronic Care,4111.35,13.91,0,4.0
+1105,2025-05-17,Diabetes Care,Chronic Care,3388.55,33.67,1,3.6
+1106,2025-05-17,Diabetes Care,Chronic Care,4357.48,34.86,0,2.3
+1107,2025-05-18,Vitamins,Caregiver Order,10348.85,51.05,1,3.5
+1108,2025-05-18,Vitamins,Chronic Care,8791.48,50.66,1,3.8
+1109,2025-05-18,Asthma Care,Chronic Care,6874.21,36.08,1,4.3
+1110,2025-05-18,Heart Care,Caregiver Order,5308.24,57.2,1,3.7
+1111,2025-05-19,Heart Care,Chronic Care,3935.92,9.79,1,4.1
+1112,2025-05-19,Asthma Care,Caregiver Order,8280.85,32.0,1,3.4
+1113,2025-05-19,Thyroid Care,Chronic Care,3824.66,36.57,0,4.8
+1114,2025-05-20,Skin Care,Caregiver Order,9086.87,60.78,1,3.9
+1115,2025-05-20,Heart Care,Chronic Care,5775.77,49.16,0,4.0
+1116,2025-05-20,Heart Care,Chronic Care,2626.55,23.24,0,3.4
+1117,2025-05-20,Asthma Care,Chronic Care,5220.77,26.66,0,3.8
+1118,2025-05-20,Asthma Care,New Patient,3419.8,18.05,1,4.5
+1119,2025-05-20,Diabetes Care,Caregiver Order,953.57,6.02,1,4.9
+1120,2025-05-20,Diabetes Care,New Patient,3438.52,7.18,0,4.1
+1121,2025-05-20,Vitamins,New Patient,10348.85,34.19,1,3.2
+1122,2025-05-20,Skin Care,New Patient,4916.02,24.63,0,3.2
+1123,2025-05-20,Thyroid Care,New Patient,6917.54,34.38,0,3.8
+1124,2025-05-20,Heart Care,Chronic Care,2972.21,32.76,1,3.8
+1125,2025-05-20,Heart Care,Chronic Care,3646.34,14.85,0,4.3
+1126,2025-05-20,Diabetes Care,Caregiver Order,4846.16,4.81,1,5.0
+1127,2025-05-21,Skin Care,Caregiver Order,8427.65,40.55,1,4.5
+1128,2025-05-21,Asthma Care,Chronic Care,6680.46,43.0,1,3.1
+1129,2025-05-21,Vitamins,Caregiver Order,5689.9,20.37,0,3.7
+1130,2025-05-21,Diabetes Care,New Patient,3185.51,14.44,0,2.8
+1131,2025-05-21,Heart Care,Chronic Care,4557.77,48.15,1,3.9
+1132,2025-05-21,Diabetes Care,Caregiver Order,1208.37,9.79,1,4.2
+1133,2025-05-21,Skin Care,New Patient,5346.81,14.48,1,3.3
+1134,2025-05-21,Skin Care,Chronic Care,5323.85,64.24,0,5.0
+1135,2025-05-21,Asthma Care,New Patient,6238.34,16.74,1,4.0
+1136,2025-05-22,Diabetes Care,Senior Citizen,3752.56,26.83,1,3.9
+1137,2025-05-22,Vitamins,Chronic Care,6094.74,27.32,1,4.9
+1138,2025-05-22,Asthma Care,Senior Citizen,5848.42,32.55,1,4.1
+1139,2025-05-22,Thyroid Care,Chronic Care,1743.58,48.31,0,4.0
+1140,2025-05-22,Diabetes Care,New Patient,4521.85,0.0,1,3.5
+1141,2025-05-22,Diabetes Care,Caregiver Order,1520.72,11.02,0,4.5
+1142,2025-05-22,Diabetes Care,Chronic Care,54.45,62.05,1,4.2
+1143,2025-05-22,Asthma Care,Senior Citizen,8302.57,38.28,1,3.2
+1144,2025-05-22,Heart Care,Caregiver Order,4161.12,33.99,1,4.4
+1145,2025-05-22,Asthma Care,Senior Citizen,9463.75,18.22,0,4.1
+1146,2025-05-23,Asthma Care,Senior Citizen,6188.73,36.04,1,4.8
+1147,2025-05-23,Diabetes Care,Caregiver Order,4099.74,31.59,0,3.7
+1148,2025-05-23,Heart Care,Caregiver Order,4221.51,22.02,1,3.8
+1149,2025-05-23,Heart Care,Caregiver Order,1932.24,31.35,1,3.7
+1150,2025-05-23,Diabetes Care,Caregiver Order,1377.88,21.97,0,3.5
+1151,2025-05-24,Vitamins,New Patient,10348.85,24.78,1,4.2
+1152,2025-05-24,Heart Care,Chronic Care,1377.26,0.0,1,3.6
+1153,2025-05-24,Diabetes Care,Senior Citizen,4025.92,46.62,1,3.8
+1154,2025-05-24,Heart Care,New Patient,2864.14,9.52,0,3.5
+1155,2025-05-24,Heart Care,Chronic Care,4651.53,36.49,1,4.4
+1156,2025-05-24,Heart Care,Senior Citizen,4015.49,24.72,1,4.6
+1157,2025-05-24,Diabetes Care,Chronic Care,3827.89,42.42,1,3.5
+1158,2025-05-24,Diabetes Care,Caregiver Order,3716.53,47.03,1,3.8
+1159,2025-05-24,Thyroid Care,New Patient,2355.74,19.44,1,2.9
+1160,2025-05-25,Heart Care,Senior Citizen,5107.5,50.99,0,3.7
+1161,2025-05-25,Skin Care,New Patient,4605.05,23.54,0,4.0
+1162,2025-05-25,Vitamins,Senior Citizen,8805.48,55.34,1,4.7
+1163,2025-05-25,Asthma Care,Chronic Care,54.45,14.07,0,3.7
+1164,2025-05-25,Asthma Care,New Patient,4800.5,46.02,1,3.8
+1165,2025-05-25,Asthma Care,Chronic Care,2356.45,42.57,0,3.7
+1166,2025-05-26,Thyroid Care,Senior Citizen,6472.0,30.3,0,3.0
+1167,2025-05-26,Skin Care,Caregiver Order,3570.68,36.05,1,5.0
+1168,2025-05-26,Vitamins,Chronic Care,7440.99,34.59,1,3.8
+1169,2025-05-26,Thyroid Care,New Patient,3921.57,45.0,0,3.1
+1170,2025-05-26,Thyroid Care,Caregiver Order,2216.76,24.77,0,3.9
+1171,2025-05-27,Thyroid Care,Caregiver Order,4637.45,34.73,1,4.6
+1172,2025-05-27,Vitamins,Senior Citizen,2256.3,2.75,1,4.1
+1173,2025-05-27,Asthma Care,Senior Citizen,5269.66,6.51,0,4.6
+1174,2025-05-27,Vitamins,New Patient,9608.2,30.11,1,4.3
+1175,2025-05-27,Thyroid Care,Chronic Care,4337.25,10.5,0,3.8
+1176,2025-05-27,Vitamins,New Patient,5494.47,35.14,0,3.7
+1177,2025-05-27,Heart Care,Caregiver Order,5142.45,55.04,1,2.9
+1178,2025-05-28,Vitamins,Senior Citizen,7373.67,26.7,1,4.0
+1179,2025-05-28,Heart Care,New Patient,3717.87,16.68,1,4.7
+1180,2025-05-28,Diabetes Care,Caregiver Order,2726.24,7.87,1,3.6
+1181,2025-05-28,Diabetes Care,New Patient,5627.01,29.83,1,5.0
+1182,2025-05-28,Thyroid Care,New Patient,1546.57,6.04,0,3.0
+1183,2025-05-28,Diabetes Care,Caregiver Order,3946.86,22.72,0,3.5
+1184,2025-05-28,Diabetes Care,New Patient,1208.73,0.0,0,3.6
+1185,2025-05-29,Heart Care,Chronic Care,6054.15,30.94,0,4.0
+1186,2025-05-29,Asthma Care,Caregiver Order,6477.27,35.18,0,4.4
+1187,2025-05-29,Asthma Care,Senior Citizen,6021.14,32.32,1,4.8
+1188,2025-05-29,Skin Care,New Patient,5675.82,49.07,1,3.2
+1189,2025-05-29,Asthma Care,New Patient,2996.29,20.86,0,3.7
+1190,2025-05-29,Heart Care,Chronic Care,3982.33,20.05,0,3.9
+1191,2025-05-29,Heart Care,Caregiver Order,5510.02,26.55,0,4.1
+1192,2025-05-29,Thyroid Care,Caregiver Order,613.37,4.85,0,4.5
+1193,2025-05-30,Diabetes Care,Senior Citizen,3899.28,27.0,1,4.8
+1194,2025-05-30,Vitamins,Chronic Care,10348.85,18.47,1,4.5
+1195,2025-05-30,Skin Care,Caregiver Order,6427.22,52.02,0,3.3
+1196,2025-05-30,Asthma Care,Senior Citizen,5841.04,21.65,0,3.8
+1197,2025-05-30,Heart Care,Senior Citizen,4553.76,24.4,1,3.8
+1198,2025-05-30,Skin Care,Chronic Care,8882.53,40.7,0,4.4
+1199,2025-05-30,Skin Care,New Patient,5982.18,32.04,1,3.7
+1200,2025-05-30,Vitamins,New Patient,8017.88,41.73,1,4.9
+1201,2025-05-30,Asthma Care,Caregiver Order,2991.02,42.9,0,4.1
+1202,2025-05-30,Skin Care,Caregiver Order,7265.84,37.05,1,3.5
+1203,2025-05-31,Asthma Care,New Patient,3638.86,35.97,0,3.6
+1204,2025-05-31,Asthma Care,Senior Citizen,6953.91,28.69,1,4.8
+1205,2025-05-31,Heart Care,Senior Citizen,3017.11,22.25,1,3.6
+1206,2025-05-31,Asthma Care,Caregiver Order,7801.62,12.31,1,4.4
+1207,2025-05-31,Thyroid Care,Caregiver Order,10348.85,41.27,1,5.0
+1208,2025-05-31,Thyroid Care,New Patient,6439.87,17.91,1,3.6
+1209,2025-05-31,Diabetes Care,Senior Citizen,4646.8,32.06,0,3.0
+1210,2025-05-31,Vitamins,Chronic Care,10341.24,62.84,1,4.2
+1211,2025-06-01,Thyroid Care,New Patient,6533.41,34.36,1,5.0
+1212,2025-06-01,Asthma Care,Chronic Care,3295.51,48.07,0,3.8
+1213,2025-06-01,Vitamins,Caregiver Order,9176.93,47.89,1,3.5
+1214,2025-06-01,Heart Care,New Patient,2688.0,22.38,0,4.3
+1215,2025-06-01,Thyroid Care,New Patient,6958.9,58.82,0,3.3
+1216,2025-06-01,Diabetes Care,Caregiver Order,5365.54,6.78,0,4.1
+1217,2025-06-01,Asthma Care,Chronic Care,5891.47,27.31,1,5.0
+1218,2025-06-01,Thyroid Care,Chronic Care,9070.43,62.46,1,4.5
+1219,2025-06-01,Thyroid Care,New Patient,3393.35,26.92,1,3.6
+1220,2025-06-02,Thyroid Care,New Patient,2221.57,31.99,0,5.0
+1221,2025-06-02,Diabetes Care,Senior Citizen,3958.32,14.78,0,3.9
+1222,2025-06-02,Asthma Care,New Patient,5858.28,40.91,0,3.0
+1223,2025-06-02,Heart Care,Chronic Care,3883.34,33.72,1,4.0
+1224,2025-06-02,Diabetes Care,New Patient,3587.99,10.53,1,4.2
+1225,2025-06-02,Thyroid Care,Chronic Care,4664.41,35.32,1,4.6
+1226,2025-06-02,Thyroid Care,Senior Citizen,3339.77,31.58,0,4.1
+1227,2025-06-02,Heart Care,Caregiver Order,5671.9,22.39,1,3.0
+1228,2025-06-02,Skin Care,New Patient,7206.2,34.43,1,4.5
+1229,2025-06-02,Diabetes Care,Chronic Care,2209.95,9.19,1,3.7
+1230,2025-06-02,Heart Care,Chronic Care,3430.92,24.83,1,4.9
+1231,2025-06-02,Heart Care,Senior Citizen,3538.12,20.11,1,4.1
+1232,2025-06-02,Diabetes Care,Senior Citizen,4628.46,22.39,0,3.4
+1233,2025-06-03,Heart Care,Senior Citizen,2489.06,21.97,0,5.0
+1234,2025-06-03,Thyroid Care,New Patient,3983.64,3.59,1,4.4
+1235,2025-06-03,Vitamins,Senior Citizen,5408.59,36.39,1,4.0
+1236,2025-06-03,Thyroid Care,New Patient,2825.83,35.02,1,3.7
+1237,2025-06-03,Asthma Care,Chronic Care,9238.05,55.99,0,2.9
+1238,2025-06-03,Diabetes Care,Caregiver Order,4479.61,24.79,0,3.4
+1239,2025-06-03,Vitamins,Chronic Care,8727.63,59.79,1,4.1
+1240,2025-06-03,Diabetes Care,New Patient,1213.84,12.36,0,4.9
+1241,2025-06-03,Diabetes Care,Senior Citizen,4391.81,13.84,1,5.0
+1242,2025-06-03,Diabetes Care,Caregiver Order,54.45,18.2,1,3.1
+1243,2025-06-03,Vitamins,New Patient,10348.85,41.35,1,4.9
+1244,2025-06-04,Diabetes Care,Senior Citizen,1991.18,21.71,1,3.4
+1245,2025-06-04,Diabetes Care,Senior Citizen,1999.39,26.56,0,4.5
+1246,2025-06-04,Asthma Care,New Patient,8731.68,66.0,1,4.1
+1247,2025-06-04,Asthma Care,New Patient,5028.66,37.54,1,5.0
+1248,2025-06-04,Heart Care,New Patient,4748.91,18.7,0,5.0
+1249,2025-06-04,Vitamins,Chronic Care,4847.94,39.39,1,4.1
+1250,2025-06-04,Diabetes Care,Senior Citizen,893.5,28.41,1,4.4
+1251,2025-06-04,Diabetes Care,Caregiver Order,3254.04,29.88,1,4.6
+1252,2025-06-05,Thyroid Care,Senior Citizen,6161.11,33.88,0,4.6
+1253,2025-06-05,Asthma Care,Senior Citizen,3862.31,12.54,0,3.9
+1254,2025-06-05,Vitamins,New Patient,4598.99,39.3,1,3.8
+1255,2025-06-05,Skin Care,Caregiver Order,8916.68,22.58,1,3.9
+1256,2025-06-05,Skin Care,New Patient,4336.83,20.09,0,3.9
+1257,2025-06-05,Asthma Care,Chronic Care,3743.06,25.13,1,4.5
+1258,2025-06-05,Vitamins,Chronic Care,7980.19,58.78,1,4.7
+1259,2025-06-05,Vitamins,Senior Citizen,9368.69,25.25,1,3.9
+1260,2025-06-05,Diabetes Care,Senior Citizen,4676.52,12.08,0,4.0
+1261,2025-06-05,Asthma Care,Senior Citizen,6370.16,47.1,1,4.2
+1262,2025-06-05,Skin Care,Chronic Care,7049.09,19.78,1,3.6
+1263,2025-06-05,Thyroid Care,Chronic Care,4537.14,27.96,1,3.9
+1264,2025-06-05,Vitamins,Senior Citizen,8339.72,19.78,0,3.5
+1265,2025-06-06,Vitamins,Senior Citizen,3984.51,15.24,1,3.8
+1266,2025-06-06,Vitamins,Caregiver Order,4690.22,35.3,1,3.6
+1267,2025-06-06,Vitamins,Caregiver Order,10176.16,34.46,1,3.9
+1268,2025-06-06,Vitamins,Senior Citizen,7998.04,58.62,1,3.5
+1269,2025-06-06,Asthma Care,New Patient,4502.65,11.88,1,3.7
+1270,2025-06-06,Asthma Care,Senior Citizen,5168.18,27.29,0,3.6
+1271,2025-06-06,Vitamins,Senior Citizen,10348.85,55.87,0,4.2
+1272,2025-06-06,Diabetes Care,New Patient,4571.44,48.2,0,3.2
+1273,2025-06-06,Vitamins,Chronic Care,8039.81,24.74,1,4.2
+1274,2025-06-06,Asthma Care,Chronic Care,4582.53,58.55,1,4.3
+1275,2025-06-06,Vitamins,Senior Citizen,7173.87,41.75,1,4.4
+1276,2025-06-06,Diabetes Care,Caregiver Order,3473.05,24.56,1,4.0
+1277,2025-06-06,Skin Care,New Patient,673.22,27.65,0,4.3
+1278,2025-06-06,Diabetes Care,Caregiver Order,3427.9,19.59,1,5.0
+1279,2025-06-06,Heart Care,Caregiver Order,5489.47,30.15,1,3.6
+1280,2025-06-07,Diabetes Care,Chronic Care,4724.19,24.85,1,3.9
+1281,2025-06-07,Skin Care,New Patient,7157.18,0.0,0,4.0
+1282,2025-06-07,Diabetes Care,Senior Citizen,2960.85,4.61,1,4.8
+1283,2025-06-07,Vitamins,Senior Citizen,9783.98,14.42,1,3.2
+1284,2025-06-07,Vitamins,Senior Citizen,10348.85,36.55,1,4.7
+1285,2025-06-07,Diabetes Care,Senior Citizen,834.13,19.19,1,4.0
+1286,2025-06-07,Heart Care,Caregiver Order,809.48,24.12,0,4.2
+1287,2025-06-07,Vitamins,New Patient,6838.58,37.02,0,3.1
+1288,2025-06-07,Heart Care,Senior Citizen,4945.87,15.83,1,4.1
+1289,2025-06-07,Thyroid Care,Caregiver Order,4086.63,41.2,1,4.5
+1290,2025-06-07,Vitamins,New Patient,9596.01,44.03,1,4.8
+1291,2025-06-08,Diabetes Care,Caregiver Order,3453.51,34.37,1,4.2
+1292,2025-06-08,Diabetes Care,Chronic Care,3969.12,21.0,1,4.2
+1293,2025-06-08,Diabetes Care,Chronic Care,5033.98,40.45,1,4.5
+1294,2025-06-08,Diabetes Care,Caregiver Order,1515.24,41.35,1,2.7
+1295,2025-06-08,Vitamins,New Patient,9806.89,17.07,0,3.6
+1296,2025-06-08,Heart Care,New Patient,4445.39,16.19,1,3.7
+1297,2025-06-08,Thyroid Care,Chronic Care,3373.83,15.9,1,3.7
+1298,2025-06-08,Vitamins,Chronic Care,5321.5,27.1,0,3.4
+1299,2025-06-08,Diabetes Care,Caregiver Order,2595.06,28.82,0,4.6
+1300,2025-06-08,Heart Care,New Patient,4414.07,43.95,1,4.0
+1301,2025-06-09,Thyroid Care,Senior Citizen,8831.09,18.04,0,4.3
+1302,2025-06-09,Skin Care,Chronic Care,4938.7,27.64,1,3.4
+1303,2025-06-09,Diabetes Care,Chronic Care,412.35,15.59,0,4.2
+1304,2025-06-09,Thyroid Care,New Patient,5700.1,30.09,0,4.2
+1305,2025-06-09,Skin Care,Senior Citizen,4046.18,11.26,1,3.6
+1306,2025-06-09,Heart Care,Caregiver Order,4251.02,23.83,1,4.5
+1307,2025-06-09,Thyroid Care,New Patient,1761.12,18.56,1,4.1
+1308,2025-06-09,Heart Care,Chronic Care,4366.79,24.89,1,5.0
+1309,2025-06-09,Thyroid Care,Senior Citizen,6904.54,42.39,0,4.7
+1310,2025-06-09,Diabetes Care,Senior Citizen,4704.47,31.49,1,4.4
+1311,2025-06-09,Asthma Care,Caregiver Order,7235.86,28.95,0,3.4
+1312,2025-06-09,Diabetes Care,Chronic Care,763.1,27.88,0,3.5
+1313,2025-06-09,Vitamins,Chronic Care,4334.46,13.85,1,5.0
+1314,2025-06-09,Diabetes Care,Chronic Care,3909.89,32.77,1,4.7
+1315,2025-06-09,Diabetes Care,Caregiver Order,3026.41,17.62,0,3.6
+1316,2025-06-10,Diabetes Care,New Patient,4082.1,25.65,1,4.5
+1317,2025-06-10,Diabetes Care,Caregiver Order,5071.32,32.27,0,3.8
+1318,2025-06-10,Heart Care,New Patient,6096.53,21.9,1,3.8
+1319,2025-06-10,Skin Care,Chronic Care,2764.35,25.75,0,3.5
+1320,2025-06-10,Asthma Care,Senior Citizen,7839.94,40.88,0,3.5
+1321,2025-06-10,Vitamins,Chronic Care,3402.95,31.52,0,3.9
+1322,2025-06-10,Diabetes Care,New Patient,4552.35,48.61,1,3.6
+1323,2025-06-10,Diabetes Care,Senior Citizen,4111.49,36.66,0,4.2
+1324,2025-06-10,Vitamins,Senior Citizen,9634.62,45.77,1,4.9
+1325,2025-06-11,Vitamins,New Patient,4131.19,31.63,1,4.1
+1326,2025-06-11,Diabetes Care,Chronic Care,2137.07,11.81,1,5.0
+1327,2025-06-11,Vitamins,New Patient,5977.78,44.63,1,4.5
+1328,2025-06-11,Thyroid Care,New Patient,5505.95,35.05,1,4.1
+1329,2025-06-11,Diabetes Care,New Patient,1906.6,39.9,1,3.9
+1330,2025-06-11,Heart Care,New Patient,3391.85,33.56,1,5.0
+1331,2025-06-11,Thyroid Care,Chronic Care,6545.75,21.28,0,4.3
+1332,2025-06-11,Skin Care,Senior Citizen,4412.16,29.02,1,4.7
+1333,2025-06-12,Diabetes Care,Chronic Care,2721.41,16.45,1,4.0
+1334,2025-06-12,Thyroid Care,New Patient,5915.7,21.62,1,5.0
+1335,2025-06-12,Thyroid Care,Senior Citizen,4620.99,44.33,1,4.3
+1336,2025-06-12,Thyroid Care,Caregiver Order,4728.18,36.01,1,3.7
+1337,2025-06-13,Asthma Care,New Patient,5267.87,50.16,1,4.3
+1338,2025-06-13,Asthma Care,Chronic Care,4881.28,38.3,0,3.4
+1339,2025-06-13,Heart Care,Caregiver Order,4636.32,35.75,0,4.3
+1340,2025-06-13,Thyroid Care,New Patient,3532.48,18.7,1,4.5
+1341,2025-06-13,Diabetes Care,Chronic Care,3051.06,11.71,1,3.7
+1342,2025-06-13,Asthma Care,New Patient,4422.6,45.5,1,2.9
+1343,2025-06-13,Thyroid Care,Chronic Care,5309.84,18.98,0,4.5
+1344,2025-06-14,Asthma Care,New Patient,5322.46,50.05,0,3.9
+1345,2025-06-14,Diabetes Care,Senior Citizen,5051.7,32.38,1,4.5
+1346,2025-06-14,Thyroid Care,Caregiver Order,3053.27,28.43,0,3.7
+1347,2025-06-14,Heart Care,Caregiver Order,6039.71,30.1,0,4.5
+1348,2025-06-14,Asthma Care,Senior Citizen,3295.1,22.28,0,5.0
+1349,2025-06-14,Thyroid Care,New Patient,5290.72,35.41,1,3.1
+1350,2025-06-14,Vitamins,Chronic Care,8111.1,44.08,1,5.0
+1351,2025-06-14,Asthma Care,Caregiver Order,5977.14,45.7,1,5.0
+1352,2025-06-15,Vitamins,New Patient,6297.5,43.13,1,3.0
+1353,2025-06-15,Asthma Care,New Patient,5656.06,22.75,1,4.3
+1354,2025-06-15,Thyroid Care,New Patient,7159.32,44.2,1,4.5
+1355,2025-06-15,Heart Care,New Patient,5204.82,46.9,0,3.5
+1356,2025-06-15,Diabetes Care,Chronic Care,2621.71,37.8,1,4.6
+1357,2025-06-15,Asthma Care,New Patient,7609.81,37.91,1,4.7
+1358,2025-06-15,Skin Care,Senior Citizen,7654.82,47.06,1,4.2
+1359,2025-06-15,Heart Care,Senior Citizen,4212.59,13.06,1,4.4
+1360,2025-06-15,Diabetes Care,Caregiver Order,3206.67,33.5,1,5.0
+1361,2025-06-15,Heart Care,Chronic Care,4753.34,34.54,0,3.0
+1362,2025-06-16,Heart Care,Caregiver Order,3182.85,7.91,1,3.7
+1363,2025-06-16,Vitamins,Chronic Care,7880.36,66.0,0,4.6
+1364,2025-06-16,Thyroid Care,New Patient,6713.85,46.99,1,4.0
+1365,2025-06-16,Thyroid Care,Senior Citizen,4502.75,41.02,0,4.0
+1366,2025-06-16,Diabetes Care,Chronic Care,3041.35,11.4,0,4.5
+1367,2025-06-16,Vitamins,New Patient,10309.97,21.6,0,2.8
+1368,2025-06-16,Skin Care,Chronic Care,2628.32,24.09,1,3.4
+1369,2025-06-16,Vitamins,Chronic Care,4915.08,14.98,1,5.0
+1370,2025-06-16,Skin Care,Senior Citizen,4645.56,44.64,0,3.8
+1371,2025-06-17,Vitamins,Senior Citizen,6710.48,14.8,0,5.0
+1372,2025-06-17,Diabetes Care,New Patient,4025.53,32.59,0,4.1
+1373,2025-06-17,Thyroid Care,Chronic Care,4779.06,31.99,1,4.3
+1374,2025-06-17,Diabetes Care,Caregiver Order,1280.72,25.79,1,4.4
+1375,2025-06-17,Heart Care,Senior Citizen,4695.05,31.8,1,5.0
+1376,2025-06-17,Asthma Care,Senior Citizen,5638.81,49.62,1,3.2
+1377,2025-06-17,Thyroid Care,Caregiver Order,7949.36,34.29,1,4.7
+1378,2025-06-17,Diabetes Care,Chronic Care,3383.54,3.17,0,4.0
+1379,2025-06-18,Thyroid Care,Caregiver Order,6090.34,47.55,0,3.3
+1380,2025-06-18,Vitamins,Caregiver Order,10348.85,40.22,1,3.4
+1381,2025-06-18,Thyroid Care,Chronic Care,6333.07,37.39,1,4.5
+1382,2025-06-18,Asthma Care,Chronic Care,8311.37,25.02,1,5.0
+1383,2025-06-19,Thyroid Care,Caregiver Order,5089.02,13.12,0,3.6
+1384,2025-06-19,Thyroid Care,Caregiver Order,3351.94,9.37,1,3.6
+1385,2025-06-19,Vitamins,New Patient,6567.46,61.23,1,3.6
+1386,2025-06-19,Thyroid Care,Caregiver Order,2687.75,33.29,1,4.6
+1387,2025-06-19,Heart Care,Caregiver Order,3355.84,20.25,0,3.8
+1388,2025-06-19,Diabetes Care,New Patient,2351.17,36.81,1,3.4
+1389,2025-06-19,Thyroid Care,Caregiver Order,6655.13,32.8,1,4.6
+1390,2025-06-20,Diabetes Care,New Patient,2815.9,28.36,0,4.4
+1391,2025-06-20,Heart Care,Senior Citizen,4262.83,32.04,1,3.4
+1392,2025-06-20,Diabetes Care,New Patient,3678.13,29.28,1,4.8
+1393,2025-06-20,Vitamins,Caregiver Order,6833.92,28.38,1,2.6
+1394,2025-06-20,Asthma Care,Caregiver Order,7404.86,37.65,0,4.5
+1395,2025-06-20,Thyroid Care,Caregiver Order,5071.53,24.72,0,4.1
+1396,2025-06-20,Thyroid Care,Senior Citizen,3276.67,13.09,0,3.7
+1397,2025-06-21,Diabetes Care,Chronic Care,468.42,9.46,1,4.5
+1398,2025-06-21,Skin Care,Chronic Care,4428.69,35.24,0,3.8
+1399,2025-06-21,Diabetes Care,Caregiver Order,4621.34,2.92,0,4.5
+1400,2025-06-21,Asthma Care,Chronic Care,6207.95,43.48,1,4.8
+1401,2025-06-21,Diabetes Care,Chronic Care,2658.34,23.45,0,3.8
+1402,2025-06-21,Asthma Care,Senior Citizen,7624.39,66.0,1,4.6
+1403,2025-06-21,Diabetes Care,Caregiver Order,4782.6,37.18,1,4.5
+1404,2025-06-21,Skin Care,Senior Citizen,9884.86,34.83,1,3.2
+1405,2025-06-21,Diabetes Care,Chronic Care,1990.58,24.33,1,4.9
+1406,2025-06-21,Skin Care,Senior Citizen,9117.11,48.96,1,4.5
+1407,2025-06-22,Diabetes Care,Chronic Care,3476.63,48.72,0,3.8
+1408,2025-06-22,Diabetes Care,New Patient,4563.21,42.25,0,4.7
+1409,2025-06-22,Vitamins,Chronic Care,9693.86,45.94,1,4.7
+1410,2025-06-22,Skin Care,Caregiver Order,6065.31,32.9,1,5.0
+1411,2025-06-22,Heart Care,New Patient,5853.36,40.76,0,3.6
+1412,2025-06-22,Diabetes Care,Caregiver Order,3006.59,35.05,1,5.0
+1413,2025-06-22,Thyroid Care,New Patient,4651.84,45.04,0,4.9
+1414,2025-06-23,Diabetes Care,Senior Citizen,1655.13,19.35,1,4.0
+1415,2025-06-23,Vitamins,Senior Citizen,6832.97,38.38,0,3.9
+1416,2025-06-23,Thyroid Care,Senior Citizen,9435.38,55.75,1,3.3
+1417,2025-06-23,Skin Care,New Patient,6826.51,50.13,0,3.0
+1418,2025-06-23,Asthma Care,New Patient,1621.66,44.03,1,3.8
+1419,2025-06-23,Asthma Care,New Patient,8206.28,0.0,0,4.0
+1420,2025-06-23,Skin Care,Senior Citizen,2817.86,37.97,1,3.2
+1421,2025-06-24,Thyroid Care,Senior Citizen,3296.42,14.07,1,4.6
+1422,2025-06-24,Thyroid Care,Caregiver Order,6593.15,42.26,1,5.0
+1423,2025-06-24,Thyroid Care,New Patient,2159.74,23.4,1,5.0
+1424,2025-06-24,Thyroid Care,Caregiver Order,4676.51,32.9,1,3.4
+1425,2025-06-24,Asthma Care,Caregiver Order,6856.85,26.85,0,4.5
+1426,2025-06-24,Diabetes Care,Chronic Care,2789.99,38.92,0,4.4
+1427,2025-06-24,Thyroid Care,Chronic Care,6016.59,51.26,1,4.6
+1428,2025-06-24,Asthma Care,New Patient,7263.43,55.41,0,2.7
+1429,2025-06-24,Asthma Care,Senior Citizen,5116.48,41.22,1,3.7
+1430,2025-06-25,Heart Care,Chronic Care,4552.29,53.1,1,3.1
+1431,2025-06-25,Thyroid Care,Caregiver Order,3007.34,42.68,0,4.5
+1432,2025-06-25,Diabetes Care,Chronic Care,3565.65,33.16,0,3.8
+1433,2025-06-25,Thyroid Care,Chronic Care,5857.29,22.87,1,3.9
+1434,2025-06-25,Thyroid Care,Chronic Care,3401.49,20.23,1,4.3
+1435,2025-06-25,Thyroid Care,Chronic Care,5595.85,41.87,0,3.7
+1436,2025-06-25,Diabetes Care,New Patient,2929.77,30.55,1,4.5
+1437,2025-06-25,Skin Care,Caregiver Order,5355.55,37.04,1,5.0
+1438,2025-06-25,Skin Care,New Patient,4854.34,29.26,1,3.9
+1439,2025-06-26,Asthma Care,New Patient,3538.24,33.22,1,3.5
+1440,2025-06-26,Diabetes Care,New Patient,1558.73,25.12,1,4.0
+1441,2025-06-26,Diabetes Care,New Patient,2209.51,19.75,1,4.4
+1442,2025-06-26,Skin Care,Chronic Care,7642.74,22.9,0,4.9
+1443,2025-06-27,Heart Care,Senior Citizen,4852.21,61.96,0,3.8
+1444,2025-06-27,Diabetes Care,Chronic Care,5835.51,5.0,0,3.9
+1445,2025-06-27,Skin Care,Caregiver Order,6323.44,42.58,1,4.0
+1446,2025-06-28,Heart Care,Senior Citizen,4677.76,42.81,1,3.1
+1447,2025-06-28,Thyroid Care,New Patient,4409.36,41.26,1,4.2
+1448,2025-06-28,Asthma Care,Chronic Care,6790.66,54.78,1,5.0
+1449,2025-06-28,Vitamins,Caregiver Order,6585.53,42.91,1,4.6
+1450,2025-06-28,Heart Care,New Patient,6382.53,48.93,1,5.0
+1451,2025-06-28,Vitamins,Chronic Care,7503.38,42.31,1,3.9
+1452,2025-06-28,Diabetes Care,New Patient,3223.74,28.71,0,4.5
+1453,2025-06-28,Skin Care,Chronic Care,54.45,0.0,0,3.0
+1454,2025-06-28,Diabetes Care,Chronic Care,3174.89,2.14,1,4.5
+1455,2025-06-28,Skin Care,Senior Citizen,8686.3,37.77,1,4.7
+1456,2025-06-29,Thyroid Care,Senior Citizen,3220.77,7.96,1,4.8
+1457,2025-06-29,Diabetes Care,Caregiver Order,4935.5,31.56,1,3.2
+1458,2025-06-29,Skin Care,New Patient,2991.91,23.87,1,4.9
+1459,2025-06-29,Thyroid Care,New Patient,7471.11,19.32,0,3.0
+1460,2025-06-29,Skin Care,Senior Citizen,9323.13,27.97,0,3.7
+1461,2025-06-29,Heart Care,New Patient,6174.78,34.09,1,4.5
+1462,2025-06-29,Diabetes Care,Chronic Care,2833.15,18.41,0,4.9
+1463,2025-06-29,Skin Care,New Patient,2066.17,26.22,0,4.0
+1464,2025-06-29,Heart Care,Chronic Care,3421.84,15.65,1,4.4
+1465,2025-06-29,Asthma Care,Chronic Care,7357.13,18.3,1,4.9
+1466,2025-06-29,Vitamins,Caregiver Order,9547.31,37.69,1,4.3
+1467,2025-06-30,Thyroid Care,New Patient,2857.18,15.51,1,4.1
+1468,2025-06-30,Vitamins,Caregiver Order,9137.44,51.01,1,4.3
+1469,2025-06-30,Vitamins,Senior Citizen,8622.63,30.0,1,4.3
+1470,2025-06-30,Asthma Care,Senior Citizen,2491.11,33.57,1,4.7
+1471,2025-06-30,Heart Care,Senior Citizen,3710.46,31.72,1,3.7
+1472,2025-06-30,Diabetes Care,Senior Citizen,4806.4,22.63,1,4.4
+1473,2025-06-30,Asthma Care,Caregiver Order,2685.44,33.46,1,4.1
+1474,2025-07-01,Vitamins,Chronic Care,8459.19,48.0,1,4.6
+1475,2025-07-01,Skin Care,Chronic Care,8006.7,27.56,1,4.8
+1476,2025-07-01,Asthma Care,Chronic Care,811.28,4.47,0,3.9
+1477,2025-07-01,Vitamins,Senior Citizen,8187.71,30.25,1,3.7
+1478,2025-07-01,Skin Care,Chronic Care,6687.26,47.9,1,3.4
+1479,2025-07-01,Asthma Care,New Patient,3061.51,16.06,0,3.4
+1480,2025-07-01,Diabetes Care,Caregiver Order,3697.81,25.15,1,4.6
+1481,2025-07-01,Skin Care,Chronic Care,4955.03,15.78,0,4.7
+1482,2025-07-01,Vitamins,New Patient,6281.63,37.63,1,4.1
+1483,2025-07-01,Vitamins,Chronic Care,7804.85,55.06,1,3.6
+1484,2025-07-02,Thyroid Care,Caregiver Order,3873.79,32.74,0,3.3
+1485,2025-07-02,Skin Care,New Patient,7128.06,26.36,0,3.8
+1486,2025-07-02,Diabetes Care,Caregiver Order,1485.86,15.38,0,4.3
+1487,2025-07-02,Thyroid Care,Senior Citizen,4200.48,36.85,1,3.1
+1488,2025-07-02,Heart Care,Senior Citizen,6616.34,47.07,1,4.3
+1489,2025-07-02,Diabetes Care,New Patient,3234.34,12.18,0,4.6
+1490,2025-07-02,Vitamins,Caregiver Order,10348.85,46.08,1,4.1
+1491,2025-07-02,Heart Care,Caregiver Order,3982.69,33.57,1,4.1
+1492,2025-07-03,Diabetes Care,New Patient,3283.01,8.81,1,3.9
+1493,2025-07-03,Diabetes Care,Chronic Care,3168.24,41.65,1,4.1
+1494,2025-07-03,Heart Care,Senior Citizen,4461.22,28.14,1,3.1
+1495,2025-07-03,Thyroid Care,Chronic Care,5663.34,30.2,1,4.3
+1496,2025-07-03,Asthma Care,Senior Citizen,3572.6,12.72,0,3.9
+1497,2025-07-03,Asthma Care,Chronic Care,2691.44,37.01,0,3.3
+1498,2025-07-03,Heart Care,Senior Citizen,4060.66,0.0,0,3.5
+1499,2025-07-03,Asthma Care,New Patient,2257.82,33.58,1,4.3
+1500,2025-07-03,Heart Care,New Patient,1803.06,35.16,0,3.2
+1501,2025-07-03,Skin Care,Caregiver Order,2025.98,34.69,1,3.7
+1502,2025-07-03,Diabetes Care,Chronic Care,4521.54,28.08,1,5.0
+1503,2025-07-03,Thyroid Care,Senior Citizen,2518.51,23.95,0,3.3
+1504,2025-07-03,Diabetes Care,Chronic Care,4700.99,38.71,1,4.8
+1505,2025-07-04,Diabetes Care,New Patient,4899.21,52.53,0,4.0
+1506,2025-07-04,Vitamins,Caregiver Order,6186.19,28.78,0,4.0
+1507,2025-07-04,Asthma Care,New Patient,3126.77,41.15,1,3.9
+1508,2025-07-04,Vitamins,New Patient,10348.85,36.76,1,4.9
+1509,2025-07-04,Vitamins,Chronic Care,7507.43,34.87,1,4.2
+1510,2025-07-04,Diabetes Care,Caregiver Order,1719.41,14.44,0,3.8
+1511,2025-07-04,Asthma Care,New Patient,9241.25,28.86,0,4.1
+1512,2025-07-04,Thyroid Care,New Patient,6966.42,24.97,1,3.9
+1513,2025-07-04,Skin Care,Caregiver Order,5384.9,37.66,1,3.8
+1514,2025-07-05,Diabetes Care,Chronic Care,4347.02,33.7,1,4.1
+1515,2025-07-05,Vitamins,New Patient,8704.43,25.26,0,3.6
+1516,2025-07-05,Vitamins,Senior Citizen,4672.02,38.09,1,3.3
+1517,2025-07-05,Skin Care,New Patient,5744.75,19.58,1,5.0
+1518,2025-07-05,Skin Care,Senior Citizen,7230.04,44.19,1,4.2
+1519,2025-07-05,Diabetes Care,Senior Citizen,3445.58,41.35,0,3.9
+1520,2025-07-05,Vitamins,Senior Citizen,6256.02,41.66,1,4.0
+1521,2025-07-05,Diabetes Care,Senior Citizen,4246.69,19.43,0,3.5
+1522,2025-07-05,Asthma Care,Chronic Care,3918.16,31.39,0,3.8
+1523,2025-07-05,Asthma Care,Caregiver Order,4845.84,18.49,1,4.6
+1524,2025-07-05,Vitamins,New Patient,5373.36,26.62,0,3.6
+1525,2025-07-06,Skin Care,Senior Citizen,6422.71,23.05,0,3.6
+1526,2025-07-06,Diabetes Care,Caregiver Order,3673.64,47.29,1,3.1
+1527,2025-07-06,Diabetes Care,Senior Citizen,2293.61,34.78,1,4.5
+1528,2025-07-06,Diabetes Care,Senior Citizen,5117.72,62.65,0,3.6
+1529,2025-07-06,Asthma Care,New Patient,7922.73,42.7,1,3.5
+1530,2025-07-06,Skin Care,Senior Citizen,6988.22,36.54,1,2.5
+1531,2025-07-06,Vitamins,New Patient,8393.74,16.55,1,3.9
+1532,2025-07-06,Asthma Care,Chronic Care,5908.1,38.25,1,5.0
+1533,2025-07-06,Asthma Care,Senior Citizen,6558.55,25.36,0,3.5
+1534,2025-07-06,Asthma Care,Caregiver Order,9317.29,52.39,1,4.2
+1535,2025-07-07,Heart Care,New Patient,6468.67,55.93,1,3.6
+1536,2025-07-07,Diabetes Care,Chronic Care,2261.6,22.72,0,3.9
+1537,2025-07-07,Thyroid Care,New Patient,6253.85,14.56,1,5.0
+1538,2025-07-07,Skin Care,Senior Citizen,2761.17,30.46,1,3.1
+1539,2025-07-07,Diabetes Care,Chronic Care,3359.9,15.42,0,3.7
+1540,2025-07-07,Skin Care,New Patient,6913.34,30.4,1,4.7
+1541,2025-07-07,Asthma Care,Senior Citizen,2492.57,18.66,0,4.8
+1542,2025-07-07,Heart Care,Chronic Care,4605.03,24.1,1,3.7
+1543,2025-07-07,Asthma Care,Senior Citizen,6445.17,22.77,0,3.9
+1544,2025-07-08,Diabetes Care,Senior Citizen,2017.75,33.45,0,4.5
+1545,2025-07-08,Thyroid Care,New Patient,6207.3,36.7,0,3.2
+1546,2025-07-08,Heart Care,Senior Citizen,3109.47,13.65,0,3.4
+1547,2025-07-08,Skin Care,Senior Citizen,7747.0,28.94,0,4.5
+1548,2025-07-08,Diabetes Care,Senior Citizen,3766.45,27.57,0,4.2
+1549,2025-07-08,Diabetes Care,Chronic Care,4733.19,33.15,1,2.3
+1550,2025-07-08,Thyroid Care,Senior Citizen,5314.83,5.26,0,3.8
+1551,2025-07-08,Diabetes Care,Caregiver Order,2881.31,36.19,1,4.1
+1552,2025-07-08,Vitamins,Senior Citizen,2419.97,34.77,0,3.2
+1553,2025-07-08,Skin Care,Chronic Care,6414.17,50.23,1,5.0
+1554,2025-07-08,Diabetes Care,Senior Citizen,4814.6,11.86,1,4.0
+1555,2025-07-09,Thyroid Care,Chronic Care,3711.89,20.45,0,3.3
+1556,2025-07-09,Skin Care,New Patient,9973.68,35.94,1,3.8
+1557,2025-07-09,Skin Care,New Patient,5480.06,42.29,1,4.5
+1558,2025-07-09,Diabetes Care,Senior Citizen,394.32,40.0,0,4.2
+1559,2025-07-09,Diabetes Care,Senior Citizen,2751.39,9.93,1,4.4
+1560,2025-07-09,Thyroid Care,Chronic Care,1123.29,43.52,0,2.6
+1561,2025-07-09,Asthma Care,Chronic Care,7294.42,41.25,1,4.0
+1562,2025-07-09,Thyroid Care,New Patient,3358.0,30.09,0,3.2
+1563,2025-07-09,Diabetes Care,Caregiver Order,4064.34,30.12,1,5.0
+1564,2025-07-10,Vitamins,Caregiver Order,3468.1,31.28,1,3.0
+1565,2025-07-10,Thyroid Care,Chronic Care,2228.0,32.72,1,3.3
+1566,2025-07-10,Thyroid Care,Caregiver Order,7954.57,65.8,1,3.3
+1567,2025-07-10,Asthma Care,Caregiver Order,9398.38,11.67,1,5.0
+1568,2025-07-10,Diabetes Care,New Patient,3704.51,14.82,1,4.5
+1569,2025-07-10,Asthma Care,Chronic Care,3539.34,33.46,0,4.6
+1570,2025-07-10,Vitamins,New Patient,7802.12,35.95,0,3.9
+1571,2025-07-10,Vitamins,Senior Citizen,7254.09,33.76,1,4.4
+1572,2025-07-11,Diabetes Care,Senior Citizen,1894.78,24.62,1,3.3
+1573,2025-07-11,Diabetes Care,New Patient,3580.49,14.56,1,5.0
+1574,2025-07-11,Skin Care,New Patient,6230.78,66.0,1,4.1
+1575,2025-07-11,Asthma Care,Chronic Care,8108.08,54.08,0,3.8
+1576,2025-07-11,Vitamins,Caregiver Order,10348.85,59.69,1,3.8
+1577,2025-07-11,Vitamins,Chronic Care,7534.94,37.85,1,3.6
+1578,2025-07-11,Asthma Care,Caregiver Order,4260.49,25.35,1,3.9
+1579,2025-07-11,Vitamins,Chronic Care,3935.07,44.99,0,4.2
+1580,2025-07-11,Asthma Care,New Patient,5646.91,19.18,0,4.2
+1581,2025-07-11,Skin Care,Caregiver Order,773.27,14.57,1,4.1
+1582,2025-07-11,Thyroid Care,Caregiver Order,6034.62,59.56,0,2.9
+1583,2025-07-11,Heart Care,New Patient,3935.46,32.71,1,4.1
+1584,2025-07-11,Diabetes Care,New Patient,2036.86,21.76,0,3.9
+1585,2025-07-11,Skin Care,Chronic Care,6420.0,1.16,0,3.8
+1586,2025-07-12,Thyroid Care,Chronic Care,3762.67,0.0,0,3.6
+1587,2025-07-12,Skin Care,New Patient,3457.38,31.54,1,3.8
+1588,2025-07-12,Asthma Care,Chronic Care,2066.21,10.19,0,4.0
+1589,2025-07-12,Skin Care,New Patient,4227.21,35.37,0,3.3
+1590,2025-07-12,Vitamins,New Patient,7156.35,43.98,1,3.1
+1591,2025-07-12,Vitamins,New Patient,7267.62,37.03,1,4.2
+1592,2025-07-13,Diabetes Care,New Patient,3513.68,39.35,1,4.5
+1593,2025-07-13,Thyroid Care,Caregiver Order,5334.78,25.24,0,5.0
+1594,2025-07-13,Skin Care,Caregiver Order,5687.34,17.1,0,3.7
+1595,2025-07-13,Heart Care,Chronic Care,3599.85,40.16,0,4.6
+1596,2025-07-13,Thyroid Care,New Patient,4070.83,40.24,0,4.8
+1597,2025-07-14,Vitamins,Caregiver Order,4000.2,3.3,0,3.7
+1598,2025-07-14,Vitamins,New Patient,4493.82,24.91,0,4.0
+1599,2025-07-14,Skin Care,New Patient,10348.85,45.45,1,4.9
+1600,2025-07-14,Skin Care,Senior Citizen,5842.63,28.21,1,3.6
+1601,2025-07-14,Asthma Care,Chronic Care,6976.37,9.64,1,4.0
+1602,2025-07-14,Vitamins,Chronic Care,9731.8,27.58,0,4.1
+1603,2025-07-14,Vitamins,Senior Citizen,6411.3,30.18,1,2.9
+1604,2025-07-14,Diabetes Care,Senior Citizen,5219.73,33.73,1,4.9
+1605,2025-07-14,Diabetes Care,New Patient,4626.0,32.63,0,3.9
+1606,2025-07-14,Heart Care,Chronic Care,3897.54,45.24,1,3.7
+1607,2025-07-14,Diabetes Care,Caregiver Order,2080.57,27.62,0,4.3
+1608,2025-07-15,Asthma Care,Caregiver Order,7111.55,43.54,1,4.7
+1609,2025-07-15,Heart Care,Chronic Care,3476.03,42.68,1,4.0
+1610,2025-07-15,Heart Care,Chronic Care,5183.5,7.11,1,5.0
+1611,2025-07-15,Skin Care,Senior Citizen,6036.73,24.82,1,4.4
+1612,2025-07-15,Diabetes Care,Chronic Care,2549.66,28.97,0,4.2
+1613,2025-07-15,Vitamins,Senior Citizen,3558.05,12.3,0,5.0
+1614,2025-07-15,Skin Care,New Patient,4942.56,7.88,1,3.8
+1615,2025-07-15,Asthma Care,Caregiver Order,4359.55,35.14,1,4.0
+1616,2025-07-15,Heart Care,Caregiver Order,4681.81,30.46,0,3.2
+1617,2025-07-15,Skin Care,Senior Citizen,5040.78,43.68,1,3.4
+1618,2025-07-15,Diabetes Care,New Patient,3811.08,29.23,0,2.8
+1619,2025-07-15,Skin Care,Senior Citizen,8736.22,38.41,0,3.1
+1620,2025-07-15,Thyroid Care,Senior Citizen,3329.2,41.66,1,4.0
+1621,2025-07-15,Diabetes Care,New Patient,3803.86,31.03,1,2.5
+1622,2025-07-16,Thyroid Care,Senior Citizen,5539.7,27.99,1,4.0
+1623,2025-07-16,Skin Care,New Patient,9911.96,37.98,1,3.3
+1624,2025-07-16,Skin Care,Senior Citizen,5512.31,58.18,1,3.6
+1625,2025-07-16,Asthma Care,Chronic Care,4248.37,12.83,0,3.5
+1626,2025-07-16,Heart Care,Senior Citizen,2586.98,15.8,1,4.4
+1627,2025-07-16,Asthma Care,Caregiver Order,5919.55,28.08,0,4.0
+1628,2025-07-16,Skin Care,Senior Citizen,5144.35,62.21,1,3.5
+1629,2025-07-17,Vitamins,Caregiver Order,9018.86,30.1,0,4.7
+1630,2025-07-17,Vitamins,Chronic Care,8631.69,36.81,1,5.0
+1631,2025-07-17,Thyroid Care,New Patient,4322.45,39.06,1,3.0
+1632,2025-07-17,Asthma Care,Senior Citizen,4503.57,30.59,1,5.0
+1633,2025-07-17,Skin Care,Chronic Care,8056.08,24.52,0,3.8
+1634,2025-07-17,Diabetes Care,Chronic Care,5823.44,46.81,1,4.8
+1635,2025-07-17,Diabetes Care,Chronic Care,2898.91,8.48,0,4.0
+1636,2025-07-17,Heart Care,Caregiver Order,4783.41,33.35,1,4.3
+1637,2025-07-18,Asthma Care,Senior Citizen,376.81,11.54,0,4.4
+1638,2025-07-18,Heart Care,Caregiver Order,5522.88,38.74,1,4.6
+1639,2025-07-18,Heart Care,New Patient,4912.58,31.92,1,4.2
+1640,2025-07-18,Skin Care,Chronic Care,7983.19,60.12,1,4.7
+1641,2025-07-18,Vitamins,Caregiver Order,5610.86,8.8,0,2.6
+1642,2025-07-18,Vitamins,Chronic Care,7940.95,33.37,1,5.0
+1643,2025-07-18,Asthma Care,New Patient,8343.97,4.14,0,4.7
+1644,2025-07-18,Asthma Care,Chronic Care,6070.51,9.51,0,4.2
+1645,2025-07-19,Thyroid Care,Senior Citizen,7851.93,41.0,1,3.7
+1646,2025-07-19,Vitamins,Chronic Care,8903.33,42.63,1,4.9
+1647,2025-07-19,Asthma Care,New Patient,7427.75,54.47,1,4.2
+1648,2025-07-19,Diabetes Care,Chronic Care,3383.49,9.76,1,4.9
+1649,2025-07-19,Vitamins,New Patient,5483.92,51.41,1,4.5
+1650,2025-07-20,Diabetes Care,Chronic Care,3751.35,24.95,0,2.3
+1651,2025-07-20,Thyroid Care,Chronic Care,4688.2,28.9,0,4.7
+1652,2025-07-20,Vitamins,Chronic Care,7950.51,31.57,1,3.3
+1653,2025-07-20,Asthma Care,New Patient,5111.72,30.04,0,3.9
+1654,2025-07-20,Vitamins,Chronic Care,5103.67,0.53,1,4.3
+1655,2025-07-20,Diabetes Care,Senior Citizen,1497.83,26.64,1,4.4
+1656,2025-07-21,Skin Care,Chronic Care,9601.27,46.32,1,3.4
+1657,2025-07-21,Heart Care,New Patient,5321.89,14.55,1,5.0
+1658,2025-07-21,Diabetes Care,Senior Citizen,1292.97,27.9,1,3.8
+1659,2025-07-21,Diabetes Care,Chronic Care,3284.34,41.77,1,4.7
+1660,2025-07-21,Vitamins,Chronic Care,1989.32,49.56,1,3.9
+1661,2025-07-21,Vitamins,New Patient,10348.85,28.17,1,3.2
+1662,2025-07-21,Skin Care,Chronic Care,6860.64,48.86,1,3.4
+1663,2025-07-21,Vitamins,Chronic Care,7894.82,32.83,0,4.0
+1664,2025-07-21,Asthma Care,Caregiver Order,6688.21,35.12,1,4.3
+1665,2025-07-22,Vitamins,Caregiver Order,8557.5,35.69,0,3.3
+1666,2025-07-22,Diabetes Care,Chronic Care,4844.43,36.35,0,4.5
+1667,2025-07-22,Vitamins,Caregiver Order,1657.03,25.14,1,3.9
+1668,2025-07-22,Asthma Care,New Patient,6507.88,30.44,0,4.2
+1669,2025-07-23,Heart Care,Senior Citizen,3437.64,26.62,0,5.0
+1670,2025-07-23,Skin Care,Senior Citizen,7058.79,42.29,0,2.9
+1671,2025-07-23,Heart Care,New Patient,2023.8,29.75,0,3.4
+1672,2025-07-23,Heart Care,Chronic Care,3424.48,21.57,1,4.3
+1673,2025-07-23,Heart Care,Caregiver Order,1741.1,30.3,1,2.8
+1674,2025-07-23,Diabetes Care,Chronic Care,4836.75,24.34,0,5.0
+1675,2025-07-23,Vitamins,Chronic Care,9402.4,40.16,1,5.0
+1676,2025-07-23,Vitamins,Senior Citizen,8739.58,29.53,1,4.4
+1677,2025-07-23,Vitamins,Caregiver Order,6427.54,33.4,1,4.2
+1678,2025-07-23,Vitamins,New Patient,8473.39,48.52,1,3.7
+1679,2025-07-23,Heart Care,New Patient,4771.89,33.65,1,4.0
+1680,2025-07-23,Asthma Care,New Patient,7177.01,52.14,1,3.8
+1681,2025-07-23,Heart Care,New Patient,5317.26,36.98,1,4.9
+1682,2025-07-23,Diabetes Care,Caregiver Order,4770.34,28.81,1,4.1
+1683,2025-07-23,Asthma Care,Caregiver Order,1471.97,35.64,0,2.9
+1684,2025-07-24,Diabetes Care,Caregiver Order,2389.62,38.97,1,3.5
+1685,2025-07-24,Diabetes Care,Chronic Care,5054.89,51.7,1,4.8
+1686,2025-07-24,Skin Care,Chronic Care,8715.06,39.97,0,4.0
+1687,2025-07-24,Thyroid Care,Senior Citizen,1807.84,14.59,0,2.9
+1688,2025-07-24,Diabetes Care,Chronic Care,3057.9,13.53,0,3.7
+1689,2025-07-24,Vitamins,Caregiver Order,7636.18,33.23,1,3.0
+1690,2025-07-24,Skin Care,Chronic Care,9144.26,28.77,1,4.4
+1691,2025-07-24,Thyroid Care,Chronic Care,7193.36,41.38,1,3.7
+1692,2025-07-25,Asthma Care,Senior Citizen,4932.89,14.06,0,2.9
+1693,2025-07-25,Diabetes Care,Chronic Care,3406.06,19.29,1,4.9
+1694,2025-07-25,Heart Care,Caregiver Order,4991.71,8.09,1,3.9
+1695,2025-07-25,Vitamins,Caregiver Order,8124.52,39.02,0,4.9
+1696,2025-07-25,Asthma Care,Caregiver Order,1700.34,36.4,1,3.1
+1697,2025-07-25,Skin Care,Senior Citizen,5523.25,51.0,0,5.0
+1698,2025-07-25,Heart Care,Senior Citizen,6015.44,49.14,1,2.6
+1699,2025-07-25,Thyroid Care,Caregiver Order,8431.21,53.08,1,4.2
+1700,2025-07-25,Heart Care,New Patient,2716.22,24.74,1,4.6
+1701,2025-07-26,Thyroid Care,Senior Citizen,4503.57,35.56,1,4.2
+1702,2025-07-26,Skin Care,Senior Citizen,4134.46,42.23,1,3.3
+1703,2025-07-26,Diabetes Care,New Patient,2659.29,44.01,1,3.9
+1704,2025-07-26,Asthma Care,Chronic Care,6243.46,23.42,0,3.8
+1705,2025-07-26,Asthma Care,Caregiver Order,2464.92,10.04,0,3.9
+1706,2025-07-26,Diabetes Care,Senior Citizen,2144.69,36.51,1,5.0
+1707,2025-07-26,Vitamins,Senior Citizen,5395.99,36.21,1,4.6
+1708,2025-07-27,Skin Care,Caregiver Order,6743.62,44.35,1,4.1
+1709,2025-07-27,Thyroid Care,Chronic Care,2007.37,8.29,0,3.7
+1710,2025-07-27,Diabetes Care,Chronic Care,2038.24,18.36,1,3.8
+1711,2025-07-27,Diabetes Care,Chronic Care,3181.62,0.0,1,4.3
+1712,2025-07-27,Diabetes Care,Caregiver Order,4550.74,24.89,1,4.3
+1713,2025-07-27,Vitamins,New Patient,8857.72,24.09,0,2.8
+1714,2025-07-27,Vitamins,New Patient,10348.85,34.52,1,4.9
+1715,2025-07-27,Vitamins,Chronic Care,8806.87,42.32,0,3.6
+1716,2025-07-28,Asthma Care,New Patient,810.58,29.13,1,3.1
+1717,2025-07-28,Asthma Care,Chronic Care,2618.69,32.23,1,4.2
+1718,2025-07-28,Skin Care,New Patient,5956.53,37.28,1,3.4
+1719,2025-07-28,Skin Care,Senior Citizen,8165.28,33.57,1,4.3
+1720,2025-07-29,Heart Care,New Patient,2229.34,35.7,1,5.0
+1721,2025-07-29,Thyroid Care,New Patient,7150.54,6.32,0,3.6
+1722,2025-07-29,Diabetes Care,New Patient,3697.76,33.54,1,4.8
+1723,2025-07-29,Skin Care,Caregiver Order,3516.51,31.53,0,4.4
+1724,2025-07-29,Heart Care,Senior Citizen,6438.57,33.54,1,3.1
+1725,2025-07-29,Heart Care,Senior Citizen,1804.97,15.56,0,4.4
+1726,2025-07-29,Asthma Care,Chronic Care,6235.43,44.33,1,3.2
+1727,2025-07-29,Asthma Care,Chronic Care,4988.77,40.24,1,4.8
+1728,2025-07-29,Asthma Care,Chronic Care,3518.63,33.3,1,3.9
+1729,2025-07-30,Vitamins,Chronic Care,10348.85,65.67,0,4.2
+1730,2025-07-30,Heart Care,Caregiver Order,3719.45,20.48,1,4.2
+1731,2025-07-30,Heart Care,Caregiver Order,2003.65,1.21,1,3.7
+1732,2025-07-30,Skin Care,Senior Citizen,6011.54,31.15,1,3.5
+1733,2025-07-30,Skin Care,Senior Citizen,2718.09,25.55,0,3.8
+1734,2025-07-31,Asthma Care,Chronic Care,7547.85,28.49,1,3.9
+1735,2025-07-31,Skin Care,New Patient,6109.44,20.13,1,3.5
+1736,2025-07-31,Diabetes Care,New Patient,6081.56,23.26,1,3.9
+1737,2025-07-31,Thyroid Care,Senior Citizen,5679.14,21.03,0,3.4
+1738,2025-07-31,Heart Care,Senior Citizen,2428.45,33.73,1,3.6
+1739,2025-07-31,Vitamins,Senior Citizen,6475.69,35.32,0,4.4
+1740,2025-07-31,Heart Care,Chronic Care,4320.28,40.48,0,4.3
+1741,2025-07-31,Heart Care,Senior Citizen,3884.57,32.6,1,4.8
+1742,2025-07-31,Thyroid Care,Chronic Care,4439.28,7.07,1,3.7
+1743,2025-07-31,Skin Care,Caregiver Order,2601.25,36.38,1,3.8
+1744,2025-07-31,Heart Care,Caregiver Order,4731.79,49.3,1,4.3
+1745,2025-07-31,Diabetes Care,Senior Citizen,3318.61,26.36,1,5.0
+1746,2025-07-31,Vitamins,Caregiver Order,9903.26,39.7,1,3.3
+1747,2025-08-01,Diabetes Care,Senior Citizen,4993.16,21.31,1,4.4
+1748,2025-08-01,Diabetes Care,Chronic Care,3612.0,36.88,0,2.5
+1749,2025-08-01,Diabetes Care,Senior Citizen,2963.79,31.94,1,4.2
+1750,2025-08-01,Diabetes Care,Chronic Care,3869.53,2.48,0,3.8
+1751,2025-08-01,Skin Care,Senior Citizen,6900.66,44.05,0,3.8
+1752,2025-08-01,Skin Care,Caregiver Order,10348.85,64.11,1,3.8
+1753,2025-08-01,Skin Care,Senior Citizen,10348.85,34.1,1,3.3
+1754,2025-08-01,Diabetes Care,Caregiver Order,2774.77,40.51,0,3.6
+1755,2025-08-02,Skin Care,Senior Citizen,10348.85,10.89,0,2.8
+1756,2025-08-02,Heart Care,Senior Citizen,5144.45,27.24,1,4.9
+1757,2025-08-02,Skin Care,Chronic Care,9492.86,39.32,0,4.7
+1758,2025-08-02,Skin Care,Caregiver Order,6289.89,36.53,1,2.9
+1759,2025-08-02,Diabetes Care,Caregiver Order,4656.82,32.12,0,4.0
+1760,2025-08-03,Asthma Care,Chronic Care,7948.23,55.47,0,3.6
+1761,2025-08-03,Heart Care,Chronic Care,3749.31,31.7,1,4.5
+1762,2025-08-03,Asthma Care,Chronic Care,5104.68,17.39,1,4.4
+1763,2025-08-03,Thyroid Care,New Patient,4455.62,39.25,1,4.2
+1764,2025-08-03,Heart Care,Caregiver Order,2986.89,33.17,1,5.0
+1765,2025-08-03,Diabetes Care,Caregiver Order,1431.38,40.44,1,3.4
+1766,2025-08-03,Heart Care,Senior Citizen,54.45,27.14,1,4.5
+1767,2025-08-03,Skin Care,Caregiver Order,7068.77,35.09,1,3.7
+1768,2025-08-03,Vitamins,Chronic Care,6325.66,50.18,0,3.4
+1769,2025-08-03,Skin Care,Caregiver Order,10348.85,66.0,1,4.4
+1770,2025-08-03,Asthma Care,Caregiver Order,6908.4,37.57,0,3.3
+1771,2025-08-04,Asthma Care,Senior Citizen,4565.62,41.89,0,3.9
+1772,2025-08-04,Heart Care,New Patient,5917.13,28.9,1,4.1
+1773,2025-08-04,Vitamins,Caregiver Order,7442.58,50.54,0,3.0
+1774,2025-08-04,Diabetes Care,Senior Citizen,1041.03,32.62,1,3.6
+1775,2025-08-04,Heart Care,Chronic Care,4793.53,22.15,1,4.2
+1776,2025-08-04,Thyroid Care,Senior Citizen,7672.27,36.3,1,4.3
+1777,2025-08-04,Diabetes Care,Caregiver Order,5031.61,18.55,1,4.2
+1778,2025-08-04,Diabetes Care,Caregiver Order,3331.74,42.13,0,4.0
+1779,2025-08-05,Vitamins,New Patient,8149.74,26.87,1,3.8
+1780,2025-08-05,Vitamins,Chronic Care,988.78,13.89,1,4.2
+1781,2025-08-05,Skin Care,Chronic Care,5501.45,40.63,1,4.8
+1782,2025-08-05,Skin Care,Senior Citizen,5958.79,25.22,1,3.4
+1783,2025-08-05,Skin Care,Chronic Care,5907.3,27.77,1,4.6
+1784,2025-08-05,Diabetes Care,Chronic Care,2557.8,0.0,1,3.0
+1785,2025-08-06,Asthma Care,Chronic Care,7073.19,40.56,1,4.4
+1786,2025-08-06,Vitamins,Chronic Care,2256.42,21.15,1,4.1
+1787,2025-08-06,Vitamins,New Patient,7492.45,34.58,1,4.6
+1788,2025-08-06,Skin Care,Senior Citizen,4217.41,33.29,1,5.0
+1789,2025-08-06,Heart Care,Senior Citizen,5563.33,19.28,1,3.2
+1790,2025-08-06,Skin Care,New Patient,7987.89,36.97,1,4.5
+1791,2025-08-06,Asthma Care,New Patient,10084.42,43.74,1,3.9
+1792,2025-08-06,Asthma Care,Caregiver Order,5168.17,23.0,0,3.2
+1793,2025-08-06,Asthma Care,Caregiver Order,3017.91,39.66,1,3.7
+1794,2025-08-07,Vitamins,New Patient,4025.72,25.92,1,3.5
+1795,2025-08-07,Thyroid Care,Chronic Care,4952.98,30.43,1,4.1
+1796,2025-08-07,Thyroid Care,Caregiver Order,3369.97,0.0,1,3.8
+1797,2025-08-07,Thyroid Care,Chronic Care,1352.2,34.26,1,5.0
+1798,2025-08-07,Diabetes Care,Caregiver Order,2104.28,8.36,0,3.8
+1799,2025-08-08,Heart Care,Senior Citizen,2583.46,6.92,1,3.8
+1800,2025-08-08,Vitamins,Chronic Care,8637.85,38.45,1,3.7
+1801,2025-08-08,Asthma Care,Chronic Care,5662.52,16.48,1,3.9
+1802,2025-08-08,Heart Care,Caregiver Order,2137.06,42.49,0,4.0
+1803,2025-08-08,Vitamins,New Patient,8371.4,42.82,1,4.4
+1804,2025-08-08,Thyroid Care,New Patient,3017.15,17.64,0,3.8
+1805,2025-08-08,Asthma Care,Senior Citizen,7605.79,46.35,1,4.1
+1806,2025-08-08,Skin Care,Senior Citizen,3439.33,41.87,1,4.0
+1807,2025-08-09,Skin Care,Caregiver Order,9096.38,28.77,0,3.5
+1808,2025-08-09,Heart Care,Chronic Care,1970.42,0.38,0,3.0
+1809,2025-08-09,Vitamins,Chronic Care,9674.61,54.5,1,5.0
+1810,2025-08-09,Skin Care,Caregiver Order,5081.79,22.3,1,3.6
+1811,2025-08-09,Heart Care,New Patient,5459.72,41.64,0,4.1
+1812,2025-08-09,Vitamins,Caregiver Order,54.45,20.67,1,4.7
+1813,2025-08-09,Heart Care,New Patient,3757.33,21.93,0,3.7
+1814,2025-08-09,Heart Care,Chronic Care,3161.79,33.83,0,5.0
+1815,2025-08-09,Thyroid Care,Senior Citizen,5261.12,31.35,1,3.6
+1816,2025-08-10,Skin Care,Caregiver Order,8925.79,60.31,0,4.8
+1817,2025-08-10,Vitamins,Caregiver Order,10348.85,42.05,1,5.0
+1818,2025-08-10,Diabetes Care,Senior Citizen,4007.87,25.79,1,4.4
+1819,2025-08-10,Skin Care,Chronic Care,6245.02,23.84,1,4.4
+1820,2025-08-11,Vitamins,Chronic Care,3478.14,26.88,1,5.0
+1821,2025-08-11,Thyroid Care,Chronic Care,3359.04,31.01,0,3.7
+1822,2025-08-11,Asthma Care,Caregiver Order,10179.23,35.32,1,5.0
+1823,2025-08-11,Diabetes Care,New Patient,2655.29,28.25,1,3.2
+1824,2025-08-11,Diabetes Care,Chronic Care,4117.25,49.55,0,3.6
+1825,2025-08-11,Vitamins,New Patient,10348.85,34.62,0,3.7
+1826,2025-08-12,Asthma Care,Caregiver Order,5783.49,16.7,1,4.9
+1827,2025-08-12,Diabetes Care,Caregiver Order,1935.91,14.51,1,3.5
+1828,2025-08-12,Thyroid Care,Caregiver Order,6154.91,48.9,0,4.3
+1829,2025-08-12,Heart Care,Chronic Care,2618.92,31.43,0,3.7
+1830,2025-08-12,Diabetes Care,New Patient,1990.99,0.0,0,2.7
+1831,2025-08-12,Asthma Care,Caregiver Order,6917.61,43.11,0,4.0
+1832,2025-08-12,Heart Care,Caregiver Order,2078.93,30.12,1,4.4
+1833,2025-08-13,Vitamins,New Patient,10348.85,4.34,1,4.5
+1834,2025-08-13,Vitamins,New Patient,10348.85,36.81,1,3.3
+1835,2025-08-13,Asthma Care,Chronic Care,6061.14,13.81,0,4.7
+1836,2025-08-13,Skin Care,New Patient,3039.67,44.01,0,4.1
+1837,2025-08-13,Vitamins,Caregiver Order,1900.91,18.4,0,5.0
+1838,2025-08-13,Skin Care,Chronic Care,4035.22,31.26,1,2.6
+1839,2025-08-13,Vitamins,Caregiver Order,8894.68,40.12,0,5.0
+1840,2025-08-13,Asthma Care,New Patient,4469.43,57.36,1,3.8
+1841,2025-08-13,Asthma Care,Caregiver Order,8335.03,38.08,0,4.3
+1842,2025-08-13,Asthma Care,Senior Citizen,9276.75,66.0,0,4.2
+1843,2025-08-14,Thyroid Care,Caregiver Order,4257.76,28.0,0,4.3
+1844,2025-08-14,Heart Care,Caregiver Order,4716.3,34.57,0,2.7
+1845,2025-08-14,Diabetes Care,Senior Citizen,3632.48,36.99,1,4.2
+1846,2025-08-14,Vitamins,Chronic Care,10348.85,40.37,1,3.2
+1847,2025-08-14,Asthma Care,Senior Citizen,5633.48,36.12,1,3.0
+1848,2025-08-14,Skin Care,Senior Citizen,8271.71,43.8,1,3.8
+1849,2025-08-14,Asthma Care,Chronic Care,2657.04,23.76,0,4.0
+1850,2025-08-14,Thyroid Care,Senior Citizen,4942.22,13.09,0,4.0
+1851,2025-08-14,Diabetes Care,Caregiver Order,3820.7,0.0,0,3.5
+1852,2025-08-14,Skin Care,Senior Citizen,3343.12,6.4,1,4.4
+1853,2025-08-14,Diabetes Care,Chronic Care,1605.9,32.81,1,4.0
+1854,2025-08-15,Thyroid Care,Senior Citizen,3276.18,32.78,1,5.0
+1855,2025-08-15,Diabetes Care,Senior Citizen,2427.58,12.1,0,3.6
+1856,2025-08-15,Vitamins,New Patient,2005.55,18.19,1,4.4
+1857,2025-08-15,Diabetes Care,Senior Citizen,2956.56,15.59,1,5.0
+1858,2025-08-15,Diabetes Care,Chronic Care,1785.44,32.09,0,3.6
+1859,2025-08-15,Vitamins,Senior Citizen,10348.85,30.62,1,5.0
+1860,2025-08-15,Asthma Care,Caregiver Order,5648.76,21.35,0,3.3
+1861,2025-08-16,Diabetes Care,Chronic Care,2598.02,28.32,1,3.8
+1862,2025-08-16,Asthma Care,Senior Citizen,10348.85,43.81,1,3.5
+1863,2025-08-16,Thyroid Care,Caregiver Order,6017.25,51.2,1,4.7
+1864,2025-08-16,Diabetes Care,Chronic Care,4685.46,36.67,0,4.1
+1865,2025-08-16,Vitamins,Caregiver Order,8210.4,40.03,1,3.7
+1866,2025-08-16,Thyroid Care,New Patient,2775.62,15.62,1,5.0
+1867,2025-08-16,Diabetes Care,Caregiver Order,4514.02,24.35,0,3.2
+1868,2025-08-16,Diabetes Care,Caregiver Order,4253.91,37.58,0,4.5
+1869,2025-08-16,Thyroid Care,Chronic Care,5889.6,44.71,0,4.3
+1870,2025-08-17,Asthma Care,Senior Citizen,5457.58,25.1,1,4.2
+1871,2025-08-17,Diabetes Care,Senior Citizen,4556.61,26.18,0,4.8
+1872,2025-08-17,Skin Care,Caregiver Order,5215.69,13.85,1,4.7
+1873,2025-08-17,Diabetes Care,Chronic Care,2305.64,11.34,0,4.0
+1874,2025-08-17,Thyroid Care,Caregiver Order,6437.77,29.39,1,4.2
+1875,2025-08-18,Diabetes Care,Caregiver Order,2372.43,1.14,1,2.9
+1876,2025-08-18,Diabetes Care,Chronic Care,3043.37,30.07,1,4.9
+1877,2025-08-18,Heart Care,Caregiver Order,3615.52,28.41,1,3.9
+1878,2025-08-18,Skin Care,Caregiver Order,5434.37,19.77,0,4.3
+1879,2025-08-18,Asthma Care,Caregiver Order,8812.14,43.62,0,4.8
+1880,2025-08-18,Vitamins,Senior Citizen,8266.02,31.53,1,3.6
+1881,2025-08-18,Thyroid Care,Senior Citizen,3706.75,21.72,0,3.5
+1882,2025-08-18,Skin Care,Chronic Care,6255.1,33.3,0,3.8
+1883,2025-08-18,Thyroid Care,New Patient,3613.89,29.47,1,4.2
+1884,2025-08-19,Skin Care,Chronic Care,7700.85,30.92,1,4.8
+1885,2025-08-19,Heart Care,Caregiver Order,2986.49,12.25,1,4.6
+1886,2025-08-19,Heart Care,Caregiver Order,2779.64,28.74,1,5.0
+1887,2025-08-19,Asthma Care,Senior Citizen,7763.99,3.93,1,4.9
+1888,2025-08-19,Asthma Care,Caregiver Order,7829.26,22.12,0,2.9
+1889,2025-08-19,Heart Care,Caregiver Order,4054.98,31.43,0,3.5
+1890,2025-08-19,Diabetes Care,Senior Citizen,5112.71,42.75,0,3.5
+1891,2025-08-19,Heart Care,Caregiver Order,6339.86,21.93,0,4.7
+1892,2025-08-19,Vitamins,New Patient,8160.05,41.5,1,4.0
+1893,2025-08-19,Thyroid Care,New Patient,4529.58,13.88,1,3.7
+1894,2025-08-19,Heart Care,New Patient,3108.53,6.75,1,4.4
+1895,2025-08-19,Heart Care,Caregiver Order,3108.64,8.68,1,4.0
+1896,2025-08-19,Thyroid Care,Chronic Care,4626.45,41.51,0,2.8
+1897,2025-08-19,Diabetes Care,Caregiver Order,1148.81,2.3,1,3.0
+1898,2025-08-19,Asthma Care,New Patient,7164.77,24.81,0,4.5
+1899,2025-08-20,Vitamins,New Patient,6012.54,4.7,0,3.4
+1900,2025-08-20,Thyroid Care,Senior Citizen,5535.66,27.13,0,3.8
+1901,2025-08-20,Thyroid Care,New Patient,6036.49,31.71,1,4.7
+1902,2025-08-20,Vitamins,Caregiver Order,6488.1,23.79,1,4.4
+1903,2025-08-20,Vitamins,New Patient,10110.2,35.82,0,4.3
+1904,2025-08-20,Vitamins,Caregiver Order,157.06,40.11,0,5.0
+1905,2025-08-21,Diabetes Care,Caregiver Order,5227.52,26.94,1,4.0
+1906,2025-08-21,Asthma Care,Chronic Care,4746.25,15.64,1,4.0
+1907,2025-08-21,Diabetes Care,Chronic Care,3740.08,14.24,1,4.6
+1908,2025-08-21,Heart Care,New Patient,3572.65,22.06,1,4.3
+1909,2025-08-21,Asthma Care,Senior Citizen,3638.07,25.19,1,3.9
+1910,2025-08-21,Diabetes Care,Senior Citizen,708.06,14.18,0,3.3
+1911,2025-08-21,Diabetes Care,Caregiver Order,5181.3,4.66,1,5.0
+1912,2025-08-22,Vitamins,Chronic Care,6871.17,21.07,1,3.2
+1913,2025-08-22,Skin Care,Chronic Care,7354.46,15.99,1,3.9
+1914,2025-08-22,Heart Care,Chronic Care,4679.75,28.4,0,4.7
+1915,2025-08-22,Asthma Care,New Patient,5022.4,36.55,1,4.4
+1916,2025-08-22,Diabetes Care,Caregiver Order,4218.18,59.13,1,2.9
+1917,2025-08-22,Vitamins,Caregiver Order,5000.14,21.39,1,4.7
+1918,2025-08-22,Thyroid Care,Chronic Care,3965.05,47.98,0,5.0
+1919,2025-08-22,Skin Care,Chronic Care,7719.1,55.26,1,5.0
+1920,2025-08-23,Asthma Care,New Patient,5365.94,42.09,1,3.4
+1921,2025-08-23,Diabetes Care,New Patient,3521.52,15.83,0,4.2
+1922,2025-08-23,Asthma Care,Chronic Care,4483.08,29.72,1,3.6
+1923,2025-08-23,Heart Care,Senior Citizen,3925.91,23.35,1,3.3
+1924,2025-08-23,Thyroid Care,Chronic Care,6219.69,27.25,0,4.9
+1925,2025-08-23,Vitamins,New Patient,6863.43,20.65,0,4.9
+1926,2025-08-23,Skin Care,New Patient,9212.0,65.6,1,3.6
+1927,2025-08-23,Thyroid Care,New Patient,4615.41,25.29,0,2.7
+1928,2025-08-23,Diabetes Care,Caregiver Order,3747.67,25.67,1,4.8
+1929,2025-08-23,Diabetes Care,Caregiver Order,5139.91,6.07,0,3.6
+1930,2025-08-23,Diabetes Care,Chronic Care,1631.12,6.22,0,4.2
+1931,2025-08-23,Skin Care,Chronic Care,6554.08,26.97,1,4.5
+1932,2025-08-23,Heart Care,Senior Citizen,1936.8,14.75,0,3.4
+1933,2025-08-24,Vitamins,Senior Citizen,9655.17,56.1,1,3.4
+1934,2025-08-24,Thyroid Care,Caregiver Order,8200.73,49.54,1,3.7
+1935,2025-08-24,Vitamins,Chronic Care,8444.62,56.6,1,3.6
+1936,2025-08-24,Asthma Care,Caregiver Order,5755.65,50.89,1,4.7
+1937,2025-08-24,Skin Care,Caregiver Order,8508.74,59.05,0,3.8
+1938,2025-08-24,Diabetes Care,Senior Citizen,1512.94,0.0,0,4.3
+1939,2025-08-25,Heart Care,New Patient,3790.74,28.36,0,4.4
+1940,2025-08-25,Heart Care,Caregiver Order,5570.46,39.96,0,3.5
+1941,2025-08-25,Asthma Care,New Patient,8976.4,33.79,1,5.0
+1942,2025-08-25,Diabetes Care,Chronic Care,1488.83,20.13,1,3.4
+1943,2025-08-25,Thyroid Care,Caregiver Order,2570.91,18.37,1,3.8
+1944,2025-08-25,Thyroid Care,Caregiver Order,6581.47,44.53,1,4.2
+1945,2025-08-25,Diabetes Care,Chronic Care,3369.25,38.03,0,3.8
+1946,2025-08-25,Skin Care,Caregiver Order,6164.97,24.02,0,3.6
+1947,2025-08-25,Heart Care,Senior Citizen,4859.37,40.15,1,4.6
+1948,2025-08-25,Thyroid Care,Caregiver Order,2321.5,19.13,0,4.4
+1949,2025-08-26,Heart Care,Caregiver Order,4684.54,22.08,1,5.0
+1950,2025-08-26,Asthma Care,Chronic Care,9534.44,56.26,0,4.2
+1951,2025-08-26,Vitamins,Senior Citizen,8909.95,41.39,1,4.3
+1952,2025-08-26,Asthma Care,New Patient,7447.77,9.21,1,4.9
+1953,2025-08-26,Asthma Care,Caregiver Order,3591.97,12.09,1,3.9
+1954,2025-08-27,Diabetes Care,New Patient,3559.9,22.21,1,5.0
+1955,2025-08-27,Diabetes Care,New Patient,2320.56,16.02,0,4.0
+1956,2025-08-27,Heart Care,New Patient,4107.86,32.36,1,4.9
+1957,2025-08-27,Diabetes Care,Caregiver Order,4528.41,23.72,0,5.0
+1958,2025-08-27,Thyroid Care,Caregiver Order,4025.07,12.63,0,3.8
+1959,2025-08-28,Diabetes Care,Caregiver Order,3009.08,10.81,1,4.1
+1960,2025-08-28,Vitamins,New Patient,9111.76,27.83,1,4.4
+1961,2025-08-28,Asthma Care,New Patient,7917.4,39.37,1,3.9
+1962,2025-08-28,Thyroid Care,Chronic Care,1071.76,26.36,1,4.1
+1963,2025-08-28,Asthma Care,New Patient,4033.78,5.74,1,4.8
+1964,2025-08-28,Heart Care,New Patient,4695.85,10.59,1,3.8
+1965,2025-08-28,Diabetes Care,Senior Citizen,1685.36,15.29,0,4.1
+1966,2025-08-28,Skin Care,New Patient,8741.28,20.88,1,4.2
+1967,2025-08-28,Skin Care,Chronic Care,5974.84,21.07,0,3.3
+1968,2025-08-29,Vitamins,New Patient,5688.42,19.26,1,4.8
+1969,2025-08-29,Vitamins,New Patient,10073.14,32.3,1,3.3
+1970,2025-08-29,Thyroid Care,Caregiver Order,6100.71,28.0,1,4.9
+1971,2025-08-29,Asthma Care,Senior Citizen,3209.04,22.21,1,4.6
+1972,2025-08-29,Asthma Care,Caregiver Order,3904.48,42.16,1,3.8
+1973,2025-08-29,Diabetes Care,Chronic Care,3873.17,14.7,0,4.3
+1974,2025-08-29,Heart Care,New Patient,1297.99,32.21,0,3.1
+1975,2025-08-29,Vitamins,Senior Citizen,2060.24,0.0,1,3.9
+1976,2025-08-29,Diabetes Care,Senior Citizen,3248.5,52.4,1,4.3
+1977,2025-08-29,Asthma Care,Senior Citizen,7312.28,31.58,1,4.6
+1978,2025-08-29,Asthma Care,New Patient,6957.54,15.97,0,3.4
+1979,2025-08-29,Thyroid Care,Caregiver Order,2511.22,26.22,0,3.5
+1980,2025-08-29,Thyroid Care,Caregiver Order,3445.06,28.75,0,3.2
+1981,2025-08-29,Asthma Care,Senior Citizen,7405.43,36.44,1,5.0
+1982,2025-08-29,Skin Care,Caregiver Order,5286.89,18.69,0,4.5
+1983,2025-08-30,Diabetes Care,Caregiver Order,4375.65,36.87,1,3.8
+1984,2025-08-30,Asthma Care,Chronic Care,4814.19,42.34,1,3.4
+1985,2025-08-30,Asthma Care,Senior Citizen,7843.36,47.01,0,3.5
+1986,2025-08-30,Heart Care,Senior Citizen,5193.71,14.34,1,3.6
+1987,2025-08-30,Skin Care,Caregiver Order,5145.01,36.13,1,4.3
+1988,2025-08-30,Vitamins,Caregiver Order,10348.85,32.61,1,3.6
+1989,2025-08-30,Thyroid Care,Caregiver Order,6810.73,27.8,0,4.2
+1990,2025-08-30,Vitamins,New Patient,8392.87,32.66,1,4.7
+1991,2025-08-30,Vitamins,New Patient,9889.97,33.26,1,4.0
+1992,2025-08-31,Vitamins,Caregiver Order,6265.5,46.5,0,3.9
+1993,2025-08-31,Diabetes Care,Senior Citizen,4325.86,26.54,0,4.7
+1994,2025-08-31,Thyroid Care,New Patient,7415.37,27.46,1,4.4
+1995,2025-08-31,Asthma Care,New Patient,8955.0,36.4,0,3.8
+1996,2025-08-31,Vitamins,Chronic Care,7119.82,33.17,0,4.0
+1997,2025-08-31,Vitamins,Chronic Care,7928.9,35.86,1,5.0
+1998,2025-08-31,Heart Care,New Patient,3327.12,26.5,0,4.1
+1999,2025-08-31,Skin Care,Caregiver Order,5482.34,19.88,0,3.0
+2000,2025-09-01,Heart Care,Chronic Care,5480.87,19.62,1,5.0
+2001,2025-09-01,Asthma Care,Chronic Care,4620.34,23.01,0,3.4
+2002,2025-09-01,Heart Care,Caregiver Order,4128.25,27.27,1,4.0
+2003,2025-09-01,Vitamins,Chronic Care,8157.63,27.38,0,3.0
+2004,2025-09-01,Diabetes Care,New Patient,3514.96,22.3,0,3.6
+2005,2025-09-01,Skin Care,New Patient,3916.27,30.52,1,4.0
+2006,2025-09-01,Thyroid Care,Caregiver Order,6536.91,32.19,1,3.7
+2007,2025-09-01,Vitamins,Caregiver Order,9645.96,39.9,0,2.6
+2008,2025-09-01,Asthma Care,Caregiver Order,1295.59,38.55,1,3.6
+2009,2025-09-02,Diabetes Care,Caregiver Order,2611.71,44.51,0,3.8
+2010,2025-09-02,Diabetes Care,New Patient,5480.2,22.07,0,4.3
+2011,2025-09-02,Vitamins,New Patient,7169.37,42.84,1,4.3
+2012,2025-09-02,Skin Care,Senior Citizen,8098.91,56.57,1,4.7
+2013,2025-09-02,Thyroid Care,Caregiver Order,5668.9,24.62,1,4.3
+2014,2025-09-02,Skin Care,New Patient,7480.63,41.84,1,3.7
+2015,2025-09-02,Diabetes Care,Chronic Care,3670.24,26.28,1,4.6
+2016,2025-09-03,Asthma Care,New Patient,5514.11,36.19,1,4.5
+2017,2025-09-03,Vitamins,Senior Citizen,10261.11,40.11,0,4.3
+2018,2025-09-03,Heart Care,Chronic Care,6000.43,41.29,1,3.6
+2019,2025-09-03,Skin Care,Caregiver Order,8931.09,27.19,1,2.9
+2020,2025-09-03,Asthma Care,Caregiver Order,7982.74,33.78,0,3.2
+2021,2025-09-04,Thyroid Care,Senior Citizen,3531.49,0.28,0,4.7
+2022,2025-09-04,Diabetes Care,Chronic Care,1677.26,28.3,0,3.6
+2023,2025-09-04,Diabetes Care,Chronic Care,54.45,6.87,1,4.6
+2024,2025-09-04,Heart Care,New Patient,3762.18,14.21,1,4.2
+2025,2025-09-04,Diabetes Care,Senior Citizen,872.58,2.11,1,3.6
+2026,2025-09-04,Vitamins,Caregiver Order,8646.61,18.5,1,4.4
+2027,2025-09-04,Thyroid Care,Senior Citizen,6925.25,44.38,0,2.2
+2028,2025-09-04,Asthma Care,Chronic Care,4373.16,29.32,0,4.1
+2029,2025-09-04,Vitamins,Senior Citizen,2574.84,20.31,0,3.5
+2030,2025-09-04,Heart Care,Chronic Care,4553.55,0.38,1,2.9
+2031,2025-09-05,Diabetes Care,Caregiver Order,1704.41,28.61,1,3.6
+2032,2025-09-05,Thyroid Care,New Patient,5392.92,30.34,0,3.7
+2033,2025-09-05,Skin Care,Senior Citizen,1521.6,22.21,1,4.2
+2034,2025-09-05,Thyroid Care,Caregiver Order,4713.11,4.87,1,4.3
+2035,2025-09-05,Heart Care,Chronic Care,6769.32,27.66,1,4.2
+2036,2025-09-05,Vitamins,Caregiver Order,9392.72,16.43,1,4.8
+2037,2025-09-05,Skin Care,Caregiver Order,7507.53,59.12,1,3.4
+2038,2025-09-06,Heart Care,Chronic Care,5848.84,41.73,1,4.2
+2039,2025-09-06,Diabetes Care,Senior Citizen,3412.02,25.01,0,2.6
+2040,2025-09-06,Heart Care,Senior Citizen,1437.13,23.94,1,3.8
+2041,2025-09-06,Heart Care,Senior Citizen,4627.26,21.62,0,2.9
+2042,2025-09-06,Diabetes Care,Chronic Care,4360.05,28.49,0,3.7
+2043,2025-09-06,Diabetes Care,New Patient,3244.49,29.21,1,4.2
+2044,2025-09-07,Vitamins,Chronic Care,5391.47,27.81,1,4.4
+2045,2025-09-07,Vitamins,Caregiver Order,10170.58,32.98,1,4.2
+2046,2025-09-07,Skin Care,New Patient,2522.37,18.59,1,4.5
+2047,2025-09-07,Vitamins,Senior Citizen,2764.33,21.08,1,4.9
+2048,2025-09-07,Heart Care,Chronic Care,3831.26,11.84,1,4.6
+2049,2025-09-07,Skin Care,Chronic Care,7630.92,58.11,0,3.8
+2050,2025-09-07,Skin Care,Caregiver Order,3267.88,47.29,0,1.7
+2051,2025-09-07,Vitamins,New Patient,10348.85,48.35,1,3.3
+2052,2025-09-07,Skin Care,New Patient,1441.51,34.14,1,4.5
+2053,2025-09-07,Asthma Care,Chronic Care,8739.39,16.34,0,3.6
+2054,2025-09-07,Diabetes Care,New Patient,3158.03,13.87,0,4.0
+2055,2025-09-08,Vitamins,New Patient,7397.87,41.11,1,4.0
+2056,2025-09-08,Heart Care,New Patient,7209.05,51.14,1,3.5
+2057,2025-09-08,Asthma Care,New Patient,5086.11,21.35,1,4.8
+2058,2025-09-08,Diabetes Care,Caregiver Order,2800.02,30.43,1,4.6
+2059,2025-09-08,Thyroid Care,New Patient,5608.4,23.19,0,4.3
+2060,2025-09-08,Diabetes Care,New Patient,5100.74,49.83,1,5.0
+2061,2025-09-08,Diabetes Care,Chronic Care,4177.28,27.18,1,3.8
+2062,2025-09-08,Heart Care,Senior Citizen,2887.41,7.85,1,3.8
+2063,2025-09-08,Thyroid Care,Caregiver Order,5775.63,38.59,0,3.2
+2064,2025-09-08,Skin Care,Chronic Care,5224.78,16.38,0,3.1
+2065,2025-09-09,Vitamins,New Patient,7057.16,22.87,0,3.2
+2066,2025-09-09,Vitamins,Chronic Care,496.4,14.79,0,3.0
+2067,2025-09-09,Heart Care,New Patient,6292.44,35.06,1,4.3
+2068,2025-09-09,Skin Care,Senior Citizen,4776.44,38.98,1,3.6
+2069,2025-09-10,Asthma Care,Senior Citizen,5212.7,14.56,0,3.0
+2070,2025-09-10,Diabetes Care,Senior Citizen,4238.56,15.12,1,5.0
+2071,2025-09-10,Heart Care,Caregiver Order,3437.58,6.93,0,4.1
+2072,2025-09-10,Heart Care,Chronic Care,5098.65,37.46,1,4.4
+2073,2025-09-10,Heart Care,Chronic Care,5331.98,32.35,0,4.2
+2074,2025-09-10,Thyroid Care,Chronic Care,5244.04,49.62,1,4.4
+2075,2025-09-10,Thyroid Care,Senior Citizen,7070.98,31.61,1,3.8
+2076,2025-09-10,Diabetes Care,New Patient,2633.12,23.91,1,4.2
+2077,2025-09-11,Thyroid Care,New Patient,8970.51,41.76,1,4.7
+2078,2025-09-11,Heart Care,Caregiver Order,3488.06,48.69,1,3.5
+2079,2025-09-11,Heart Care,Senior Citizen,4056.05,23.56,0,2.9
+2080,2025-09-11,Diabetes Care,Senior Citizen,2423.07,21.96,1,3.5
+2081,2025-09-11,Diabetes Care,Caregiver Order,3849.28,63.1,1,4.3
+2082,2025-09-12,Diabetes Care,Caregiver Order,4662.92,45.53,1,5.0
+2083,2025-09-12,Thyroid Care,Senior Citizen,2561.23,31.88,1,4.3
+2084,2025-09-12,Heart Care,Senior Citizen,5109.89,19.73,1,4.1
+2085,2025-09-12,Heart Care,Chronic Care,4437.39,15.16,1,4.6
+2086,2025-09-12,Thyroid Care,Senior Citizen,7336.94,27.76,0,3.3
+2087,2025-09-12,Thyroid Care,Chronic Care,5272.67,28.32,1,4.3
+2088,2025-09-12,Diabetes Care,Chronic Care,5181.46,28.54,0,4.1
+2089,2025-09-12,Vitamins,New Patient,9185.73,54.16,1,3.7
+2090,2025-09-12,Heart Care,Chronic Care,2025.37,12.5,0,4.9
+2091,2025-09-12,Diabetes Care,Chronic Care,1422.92,23.41,1,4.2
+2092,2025-09-13,Thyroid Care,Caregiver Order,6538.76,59.24,1,3.9
+2093,2025-09-13,Vitamins,Chronic Care,5651.71,47.36,1,4.3
+2094,2025-09-13,Diabetes Care,Caregiver Order,3854.33,37.98,1,4.2
+2095,2025-09-13,Vitamins,New Patient,10348.85,33.28,0,4.4
+2096,2025-09-13,Skin Care,Caregiver Order,8956.53,26.89,1,4.1
+2097,2025-09-13,Diabetes Care,Caregiver Order,1891.52,16.53,0,3.6
+2098,2025-09-13,Asthma Care,Senior Citizen,8283.42,34.44,1,3.8
+2099,2025-09-13,Vitamins,Caregiver Order,10348.85,49.03,1,4.2
+2100,2025-09-13,Diabetes Care,Caregiver Order,3490.2,1.57,0,3.6
+2101,2025-09-13,Skin Care,Chronic Care,10348.85,59.38,1,4.4
+2102,2025-09-13,Asthma Care,Chronic Care,6483.87,25.29,0,4.1
+2103,2025-09-13,Vitamins,Chronic Care,8018.51,44.83,1,4.2
+2104,2025-09-13,Thyroid Care,Caregiver Order,3352.52,16.65,1,3.9
+2105,2025-09-14,Asthma Care,Chronic Care,7045.03,54.87,1,3.9
+2106,2025-09-14,Asthma Care,Senior Citizen,7609.66,16.42,1,3.5
+2107,2025-09-14,Thyroid Care,Caregiver Order,3555.13,12.92,1,3.4
+2108,2025-09-14,Diabetes Care,Chronic Care,894.2,18.78,0,4.4
+2109,2025-09-14,Asthma Care,New Patient,6292.65,31.74,0,3.3
+2110,2025-09-14,Thyroid Care,Caregiver Order,4575.39,29.32,1,4.6
+2111,2025-09-14,Diabetes Care,Senior Citizen,3814.62,33.8,0,4.2
+2112,2025-09-14,Diabetes Care,New Patient,5502.18,30.57,1,5.0
+2113,2025-09-14,Heart Care,New Patient,2512.67,24.6,0,4.1
+2114,2025-09-14,Vitamins,Caregiver Order,10348.85,41.75,1,3.3
+2115,2025-09-14,Heart Care,Caregiver Order,4123.88,17.71,0,3.5
+2116,2025-09-14,Vitamins,Caregiver Order,10348.85,49.63,1,5.0
+2117,2025-09-15,Thyroid Care,Senior Citizen,3454.94,15.66,0,3.7
+2118,2025-09-15,Heart Care,Caregiver Order,3743.73,7.23,1,4.9
+2119,2025-09-15,Heart Care,Chronic Care,4180.59,27.64,0,3.4
+2120,2025-09-15,Diabetes Care,Senior Citizen,878.16,34.72,0,4.3
+2121,2025-09-15,Skin Care,Chronic Care,10348.85,26.65,1,4.2
+2122,2025-09-15,Thyroid Care,Caregiver Order,4720.19,12.19,1,5.0
+2123,2025-09-16,Thyroid Care,Chronic Care,2332.59,35.3,1,3.2
+2124,2025-09-16,Skin Care,Senior Citizen,5686.59,18.22,1,4.3
+2125,2025-09-16,Diabetes Care,New Patient,3288.25,30.28,1,4.8
+2126,2025-09-16,Diabetes Care,Senior Citizen,3812.31,14.03,1,4.6
+2127,2025-09-16,Thyroid Care,Caregiver Order,930.0,14.12,0,4.5
+2128,2025-09-16,Diabetes Care,Caregiver Order,238.62,1.47,0,3.7
+2129,2025-09-17,Heart Care,New Patient,4744.56,49.55,1,3.5
+2130,2025-09-17,Asthma Care,Chronic Care,5842.81,29.91,0,3.9
+2131,2025-09-17,Diabetes Care,Chronic Care,3884.52,30.69,0,3.9
+2132,2025-09-17,Vitamins,New Patient,9071.06,61.03,1,4.3
+2133,2025-09-17,Diabetes Care,New Patient,3458.28,39.18,1,3.8
+2134,2025-09-17,Vitamins,New Patient,7674.23,16.02,1,3.9
+2135,2025-09-18,Vitamins,Caregiver Order,7670.14,22.87,1,3.9
+2136,2025-09-18,Heart Care,Senior Citizen,1054.69,3.58,0,5.0
+2137,2025-09-18,Diabetes Care,Chronic Care,3722.15,25.88,0,4.4
+2138,2025-09-18,Diabetes Care,Chronic Care,1715.25,23.02,1,4.1
+2139,2025-09-18,Thyroid Care,Chronic Care,5486.98,15.29,1,3.7
+2140,2025-09-19,Asthma Care,Senior Citizen,9102.49,34.26,1,4.0
+2141,2025-09-19,Thyroid Care,Senior Citizen,3907.9,31.62,1,5.0
+2142,2025-09-19,Vitamins,Caregiver Order,6391.69,29.92,0,4.2
+2143,2025-09-19,Vitamins,Chronic Care,10348.85,42.53,1,3.9
+2144,2025-09-19,Diabetes Care,Chronic Care,4301.4,44.83,0,3.7
+2145,2025-09-19,Diabetes Care,New Patient,4692.13,33.52,0,2.3
+2146,2025-09-19,Diabetes Care,Caregiver Order,6937.93,44.43,1,3.0
+2147,2025-09-19,Skin Care,Senior Citizen,7746.73,43.66,1,4.8
+2148,2025-09-19,Heart Care,Caregiver Order,4202.93,13.86,1,5.0
+2149,2025-09-20,Heart Care,Caregiver Order,3923.25,15.86,1,3.8
+2150,2025-09-20,Diabetes Care,Senior Citizen,3377.33,18.62,0,4.7
+2151,2025-09-20,Diabetes Care,New Patient,2161.62,20.2,0,4.3
+2152,2025-09-20,Asthma Care,Senior Citizen,2308.49,21.4,0,4.5
+2153,2025-09-20,Diabetes Care,Caregiver Order,4074.77,25.29,0,3.6
+2154,2025-09-20,Skin Care,Senior Citizen,6316.91,39.1,1,3.7
+2155,2025-09-20,Asthma Care,Senior Citizen,7103.91,17.51,1,5.0
+2156,2025-09-20,Asthma Care,Senior Citizen,4066.09,33.94,0,1.9
+2157,2025-09-20,Skin Care,Chronic Care,9032.09,48.33,1,3.5
+2158,2025-09-20,Thyroid Care,Chronic Care,6464.42,42.65,0,4.7
+2159,2025-09-20,Vitamins,Chronic Care,4325.57,43.87,0,4.2
+2160,2025-09-21,Thyroid Care,Senior Citizen,2828.74,27.18,0,4.6
+2161,2025-09-21,Thyroid Care,New Patient,8801.48,44.08,1,3.7
+2162,2025-09-21,Diabetes Care,Caregiver Order,4628.56,60.85,1,4.4
+2163,2025-09-21,Diabetes Care,Senior Citizen,1502.58,0.0,1,4.5
+2164,2025-09-21,Skin Care,Caregiver Order,8023.57,45.58,1,3.7
+2165,2025-09-21,Skin Care,Senior Citizen,7860.79,13.85,1,4.9
+2166,2025-09-21,Diabetes Care,Senior Citizen,2668.99,11.19,0,4.6
+2167,2025-09-22,Asthma Care,Caregiver Order,4258.88,31.71,1,3.7
+2168,2025-09-22,Diabetes Care,New Patient,4167.73,19.37,1,4.2
+2169,2025-09-22,Diabetes Care,New Patient,903.15,9.83,0,4.5
+2170,2025-09-22,Vitamins,New Patient,7106.14,37.26,1,4.3
+2171,2025-09-22,Asthma Care,New Patient,1815.96,25.22,1,3.4
+2172,2025-09-22,Vitamins,Caregiver Order,8579.94,39.21,1,4.6
+2173,2025-09-23,Heart Care,Caregiver Order,2092.42,8.89,1,4.5
+2174,2025-09-23,Thyroid Care,Chronic Care,4650.62,40.2,0,4.6
+2175,2025-09-23,Vitamins,Caregiver Order,10348.85,40.93,1,5.0
+2176,2025-09-23,Heart Care,Chronic Care,6604.61,58.65,0,4.7
+2177,2025-09-23,Thyroid Care,Chronic Care,5163.15,25.41,1,4.6
+2178,2025-09-23,Diabetes Care,Chronic Care,3567.03,44.94,1,3.4
+2179,2025-09-23,Heart Care,New Patient,3267.33,31.59,1,3.9
+2180,2025-09-23,Diabetes Care,Caregiver Order,4191.2,28.72,0,4.5
+2181,2025-09-23,Heart Care,New Patient,4196.01,25.25,0,3.7
+2182,2025-09-23,Vitamins,New Patient,7515.81,8.37,1,3.5
+2183,2025-09-24,Asthma Care,New Patient,5027.56,40.09,0,4.3
+2184,2025-09-24,Heart Care,Senior Citizen,4618.08,53.25,0,4.3
+2185,2025-09-24,Vitamins,Caregiver Order,7773.75,21.47,0,4.3
+2186,2025-09-24,Heart Care,Caregiver Order,3742.91,20.24,1,3.8
+2187,2025-09-24,Vitamins,Chronic Care,10303.34,39.27,0,3.7
+2188,2025-09-25,Skin Care,Chronic Care,7386.49,46.85,1,4.3
+2189,2025-09-25,Heart Care,Senior Citizen,3543.79,26.72,1,3.8
+2190,2025-09-25,Thyroid Care,Caregiver Order,5774.52,16.79,1,4.0
+2191,2025-09-25,Asthma Care,Chronic Care,6966.89,49.59,1,4.1
+2192,2025-09-26,Diabetes Care,Chronic Care,1718.39,36.71,1,4.6
+2193,2025-09-26,Thyroid Care,Caregiver Order,5816.87,23.43,1,4.3
+2194,2025-09-26,Diabetes Care,Caregiver Order,3283.5,25.45,0,4.7
+2195,2025-09-26,Heart Care,Chronic Care,6442.58,63.13,0,3.5
+2196,2025-09-27,Thyroid Care,New Patient,8204.64,5.55,1,4.2
+2197,2025-09-27,Thyroid Care,Senior Citizen,1398.87,3.33,0,5.0
+2198,2025-09-27,Skin Care,New Patient,8421.6,40.59,1,4.7
+2199,2025-09-27,Diabetes Care,Chronic Care,4022.25,9.75,1,2.6
+2200,2025-09-27,Heart Care,Caregiver Order,1513.29,24.8,1,4.8
+2201,2025-09-27,Skin Care,New Patient,5321.73,61.65,1,4.6
+2202,2025-09-27,Heart Care,Senior Citizen,4259.35,43.06,0,4.0
+2203,2025-09-27,Heart Care,Chronic Care,665.97,18.16,1,4.9
+2204,2025-09-27,Skin Care,Caregiver Order,1240.28,15.8,1,4.0
+2205,2025-09-27,Diabetes Care,Caregiver Order,5538.12,12.98,1,3.9
+2206,2025-09-27,Skin Care,Senior Citizen,5028.26,25.36,1,4.1
+2207,2025-09-27,Heart Care,Caregiver Order,3048.97,29.78,1,4.6
+2208,2025-09-28,Heart Care,Senior Citizen,5127.9,41.33,1,4.7
+2209,2025-09-28,Vitamins,Senior Citizen,2794.42,18.85,0,4.3
+2210,2025-09-28,Diabetes Care,Chronic Care,1248.58,8.07,0,4.6
+2211,2025-09-28,Skin Care,Chronic Care,8151.77,48.79,1,3.3
+2212,2025-09-28,Heart Care,New Patient,6363.63,37.93,1,3.7
+2213,2025-09-28,Thyroid Care,Caregiver Order,6905.54,41.5,1,4.1
+2214,2025-09-29,Heart Care,Chronic Care,4790.26,31.35,0,4.4
+2215,2025-09-29,Vitamins,Chronic Care,3062.82,17.89,1,4.2
+2216,2025-09-29,Vitamins,Caregiver Order,4964.8,36.79,1,5.0
+2217,2025-09-29,Vitamins,Senior Citizen,10348.85,52.29,1,4.9
+2218,2025-09-29,Skin Care,Caregiver Order,8260.41,36.65,1,3.3
+2219,2025-09-29,Asthma Care,Senior Citizen,6446.3,38.54,0,3.7
+2220,2025-09-29,Heart Care,Caregiver Order,2371.54,36.34,0,4.7
+2221,2025-09-29,Skin Care,Caregiver Order,6417.72,23.71,1,3.8
+2222,2025-09-29,Diabetes Care,New Patient,2452.35,39.37,1,5.0
+2223,2025-09-29,Skin Care,Chronic Care,5475.26,17.83,0,2.9
+2224,2025-09-30,Diabetes Care,Chronic Care,4732.18,30.18,0,3.2
+2225,2025-09-30,Asthma Care,Caregiver Order,8903.28,36.75,0,4.0
+2226,2025-09-30,Thyroid Care,Chronic Care,5184.41,40.52,1,5.0
+2227,2025-09-30,Heart Care,Senior Citizen,4176.23,10.94,0,3.8
+2228,2025-09-30,Heart Care,Caregiver Order,3208.16,9.05,1,2.9
+2229,2025-09-30,Asthma Care,New Patient,6594.36,26.37,0,4.9
+2230,2025-09-30,Asthma Care,Caregiver Order,2621.38,34.38,1,3.9
+2231,2025-09-30,Diabetes Care,Senior Citizen,4516.33,39.76,0,3.3
+2232,2025-10-01,Thyroid Care,Senior Citizen,2836.33,7.55,0,4.5
+2233,2025-10-01,Vitamins,New Patient,8354.85,35.45,1,3.7
+2234,2025-10-01,Skin Care,New Patient,3416.78,33.29,1,3.7
+2235,2025-10-01,Vitamins,Senior Citizen,9433.56,37.18,0,3.3
+2236,2025-10-01,Vitamins,Senior Citizen,9416.68,55.5,1,4.7
+2237,2025-10-01,Heart Care,Chronic Care,6493.23,37.66,1,4.5
+2238,2025-10-01,Asthma Care,Senior Citizen,7107.21,39.08,1,3.9
+2239,2025-10-01,Asthma Care,Chronic Care,4637.24,43.51,1,4.1
+2240,2025-10-02,Vitamins,New Patient,8104.75,37.1,1,4.2
+2241,2025-10-03,Skin Care,Chronic Care,9558.45,47.19,1,3.5
+2242,2025-10-03,Thyroid Care,Chronic Care,8592.57,35.02,0,5.0
+2243,2025-10-03,Thyroid Care,New Patient,6915.64,39.33,1,4.3
+2244,2025-10-03,Skin Care,New Patient,3878.2,28.49,0,3.9
+2245,2025-10-03,Asthma Care,Senior Citizen,3449.91,19.99,0,5.0
+2246,2025-10-03,Asthma Care,Senior Citizen,2673.5,44.66,1,4.2
+2247,2025-10-04,Diabetes Care,Caregiver Order,4724.69,18.14,1,4.5
+2248,2025-10-04,Skin Care,Caregiver Order,8674.22,13.71,1,4.0
+2249,2025-10-04,Vitamins,New Patient,7918.02,18.71,0,4.1
+2250,2025-10-04,Heart Care,Chronic Care,5347.92,36.39,1,3.3
+2251,2025-10-04,Thyroid Care,New Patient,4623.21,44.67,0,4.0
+2252,2025-10-04,Thyroid Care,Caregiver Order,4460.78,28.64,0,4.5
+2253,2025-10-04,Thyroid Care,New Patient,4785.91,48.71,0,3.7
+2254,2025-10-05,Thyroid Care,New Patient,6722.85,30.67,0,4.3
+2255,2025-10-05,Heart Care,New Patient,5190.54,36.6,0,4.1
+2256,2025-10-05,Skin Care,Senior Citizen,6412.58,32.53,1,4.4
+2257,2025-10-05,Heart Care,New Patient,4613.22,28.66,1,4.9
+2258,2025-10-05,Heart Care,Caregiver Order,2220.1,7.07,1,4.1
+2259,2025-10-05,Diabetes Care,New Patient,3352.66,9.66,0,4.5
+2260,2025-10-05,Diabetes Care,Senior Citizen,2416.99,28.7,0,4.4
+2261,2025-10-05,Thyroid Care,Caregiver Order,5309.85,39.65,0,2.9
+2262,2025-10-05,Thyroid Care,Chronic Care,8068.61,32.73,1,3.7
+2263,2025-10-05,Asthma Care,New Patient,5073.32,33.56,0,3.0
+2264,2025-10-06,Vitamins,Senior Citizen,10348.85,53.56,1,3.8
+2265,2025-10-06,Diabetes Care,New Patient,4047.33,46.6,0,4.8
+2266,2025-10-06,Vitamins,Senior Citizen,3902.15,14.84,1,2.6
+2267,2025-10-06,Asthma Care,Chronic Care,7090.91,20.37,0,3.7
+2268,2025-10-06,Diabetes Care,Senior Citizen,1662.56,31.37,1,4.4
+2269,2025-10-06,Heart Care,Chronic Care,5653.61,39.25,1,4.0
+2270,2025-10-06,Skin Care,Caregiver Order,7271.76,58.81,0,3.3
+2271,2025-10-06,Heart Care,Caregiver Order,2893.87,23.52,0,4.1
+2272,2025-10-07,Vitamins,Chronic Care,8447.23,35.8,1,4.7
+2273,2025-10-07,Heart Care,Caregiver Order,4304.93,39.33,1,3.8
+2274,2025-10-07,Diabetes Care,Caregiver Order,2207.23,20.93,0,5.0
+2275,2025-10-07,Heart Care,Caregiver Order,6561.73,27.57,1,4.3
+2276,2025-10-07,Diabetes Care,Chronic Care,3665.35,34.21,1,3.9
+2277,2025-10-07,Diabetes Care,Caregiver Order,4153.7,27.62,0,3.3
+2278,2025-10-08,Skin Care,Caregiver Order,5171.8,38.46,0,4.1
+2279,2025-10-08,Heart Care,Caregiver Order,5208.81,47.22,1,4.3
+2280,2025-10-08,Vitamins,Caregiver Order,8142.84,16.81,0,3.8
+2281,2025-10-08,Diabetes Care,New Patient,5166.87,35.76,1,4.2
+2282,2025-10-08,Diabetes Care,Chronic Care,3340.77,23.54,1,5.0
+2283,2025-10-08,Vitamins,Chronic Care,8136.68,33.86,1,4.4
+2284,2025-10-08,Heart Care,Senior Citizen,3777.55,44.04,1,4.3
+2285,2025-10-09,Skin Care,New Patient,3465.95,26.56,1,4.6
+2286,2025-10-09,Diabetes Care,New Patient,1721.43,0.0,0,4.3
+2287,2025-10-09,Heart Care,Caregiver Order,7325.87,37.56,1,3.3
+2288,2025-10-09,Vitamins,Chronic Care,10348.85,55.83,0,3.3
+2289,2025-10-09,Diabetes Care,Senior Citizen,4267.39,26.69,0,3.2
+2290,2025-10-09,Vitamins,Chronic Care,7228.33,22.45,1,3.1
+2291,2025-10-09,Heart Care,New Patient,2675.66,20.76,1,3.3
+2292,2025-10-09,Thyroid Care,Chronic Care,4069.69,42.25,0,3.2
+2293,2025-10-09,Vitamins,Caregiver Order,6308.42,26.16,1,5.0
+2294,2025-10-09,Asthma Care,Senior Citizen,478.53,23.65,1,4.4
+2295,2025-10-10,Skin Care,Caregiver Order,6075.45,36.7,1,3.4
+2296,2025-10-10,Heart Care,Caregiver Order,2983.82,0.0,1,3.3
+2297,2025-10-10,Vitamins,New Patient,9288.6,48.4,1,3.9
+2298,2025-10-10,Asthma Care,Caregiver Order,4047.55,24.28,1,4.4
+2299,2025-10-10,Asthma Care,Chronic Care,4518.79,26.32,0,3.2
+2300,2025-10-10,Heart Care,Caregiver Order,3683.87,43.49,1,4.2
+2301,2025-10-10,Diabetes Care,Caregiver Order,4430.55,15.19,1,4.2
+2302,2025-10-10,Heart Care,Chronic Care,2942.72,18.6,1,4.5
+2303,2025-10-10,Heart Care,Senior Citizen,6026.78,24.8,0,4.2
+2304,2025-10-11,Diabetes Care,Caregiver Order,2457.63,42.28,1,3.5
+2305,2025-10-11,Diabetes Care,New Patient,3849.04,19.83,0,4.0
+2306,2025-10-11,Diabetes Care,Caregiver Order,3643.58,50.9,0,4.2
+2307,2025-10-11,Asthma Care,Caregiver Order,4195.72,28.68,0,3.0
+2308,2025-10-11,Skin Care,New Patient,4323.15,10.16,1,4.7
+2309,2025-10-11,Heart Care,Chronic Care,3320.1,55.68,0,3.4
+2310,2025-10-11,Diabetes Care,Caregiver Order,1694.45,24.46,1,4.0
+2311,2025-10-11,Skin Care,Chronic Care,9105.47,54.1,1,4.8
+2312,2025-10-11,Thyroid Care,Caregiver Order,5922.64,12.67,0,3.2
+2313,2025-10-11,Asthma Care,Senior Citizen,5919.78,12.08,0,4.2
+2314,2025-10-11,Skin Care,Chronic Care,6152.12,31.6,1,3.5
+2315,2025-10-11,Skin Care,Caregiver Order,4780.71,37.46,0,4.8
+2316,2025-10-11,Diabetes Care,Caregiver Order,5693.56,2.32,1,4.3
+2317,2025-10-11,Thyroid Care,New Patient,3612.34,41.17,0,4.8
+2318,2025-10-12,Asthma Care,New Patient,5336.97,33.12,1,3.8
+2319,2025-10-12,Vitamins,New Patient,10348.85,47.11,0,3.6
+2320,2025-10-12,Asthma Care,Senior Citizen,3740.58,12.53,1,5.0
+2321,2025-10-13,Asthma Care,Senior Citizen,2519.48,5.54,0,3.2
+2322,2025-10-13,Vitamins,Senior Citizen,8449.7,41.2,1,3.7
+2323,2025-10-13,Skin Care,Caregiver Order,3632.03,42.58,0,4.5
+2324,2025-10-13,Asthma Care,Chronic Care,5940.02,17.95,1,3.2
+2325,2025-10-13,Skin Care,Caregiver Order,9178.29,39.19,0,4.1
+2326,2025-10-13,Diabetes Care,Caregiver Order,3019.23,13.24,1,4.5
+2327,2025-10-13,Thyroid Care,Senior Citizen,4050.52,27.7,0,3.8
+2328,2025-10-13,Thyroid Care,Caregiver Order,4004.08,34.78,1,4.5
+2329,2025-10-13,Asthma Care,New Patient,4463.41,55.53,1,4.8
+2330,2025-10-13,Asthma Care,Chronic Care,6098.49,36.43,0,3.2
+2331,2025-10-13,Diabetes Care,Caregiver Order,3683.39,18.95,1,4.8
+2332,2025-10-14,Diabetes Care,New Patient,3628.57,20.17,0,3.0
+2333,2025-10-14,Skin Care,Chronic Care,5934.92,23.19,0,3.8
+2334,2025-10-14,Skin Care,Chronic Care,7559.49,48.8,1,3.0
+2335,2025-10-14,Heart Care,Senior Citizen,5876.68,33.03,1,4.2
+2336,2025-10-14,Diabetes Care,Chronic Care,3128.7,26.26,1,4.7
+2337,2025-10-14,Skin Care,Senior Citizen,5146.94,18.74,0,4.6
+2338,2025-10-14,Heart Care,Chronic Care,3672.06,25.61,0,3.4
+2339,2025-10-15,Vitamins,New Patient,9232.91,55.89,1,5.0
+2340,2025-10-15,Diabetes Care,Chronic Care,4321.02,53.19,1,4.2
+2341,2025-10-15,Vitamins,New Patient,7889.48,37.99,1,4.4
+2342,2025-10-15,Asthma Care,Senior Citizen,6134.87,42.15,1,4.6
+2343,2025-10-15,Heart Care,Caregiver Order,5922.15,43.85,1,4.0
+2344,2025-10-15,Thyroid Care,Caregiver Order,2620.99,21.72,1,3.9
+2345,2025-10-15,Skin Care,Caregiver Order,6515.13,2.06,1,3.9
+2346,2025-10-16,Thyroid Care,Caregiver Order,2261.11,18.04,0,3.3
+2347,2025-10-16,Diabetes Care,Senior Citizen,2390.02,48.94,1,4.6
+2348,2025-10-16,Asthma Care,Chronic Care,4117.24,7.59,0,3.1
+2349,2025-10-16,Heart Care,New Patient,5092.09,60.12,1,3.6
+2350,2025-10-16,Skin Care,Senior Citizen,4902.67,37.06,1,4.0
+2351,2025-10-16,Heart Care,Senior Citizen,1959.82,36.47,1,4.3
+2352,2025-10-16,Diabetes Care,Senior Citizen,5376.34,29.91,1,3.8
+2353,2025-10-16,Heart Care,New Patient,4650.96,31.97,0,3.6
+2354,2025-10-16,Heart Care,Senior Citizen,6107.71,32.61,1,3.6
+2355,2025-10-16,Vitamins,Caregiver Order,9180.98,49.12,0,3.7
+2356,2025-10-16,Heart Care,New Patient,6471.24,35.84,1,3.8
+2357,2025-10-17,Diabetes Care,Senior Citizen,3648.98,33.16,0,3.3
+2358,2025-10-17,Skin Care,Chronic Care,3122.75,3.48,0,4.0
+2359,2025-10-17,Diabetes Care,New Patient,3673.46,41.41,0,3.7
+2360,2025-10-17,Vitamins,Caregiver Order,8574.84,28.81,0,4.5
+2361,2025-10-17,Skin Care,Caregiver Order,2381.32,24.49,1,5.0
+2362,2025-10-18,Diabetes Care,Caregiver Order,335.18,25.3,0,3.6
+2363,2025-10-18,Asthma Care,Chronic Care,8872.53,44.77,0,4.4
+2364,2025-10-18,Diabetes Care,Chronic Care,4319.72,10.6,1,4.0
+2365,2025-10-18,Thyroid Care,Caregiver Order,6047.86,33.71,0,3.6
+2366,2025-10-18,Vitamins,Chronic Care,9848.24,45.92,1,3.2
+2367,2025-10-18,Vitamins,Senior Citizen,9155.05,36.69,0,3.7
+2368,2025-10-18,Heart Care,New Patient,3533.43,28.62,1,3.9
+2369,2025-10-18,Heart Care,Chronic Care,5648.61,37.22,0,2.9
+2370,2025-10-19,Skin Care,Caregiver Order,4099.36,18.41,1,4.9
+2371,2025-10-19,Diabetes Care,New Patient,3343.41,43.68,1,5.0
+2372,2025-10-19,Vitamins,Caregiver Order,5409.21,13.11,1,4.1
+2373,2025-10-19,Vitamins,Caregiver Order,944.07,28.52,1,4.1
+2374,2025-10-19,Asthma Care,Chronic Care,5790.07,36.39,1,3.6
+2375,2025-10-19,Diabetes Care,Chronic Care,5105.95,20.07,1,4.6
+2376,2025-10-20,Skin Care,Caregiver Order,3396.1,16.66,0,2.9
+2377,2025-10-20,Heart Care,Caregiver Order,2624.81,43.04,1,3.5
+2378,2025-10-20,Skin Care,Caregiver Order,10213.82,26.02,0,3.1
+2379,2025-10-20,Thyroid Care,New Patient,2962.6,19.13,0,3.5
+2380,2025-10-20,Diabetes Care,Senior Citizen,5487.01,34.59,1,4.0
+2381,2025-10-20,Asthma Care,Senior Citizen,4295.15,32.65,0,5.0
+2382,2025-10-20,Thyroid Care,Senior Citizen,4588.71,42.71,1,4.1
+2383,2025-10-21,Skin Care,Caregiver Order,6721.64,40.36,1,4.7
+2384,2025-10-21,Thyroid Care,Caregiver Order,5366.87,13.0,0,3.6
+2385,2025-10-21,Asthma Care,Caregiver Order,7591.99,35.94,0,3.5
+2386,2025-10-21,Thyroid Care,Chronic Care,5167.27,31.94,0,4.3
+2387,2025-10-21,Diabetes Care,Chronic Care,4677.96,26.67,1,3.9
+2388,2025-10-21,Vitamins,Senior Citizen,7992.58,34.85,1,4.3
+2389,2025-10-22,Diabetes Care,Senior Citizen,2849.96,1.74,1,3.3
+2390,2025-10-22,Skin Care,Senior Citizen,8746.26,43.54,1,2.8
+2391,2025-10-22,Vitamins,Caregiver Order,5785.54,49.06,1,3.7
+2392,2025-10-22,Diabetes Care,Caregiver Order,3861.35,36.59,1,2.3
+2393,2025-10-22,Thyroid Care,New Patient,6443.79,34.98,1,3.8
+2394,2025-10-22,Diabetes Care,Senior Citizen,4103.6,40.8,1,4.7
+2395,2025-10-23,Vitamins,Senior Citizen,7742.52,48.13,1,4.6
+2396,2025-10-23,Vitamins,Chronic Care,7404.88,46.18,1,4.0
+2397,2025-10-23,Asthma Care,Chronic Care,5627.12,25.85,1,4.0
+2398,2025-10-23,Diabetes Care,Caregiver Order,3456.99,31.01,1,3.9
+2399,2025-10-23,Vitamins,Senior Citizen,5294.28,31.73,1,3.4
+2400,2025-10-23,Thyroid Care,Chronic Care,5047.27,4.4,1,4.4
+2401,2025-10-23,Heart Care,Senior Citizen,2906.49,18.54,0,3.3
+2402,2025-10-23,Asthma Care,Caregiver Order,6441.48,0.0,0,2.6
+2403,2025-10-24,Vitamins,Senior Citizen,10138.3,36.35,1,3.2
+2404,2025-10-24,Diabetes Care,New Patient,2944.62,4.84,0,4.5
+2405,2025-10-24,Thyroid Care,Chronic Care,3661.56,27.84,1,4.2
+2406,2025-10-24,Thyroid Care,Caregiver Order,5115.44,47.11,1,3.5
+2407,2025-10-24,Diabetes Care,Caregiver Order,4190.37,31.94,1,3.8
+2408,2025-10-24,Diabetes Care,Senior Citizen,2911.74,9.48,1,4.3
+2409,2025-10-24,Thyroid Care,Caregiver Order,6559.25,34.08,1,4.3
+2410,2025-10-25,Diabetes Care,Senior Citizen,2986.77,13.37,0,4.2
+2411,2025-10-25,Vitamins,Senior Citizen,7907.74,51.54,1,3.7
+2412,2025-10-25,Skin Care,Caregiver Order,8243.62,48.54,1,4.3
+2413,2025-10-26,Thyroid Care,New Patient,4282.66,20.81,0,2.5
+2414,2025-10-26,Vitamins,Caregiver Order,5608.82,55.95,0,3.0
+2415,2025-10-26,Asthma Care,Senior Citizen,2982.55,44.21,1,4.7
+2416,2025-10-26,Asthma Care,Caregiver Order,5146.11,49.46,1,4.6
+2417,2025-10-26,Asthma Care,Caregiver Order,7151.84,59.07,0,4.1
+2418,2025-10-26,Vitamins,Caregiver Order,10348.85,33.51,1,3.4
+2419,2025-10-26,Diabetes Care,Chronic Care,4626.47,6.99,1,4.6
+2420,2025-10-26,Vitamins,New Patient,6841.88,30.44,1,3.5
+2421,2025-10-26,Vitamins,Caregiver Order,6365.17,50.12,1,3.5
+2422,2025-10-27,Vitamins,Chronic Care,6246.29,33.65,1,4.2
+2423,2025-10-27,Thyroid Care,New Patient,1591.34,40.62,1,3.9
+2424,2025-10-27,Skin Care,New Patient,4655.1,37.42,1,3.4
+2425,2025-10-27,Asthma Care,Caregiver Order,10348.85,56.03,1,4.4
+2426,2025-10-28,Heart Care,Chronic Care,4263.95,47.31,1,4.5
+2427,2025-10-28,Asthma Care,Senior Citizen,4729.75,17.21,1,3.9
+2428,2025-10-28,Asthma Care,Caregiver Order,7744.37,38.46,1,3.8
+2429,2025-10-28,Asthma Care,Senior Citizen,4479.15,0.0,0,3.8
+2430,2025-10-28,Skin Care,New Patient,3357.17,17.4,1,4.2
+2431,2025-10-28,Diabetes Care,New Patient,4319.97,9.81,0,3.1
+2432,2025-10-28,Heart Care,New Patient,5163.97,30.34,1,3.7
+2433,2025-10-28,Diabetes Care,Senior Citizen,4375.1,34.64,0,3.8
+2434,2025-10-28,Skin Care,Caregiver Order,7177.97,9.9,1,4.2
+2435,2025-10-28,Diabetes Care,Caregiver Order,4728.26,25.95,1,5.0
+2436,2025-10-28,Heart Care,Chronic Care,6164.7,27.38,1,5.0
+2437,2025-10-28,Thyroid Care,Senior Citizen,6496.98,23.27,1,4.0
+2438,2025-10-28,Skin Care,New Patient,3946.6,34.57,1,4.3
+2439,2025-10-29,Thyroid Care,New Patient,3426.43,42.64,0,4.7
+2440,2025-10-29,Skin Care,Chronic Care,1694.79,32.72,0,4.2
+2441,2025-10-29,Asthma Care,Chronic Care,6522.65,24.33,1,3.9
+2442,2025-10-29,Vitamins,New Patient,8159.38,49.45,0,3.6
+2443,2025-10-29,Thyroid Care,Chronic Care,4427.68,30.7,0,4.3
+2444,2025-10-29,Heart Care,Senior Citizen,2816.56,66.0,1,4.5
+2445,2025-10-29,Vitamins,Chronic Care,10348.85,55.66,1,4.3
+2446,2025-10-29,Vitamins,Caregiver Order,7980.52,41.75,1,4.6
+2447,2025-10-29,Vitamins,Caregiver Order,6324.42,37.04,0,3.6
+2448,2025-10-29,Diabetes Care,Chronic Care,4498.01,30.02,0,3.4
+2449,2025-10-29,Skin Care,Chronic Care,7988.57,29.01,1,4.3
+2450,2025-10-29,Diabetes Care,New Patient,5164.76,9.67,1,5.0
+2451,2025-10-29,Asthma Care,Chronic Care,4393.04,14.15,0,4.4
+2452,2025-10-29,Thyroid Care,New Patient,3502.33,22.97,0,3.3
+2453,2025-10-29,Asthma Care,New Patient,8895.62,32.78,1,5.0
+2454,2025-10-30,Vitamins,Caregiver Order,6481.03,47.93,1,4.2
+2455,2025-10-30,Diabetes Care,New Patient,1341.19,0.0,0,3.9
+2456,2025-10-30,Asthma Care,Caregiver Order,3218.98,31.97,1,4.6
+2457,2025-10-30,Diabetes Care,New Patient,3037.53,26.01,1,4.1
+2458,2025-10-30,Heart Care,Caregiver Order,3933.19,27.55,0,3.3
+2459,2025-10-30,Asthma Care,Senior Citizen,6600.4,36.64,1,5.0
+2460,2025-10-30,Skin Care,Chronic Care,4352.88,17.86,0,3.7
+2461,2025-10-30,Vitamins,Chronic Care,6114.21,41.09,1,3.7
+2462,2025-10-30,Asthma Care,Caregiver Order,6182.7,42.28,1,4.0
+2463,2025-10-30,Diabetes Care,New Patient,577.33,18.2,1,4.1
+2464,2025-10-31,Diabetes Care,Chronic Care,3114.42,8.05,1,3.9
+2465,2025-10-31,Skin Care,Chronic Care,6031.42,12.98,0,4.3
+2466,2025-10-31,Heart Care,Chronic Care,6288.81,19.1,1,3.6
+2467,2025-10-31,Vitamins,New Patient,4962.41,31.1,1,5.0
+2468,2025-10-31,Diabetes Care,Senior Citizen,2242.89,41.67,1,3.9
+2469,2025-10-31,Asthma Care,Chronic Care,6060.92,24.6,0,3.0
+2470,2025-11-01,Thyroid Care,Chronic Care,5039.82,30.91,0,4.2
+2471,2025-11-01,Vitamins,New Patient,8404.73,31.9,0,4.7
+2472,2025-11-01,Heart Care,Chronic Care,3434.07,34.91,0,4.4
+2473,2025-11-02,Skin Care,Chronic Care,6746.33,20.71,0,4.0
+2474,2025-11-02,Diabetes Care,New Patient,3159.76,35.16,1,5.0
+2475,2025-11-02,Asthma Care,Senior Citizen,3654.72,22.72,0,2.9
+2476,2025-11-02,Vitamins,Caregiver Order,4562.95,28.84,1,5.0
+2477,2025-11-02,Asthma Care,Caregiver Order,8075.42,32.31,1,4.0
+2478,2025-11-02,Diabetes Care,Senior Citizen,3087.64,28.11,0,3.3
+2479,2025-11-02,Vitamins,New Patient,5888.55,26.5,0,3.6
+2480,2025-11-02,Heart Care,Senior Citizen,3988.9,29.29,1,3.8
+2481,2025-11-02,Asthma Care,New Patient,5324.81,18.98,1,4.4
+2482,2025-11-02,Skin Care,Senior Citizen,7732.18,50.96,1,4.4
+2483,2025-11-03,Thyroid Care,Chronic Care,6400.99,10.89,0,4.4
+2484,2025-11-03,Skin Care,Chronic Care,1579.95,24.7,0,3.4
+2485,2025-11-03,Skin Care,Senior Citizen,54.45,0.0,0,3.8
+2486,2025-11-03,Vitamins,Caregiver Order,7627.14,55.05,0,4.4
+2487,2025-11-03,Diabetes Care,Senior Citizen,4429.35,26.07,0,3.3
+2488,2025-11-03,Diabetes Care,Caregiver Order,3244.43,16.91,0,4.3
+2489,2025-11-03,Thyroid Care,Caregiver Order,5845.16,12.07,1,4.5
+2490,2025-11-04,Vitamins,New Patient,4793.54,37.63,1,3.7
+2491,2025-11-04,Vitamins,Caregiver Order,4800.2,24.64,0,4.1
+2492,2025-11-04,Skin Care,Chronic Care,4682.55,39.07,0,3.5
+2493,2025-11-04,Vitamins,Chronic Care,7514.59,45.7,0,3.6
+2494,2025-11-05,Thyroid Care,Caregiver Order,6110.3,28.62,1,3.5
+2495,2025-11-05,Thyroid Care,New Patient,500.86,29.69,0,3.8
+2496,2025-11-05,Heart Care,Senior Citizen,4916.12,39.59,1,4.5
+2497,2025-11-05,Diabetes Care,New Patient,4292.09,20.32,1,5.0
+2498,2025-11-05,Diabetes Care,Caregiver Order,4927.79,66.0,1,5.0
+2499,2025-11-06,Asthma Care,New Patient,7777.26,28.12,0,4.5
+2500,2025-11-06,Vitamins,Chronic Care,5201.06,34.66,0,5.0
+2501,2025-11-06,Skin Care,Senior Citizen,9222.26,40.42,0,3.9
+2502,2025-11-06,Diabetes Care,Caregiver Order,2242.11,2.05,0,4.7
+2503,2025-11-06,Diabetes Care,Chronic Care,1644.14,0.0,0,3.9
+2504,2025-11-06,Asthma Care,Senior Citizen,5848.95,49.02,1,3.3
+2505,2025-11-07,Thyroid Care,Senior Citizen,8368.05,24.72,0,3.1
+2506,2025-11-07,Skin Care,Chronic Care,9240.44,40.09,0,3.4
+2507,2025-11-07,Skin Care,Chronic Care,7021.01,34.16,0,4.7
+2508,2025-11-07,Vitamins,Chronic Care,6172.87,32.76,0,3.8
+2509,2025-11-07,Thyroid Care,Chronic Care,3319.19,32.08,0,3.8
+2510,2025-11-08,Asthma Care,Caregiver Order,7192.95,12.47,1,4.1
+2511,2025-11-08,Diabetes Care,New Patient,4613.95,36.09,1,2.7
+2512,2025-11-08,Asthma Care,Chronic Care,6498.37,49.87,1,4.3
+2513,2025-11-08,Asthma Care,Senior Citizen,7883.66,50.25,1,4.1
+2514,2025-11-08,Skin Care,Senior Citizen,7363.91,24.1,0,3.4
+2515,2025-11-08,Vitamins,Chronic Care,6194.51,34.25,1,4.3
+2516,2025-11-08,Skin Care,New Patient,6653.74,46.59,1,4.1
+2517,2025-11-09,Asthma Care,Senior Citizen,7757.92,13.6,1,4.0
+2518,2025-11-09,Diabetes Care,Chronic Care,4319.6,20.76,0,3.5
+2519,2025-11-09,Asthma Care,Chronic Care,4037.28,25.06,0,3.9
+2520,2025-11-09,Skin Care,Senior Citizen,5574.93,48.63,1,5.0
+2521,2025-11-09,Vitamins,New Patient,2120.53,27.97,0,4.3
+2522,2025-11-09,Skin Care,New Patient,3930.99,7.72,1,3.4
+2523,2025-11-09,Heart Care,Senior Citizen,5562.38,33.25,1,4.9
+2524,2025-11-09,Diabetes Care,Senior Citizen,2458.48,15.45,1,4.2
+2525,2025-11-09,Diabetes Care,New Patient,1882.01,1.3,1,4.2
+2526,2025-11-09,Thyroid Care,Chronic Care,7460.41,46.15,1,3.8
+2527,2025-11-09,Diabetes Care,Caregiver Order,3330.2,17.01,1,3.5
+2528,2025-11-09,Thyroid Care,Chronic Care,4918.52,30.65,0,3.1
+2529,2025-11-10,Asthma Care,New Patient,3742.37,32.92,1,4.1
+2530,2025-11-10,Asthma Care,Senior Citizen,5177.1,14.55,1,4.2
+2531,2025-11-10,Thyroid Care,Senior Citizen,5365.4,43.83,1,4.8
+2532,2025-11-10,Heart Care,Senior Citizen,3983.69,14.8,1,3.8
+2533,2025-11-10,Thyroid Care,New Patient,6167.83,23.83,0,4.0
+2534,2025-11-10,Heart Care,New Patient,4224.22,37.5,1,4.3
+2535,2025-11-10,Skin Care,New Patient,7075.14,22.42,0,4.3
+2536,2025-11-10,Diabetes Care,Chronic Care,3061.18,40.69,0,4.1
+2537,2025-11-10,Asthma Care,Chronic Care,6934.53,12.65,0,4.0
+2538,2025-11-10,Skin Care,Chronic Care,3660.76,24.6,0,3.8
+2539,2025-11-11,Asthma Care,New Patient,4604.66,22.89,1,5.0
+2540,2025-11-11,Heart Care,New Patient,4439.81,43.74,1,4.1
+2541,2025-11-11,Skin Care,Chronic Care,7294.64,36.46,1,3.5
+2542,2025-11-12,Skin Care,Caregiver Order,10348.85,50.11,0,4.1
+2543,2025-11-12,Thyroid Care,Caregiver Order,5905.23,39.95,1,2.9
+2544,2025-11-12,Diabetes Care,Chronic Care,3482.16,24.3,1,3.7
+2545,2025-11-12,Diabetes Care,Senior Citizen,1788.48,14.46,0,4.5
+2546,2025-11-12,Skin Care,Caregiver Order,6156.02,45.65,1,4.1
+2547,2025-11-12,Skin Care,Senior Citizen,8685.16,55.05,0,5.0
+2548,2025-11-12,Skin Care,Senior Citizen,10177.54,55.32,0,4.1
+2549,2025-11-13,Diabetes Care,Caregiver Order,1551.36,15.81,0,4.1
+2550,2025-11-13,Skin Care,Senior Citizen,7191.58,36.57,1,4.1
+2551,2025-11-13,Diabetes Care,Caregiver Order,3578.88,30.41,1,4.2
+2552,2025-11-13,Asthma Care,New Patient,7408.67,30.54,1,3.3
+2553,2025-11-13,Vitamins,New Patient,4947.12,15.39,0,3.6
+2554,2025-11-13,Skin Care,Chronic Care,5691.89,16.84,1,3.3
+2555,2025-11-13,Vitamins,Chronic Care,7736.74,33.84,0,2.0
+2556,2025-11-13,Asthma Care,Chronic Care,6776.73,31.09,0,4.3
+2557,2025-11-13,Skin Care,Chronic Care,5886.37,46.46,1,3.1
+2558,2025-11-14,Diabetes Care,Chronic Care,1522.5,36.43,0,3.8
+2559,2025-11-14,Thyroid Care,Caregiver Order,2863.59,29.24,1,4.5
+2560,2025-11-14,Diabetes Care,Senior Citizen,3855.84,31.98,0,4.6
+2561,2025-11-14,Heart Care,New Patient,5956.65,25.02,1,4.8
+2562,2025-11-14,Thyroid Care,Caregiver Order,7307.59,49.53,1,4.1
+2563,2025-11-14,Heart Care,Caregiver Order,2361.86,19.92,0,3.9
+2564,2025-11-14,Vitamins,New Patient,4907.9,49.82,1,4.1
+2565,2025-11-14,Vitamins,Senior Citizen,3713.71,28.84,1,4.7
+2566,2025-11-14,Thyroid Care,Senior Citizen,3610.53,26.04,1,3.6
+2567,2025-11-15,Asthma Care,Caregiver Order,1694.13,17.61,0,4.7
+2568,2025-11-15,Thyroid Care,Chronic Care,6117.93,9.05,0,3.7
+2569,2025-11-15,Skin Care,New Patient,10348.85,66.0,0,4.1
+2570,2025-11-15,Skin Care,Caregiver Order,5013.21,35.58,0,4.8
+2571,2025-11-16,Diabetes Care,Caregiver Order,1722.32,16.81,0,3.8
+2572,2025-11-16,Heart Care,Senior Citizen,2598.61,25.09,0,2.9
+2573,2025-11-16,Diabetes Care,Chronic Care,1943.27,41.75,0,4.4
+2574,2025-11-16,Asthma Care,Senior Citizen,6005.06,51.65,1,3.3
+2575,2025-11-16,Skin Care,New Patient,7399.76,51.17,0,5.0
+2576,2025-11-17,Vitamins,Chronic Care,8390.81,37.96,1,4.9
+2577,2025-11-17,Heart Care,Caregiver Order,3657.84,14.9,0,4.0
+2578,2025-11-17,Heart Care,Senior Citizen,3020.91,2.82,0,4.4
+2579,2025-11-17,Diabetes Care,Chronic Care,5541.86,35.14,1,4.6
+2580,2025-11-17,Thyroid Care,Chronic Care,1478.46,0.0,0,3.9
+2581,2025-11-17,Thyroid Care,Senior Citizen,4192.59,31.85,0,3.6
+2582,2025-11-18,Asthma Care,Senior Citizen,5144.28,44.22,1,3.6
+2583,2025-11-18,Thyroid Care,Chronic Care,4286.65,38.84,0,4.0
+2584,2025-11-18,Vitamins,Caregiver Order,5867.32,33.37,1,5.0
+2585,2025-11-18,Asthma Care,New Patient,4666.33,29.38,0,3.5
+2586,2025-11-18,Skin Care,Senior Citizen,4785.16,24.2,1,4.8
+2587,2025-11-18,Vitamins,Senior Citizen,7949.85,48.22,1,4.3
+2588,2025-11-18,Skin Care,Senior Citizen,3984.47,27.22,1,4.9
+2589,2025-11-18,Vitamins,Caregiver Order,5073.87,9.33,1,4.0
+2590,2025-11-18,Asthma Care,Chronic Care,5818.75,36.64,0,4.3
+2591,2025-11-18,Diabetes Care,Caregiver Order,1213.62,18.72,0,3.9
+2592,2025-11-18,Vitamins,Senior Citizen,6957.43,48.56,1,3.7
+2593,2025-11-18,Skin Care,Caregiver Order,6621.72,42.21,0,3.9
+2594,2025-11-19,Skin Care,Caregiver Order,7088.25,37.16,1,3.5
+2595,2025-11-19,Diabetes Care,Senior Citizen,2542.88,16.94,1,4.7
+2596,2025-11-19,Vitamins,Senior Citizen,9658.77,48.28,1,3.0
+2597,2025-11-19,Skin Care,Chronic Care,5358.58,33.87,1,4.3
+2598,2025-11-20,Vitamins,Chronic Care,7008.12,42.38,1,4.7
+2599,2025-11-20,Heart Care,Chronic Care,6658.21,31.29,1,4.5
+2600,2025-11-20,Skin Care,New Patient,4736.75,26.74,0,3.7
+2601,2025-11-20,Diabetes Care,Senior Citizen,4806.88,52.92,1,3.4
+2602,2025-11-20,Vitamins,Senior Citizen,9976.33,61.27,1,4.4
+2603,2025-11-20,Vitamins,Caregiver Order,9067.99,16.35,0,3.5
+2604,2025-11-20,Diabetes Care,Chronic Care,6859.85,44.45,1,5.0
+2605,2025-11-20,Asthma Care,Chronic Care,1245.71,16.63,1,4.0
+2606,2025-11-20,Heart Care,Caregiver Order,4824.1,22.09,1,4.2
+2607,2025-11-20,Thyroid Care,Senior Citizen,4981.56,30.95,1,4.0
+2608,2025-11-20,Vitamins,Senior Citizen,2871.74,20.78,1,4.7
+2609,2025-11-21,Vitamins,Senior Citizen,7399.36,51.09,1,4.2
+2610,2025-11-21,Diabetes Care,Caregiver Order,4398.75,28.09,0,3.6
+2611,2025-11-21,Heart Care,Chronic Care,5333.98,22.67,1,3.7
+2612,2025-11-21,Asthma Care,New Patient,4782.7,44.16,1,4.9
+2613,2025-11-21,Diabetes Care,Senior Citizen,1425.24,22.55,1,4.4
+2614,2025-11-21,Thyroid Care,Senior Citizen,2666.73,16.28,1,5.0
+2615,2025-11-21,Skin Care,Caregiver Order,3492.27,34.16,1,5.0
+2616,2025-11-21,Vitamins,Senior Citizen,6584.97,16.68,1,4.7
+2617,2025-11-22,Diabetes Care,New Patient,3731.01,20.49,0,2.8
+2618,2025-11-22,Asthma Care,Caregiver Order,3542.91,28.18,1,3.9
+2619,2025-11-22,Skin Care,Senior Citizen,4742.35,22.68,0,3.5
+2620,2025-11-22,Vitamins,Caregiver Order,8135.65,41.11,0,3.5
+2621,2025-11-22,Heart Care,New Patient,5129.27,7.8,0,4.0
+2622,2025-11-22,Vitamins,Chronic Care,7192.13,39.65,0,4.2
+2623,2025-11-22,Heart Care,Chronic Care,4214.09,6.49,1,4.1
+2624,2025-11-22,Thyroid Care,New Patient,5719.43,28.65,0,3.0
+2625,2025-11-22,Heart Care,Caregiver Order,4665.87,36.13,1,4.5
+2626,2025-11-22,Asthma Care,Chronic Care,4018.29,26.4,0,2.8
+2627,2025-11-22,Asthma Care,Senior Citizen,5961.65,29.22,1,4.0
+2628,2025-11-23,Diabetes Care,Senior Citizen,3205.57,1.59,0,4.2
+2629,2025-11-23,Vitamins,New Patient,3537.5,30.54,1,4.5
+2630,2025-11-23,Heart Care,Senior Citizen,7107.38,33.61,1,3.8
+2631,2025-11-23,Vitamins,Caregiver Order,9238.12,10.51,1,4.4
+2632,2025-11-23,Asthma Care,Chronic Care,4425.24,17.09,0,4.0
+2633,2025-11-24,Asthma Care,Senior Citizen,5226.09,6.12,1,4.1
+2634,2025-11-24,Diabetes Care,Caregiver Order,5027.93,50.82,0,4.2
+2635,2025-11-24,Heart Care,New Patient,4352.85,49.81,1,5.0
+2636,2025-11-24,Skin Care,Chronic Care,3241.6,19.31,1,4.6
+2637,2025-11-24,Vitamins,Chronic Care,3695.23,28.65,1,3.4
+2638,2025-11-24,Heart Care,Chronic Care,2702.79,36.71,1,4.9
+2639,2025-11-24,Skin Care,Caregiver Order,9985.75,51.79,1,4.0
+2640,2025-11-25,Skin Care,Chronic Care,6672.91,40.44,0,3.7
+2641,2025-11-25,Asthma Care,Senior Citizen,5042.85,35.97,1,5.0
+2642,2025-11-25,Asthma Care,Senior Citizen,2904.26,23.53,1,4.5
+2643,2025-11-25,Thyroid Care,Senior Citizen,5807.64,31.3,1,4.0
+2644,2025-11-25,Heart Care,Caregiver Order,3121.95,19.2,0,3.9
+2645,2025-11-25,Asthma Care,Caregiver Order,3751.58,28.56,1,3.8
+2646,2025-11-25,Vitamins,Chronic Care,9238.99,19.29,1,4.2
+2647,2025-11-25,Diabetes Care,Senior Citizen,5906.65,20.15,0,5.0
+2648,2025-11-25,Thyroid Care,Chronic Care,5851.95,40.89,1,3.9
+2649,2025-11-25,Heart Care,Chronic Care,3648.32,25.09,1,4.5
+2650,2025-11-26,Diabetes Care,Caregiver Order,2617.03,21.25,1,3.1
+2651,2025-11-26,Asthma Care,Caregiver Order,1098.41,38.36,1,4.7
+2652,2025-11-26,Skin Care,Senior Citizen,5179.36,54.18,0,3.2
+2653,2025-11-26,Asthma Care,Chronic Care,5003.72,45.56,0,4.2
+2654,2025-11-27,Vitamins,Caregiver Order,5383.74,34.33,0,4.0
+2655,2025-11-27,Heart Care,Chronic Care,3703.77,42.77,1,4.4
+2656,2025-11-27,Diabetes Care,Senior Citizen,1271.67,18.51,0,4.1
+2657,2025-11-27,Asthma Care,New Patient,3682.62,58.13,1,4.9
+2658,2025-11-27,Diabetes Care,Caregiver Order,4804.9,43.4,1,3.4
+2659,2025-11-27,Diabetes Care,Chronic Care,6378.53,28.27,1,4.2
+2660,2025-11-27,Asthma Care,Senior Citizen,5621.36,25.72,0,4.5
+2661,2025-11-28,Asthma Care,Chronic Care,4489.38,12.78,0,4.3
+2662,2025-11-28,Asthma Care,Chronic Care,6105.03,27.9,0,3.6
+2663,2025-11-28,Skin Care,Senior Citizen,5178.77,12.98,1,4.4
+2664,2025-11-28,Heart Care,Senior Citizen,3694.83,21.21,1,4.5
+2665,2025-11-28,Skin Care,Caregiver Order,8573.56,33.44,1,4.0
+2666,2025-11-28,Heart Care,New Patient,4565.1,38.51,0,3.1
+2667,2025-11-28,Diabetes Care,Senior Citizen,4832.34,20.46,1,5.0
+2668,2025-11-28,Thyroid Care,Caregiver Order,4385.13,42.3,0,4.2
+2669,2025-11-29,Thyroid Care,Chronic Care,4197.61,22.15,1,4.5
+2670,2025-11-29,Diabetes Care,Senior Citizen,2680.68,24.91,0,3.3
+2671,2025-11-29,Asthma Care,Senior Citizen,5553.59,21.91,0,4.7
+2672,2025-11-29,Heart Care,New Patient,5020.29,46.77,1,3.4
+2673,2025-11-29,Diabetes Care,Chronic Care,6806.21,61.96,1,4.4
+2674,2025-11-29,Heart Care,Chronic Care,7239.88,29.41,1,3.0
+2675,2025-11-29,Asthma Care,New Patient,4956.3,24.6,1,4.2
+2676,2025-11-30,Skin Care,Senior Citizen,7483.63,36.5,1,3.7
+2677,2025-11-30,Vitamins,Chronic Care,9372.08,48.98,1,4.9
+2678,2025-11-30,Thyroid Care,Senior Citizen,6844.46,33.45,0,4.1
+2679,2025-11-30,Asthma Care,Senior Citizen,8079.43,23.37,1,3.7
+2680,2025-11-30,Heart Care,Senior Citizen,4328.15,29.63,0,4.2
+2681,2025-11-30,Vitamins,Chronic Care,8951.44,20.0,1,3.7
+2682,2025-11-30,Heart Care,Chronic Care,3673.68,40.25,0,3.7
+2683,2025-11-30,Heart Care,Caregiver Order,2954.98,12.14,0,2.7
+2684,2025-11-30,Skin Care,Caregiver Order,7320.81,37.08,0,4.1
+2685,2025-12-01,Skin Care,Senior Citizen,9141.49,32.57,1,4.8
+2686,2025-12-01,Diabetes Care,Senior Citizen,4097.28,18.18,1,5.0
+2687,2025-12-01,Heart Care,Senior Citizen,3360.71,21.5,0,3.7
+2688,2025-12-01,Skin Care,Caregiver Order,1180.22,9.96,0,4.9
+2689,2025-12-01,Thyroid Care,Senior Citizen,5955.3,39.82,0,4.0
+2690,2025-12-01,Skin Care,New Patient,5538.11,29.67,1,5.0
+2691,2025-12-01,Skin Care,Senior Citizen,5543.31,55.52,1,3.6
+2692,2025-12-02,Skin Care,Chronic Care,6597.51,43.08,0,3.9
+2693,2025-12-02,Heart Care,Senior Citizen,7731.51,24.9,1,4.0
+2694,2025-12-02,Asthma Care,New Patient,6578.53,45.0,1,4.5
+2695,2025-12-02,Vitamins,Senior Citizen,10348.85,55.06,1,4.4
+2696,2025-12-02,Asthma Care,Senior Citizen,6785.62,66.0,1,4.6
+2697,2025-12-02,Vitamins,Senior Citizen,6433.79,54.25,1,3.4
+2698,2025-12-02,Asthma Care,Senior Citizen,1467.05,33.88,0,4.4
+2699,2025-12-02,Vitamins,New Patient,6122.96,21.56,1,4.5
+2700,2025-12-03,Heart Care,New Patient,3585.43,15.14,1,3.3
+2701,2025-12-03,Skin Care,Chronic Care,10348.85,6.53,0,4.7
+2702,2025-12-03,Vitamins,New Patient,4332.74,23.08,0,3.6
+2703,2025-12-03,Asthma Care,Chronic Care,4772.32,54.05,1,4.9
+2704,2025-12-03,Vitamins,Caregiver Order,9590.27,44.11,1,4.7
+2705,2025-12-04,Diabetes Care,Chronic Care,1699.62,0.0,0,4.5
+2706,2025-12-04,Thyroid Care,Chronic Care,7885.64,31.86,1,4.4
+2707,2025-12-04,Asthma Care,Senior Citizen,6323.7,31.58,1,4.5
+2708,2025-12-04,Heart Care,Chronic Care,4550.73,34.42,1,4.1
+2709,2025-12-04,Diabetes Care,Caregiver Order,4947.31,6.53,1,3.8
+2710,2025-12-04,Heart Care,Chronic Care,2682.96,19.24,1,3.8
+2711,2025-12-04,Skin Care,New Patient,4839.78,27.43,1,4.1
+2712,2025-12-04,Asthma Care,New Patient,6185.22,28.56,1,5.0
+2713,2025-12-04,Skin Care,Caregiver Order,9831.38,33.66,1,5.0
+2714,2025-12-04,Diabetes Care,Chronic Care,4517.04,29.76,0,5.0
+2715,2025-12-04,Thyroid Care,New Patient,2669.65,20.72,1,4.4
+2716,2025-12-05,Asthma Care,New Patient,6259.91,14.41,0,3.6
+2717,2025-12-05,Skin Care,Caregiver Order,4239.91,21.83,1,4.5
+2718,2025-12-05,Vitamins,Caregiver Order,3230.86,5.34,1,3.6
+2719,2025-12-05,Heart Care,Chronic Care,6013.8,23.43,1,4.8
+2720,2025-12-05,Heart Care,Senior Citizen,3556.58,18.17,1,3.3
+2721,2025-12-05,Vitamins,New Patient,10348.85,34.23,0,3.7
+2722,2025-12-06,Heart Care,Caregiver Order,795.2,16.12,1,3.8
+2723,2025-12-06,Asthma Care,Senior Citizen,8586.92,49.63,1,3.5
+2724,2025-12-06,Heart Care,New Patient,3608.9,34.8,0,4.4
+2725,2025-12-06,Diabetes Care,Chronic Care,2961.5,22.22,1,5.0
+2726,2025-12-06,Diabetes Care,Senior Citizen,2688.83,50.63,0,4.4
+2727,2025-12-06,Skin Care,Chronic Care,6539.89,10.9,0,3.4
+2728,2025-12-06,Asthma Care,Chronic Care,4966.11,48.65,0,3.1
+2729,2025-12-06,Skin Care,Caregiver Order,7480.88,31.7,1,4.0
+2730,2025-12-06,Diabetes Care,Caregiver Order,2151.91,32.31,1,3.3
+2731,2025-12-06,Vitamins,Caregiver Order,7649.74,49.14,0,2.8
+2732,2025-12-07,Heart Care,Senior Citizen,596.17,22.44,1,4.7
+2733,2025-12-07,Diabetes Care,Chronic Care,4257.9,53.97,0,3.7
+2734,2025-12-07,Thyroid Care,New Patient,5330.93,30.98,1,4.6
+2735,2025-12-07,Heart Care,Senior Citizen,5916.79,61.49,0,4.4
+2736,2025-12-07,Diabetes Care,Chronic Care,3838.02,49.92,1,4.9
+2737,2025-12-07,Heart Care,Caregiver Order,4278.41,37.11,1,4.6
+2738,2025-12-07,Asthma Care,Caregiver Order,3012.49,21.62,0,2.5
+2739,2025-12-08,Asthma Care,New Patient,5365.27,29.73,0,4.3
+2740,2025-12-08,Skin Care,Caregiver Order,6312.88,35.71,1,4.9
+2741,2025-12-08,Vitamins,Senior Citizen,6363.58,19.49,1,4.6
+2742,2025-12-08,Diabetes Care,Caregiver Order,5924.12,44.11,1,4.0
+2743,2025-12-08,Thyroid Care,Caregiver Order,4451.17,19.95,0,3.8
+2744,2025-12-08,Thyroid Care,New Patient,7564.08,53.28,1,2.9
+2745,2025-12-08,Vitamins,Caregiver Order,6463.77,54.29,1,5.0
+2746,2025-12-08,Heart Care,Chronic Care,5098.58,11.96,1,3.1
+2747,2025-12-09,Asthma Care,Caregiver Order,4466.51,30.01,1,5.0
+2748,2025-12-09,Vitamins,Senior Citizen,8812.57,28.96,0,4.1
+2749,2025-12-09,Thyroid Care,Senior Citizen,3404.65,53.49,1,3.9
+2750,2025-12-09,Asthma Care,Chronic Care,4132.63,31.51,0,3.3
+2751,2025-12-09,Heart Care,Chronic Care,4612.29,38.8,1,4.8
+2752,2025-12-09,Diabetes Care,Caregiver Order,1363.6,35.93,0,3.7
+2753,2025-12-09,Asthma Care,Chronic Care,5738.15,52.34,1,4.6
+2754,2025-12-09,Asthma Care,Senior Citizen,4959.15,25.75,1,4.1
+2755,2025-12-09,Skin Care,New Patient,6437.66,15.23,1,5.0
+2756,2025-12-10,Heart Care,New Patient,4792.34,23.0,0,3.9
+2757,2025-12-10,Vitamins,Caregiver Order,6622.43,50.67,1,3.1
+2758,2025-12-10,Heart Care,Chronic Care,2041.91,5.79,0,3.7
+2759,2025-12-10,Asthma Care,Chronic Care,4891.12,27.32,1,3.5
+2760,2025-12-10,Heart Care,Caregiver Order,3562.79,44.84,0,3.7
+2761,2025-12-10,Diabetes Care,New Patient,1773.64,24.72,0,3.6
+2762,2025-12-10,Heart Care,Senior Citizen,5993.25,23.22,1,4.0
+2763,2025-12-10,Thyroid Care,Caregiver Order,4719.38,52.7,0,3.1
+2764,2025-12-10,Heart Care,Caregiver Order,4338.96,50.58,1,3.4
+2765,2025-12-10,Diabetes Care,New Patient,3246.04,11.51,0,3.8
+2766,2025-12-11,Diabetes Care,New Patient,2548.43,6.71,1,4.7
+2767,2025-12-11,Asthma Care,Caregiver Order,8865.42,22.42,1,3.3
+2768,2025-12-11,Heart Care,Caregiver Order,5683.89,35.92,0,3.6
+2769,2025-12-11,Skin Care,Caregiver Order,6600.32,55.26,1,5.0
+2770,2025-12-11,Skin Care,Senior Citizen,5871.82,50.57,1,4.4
+2771,2025-12-11,Vitamins,Caregiver Order,7028.81,21.59,1,4.8
+2772,2025-12-11,Diabetes Care,Senior Citizen,2806.67,0.98,0,3.8
+2773,2025-12-12,Vitamins,Chronic Care,10348.85,36.17,0,3.7
+2774,2025-12-12,Vitamins,New Patient,299.24,28.54,1,3.4
+2775,2025-12-12,Asthma Care,New Patient,6665.28,33.72,0,3.5
+2776,2025-12-12,Asthma Care,Senior Citizen,5113.9,14.19,1,3.7
+2777,2025-12-12,Thyroid Care,Chronic Care,5514.8,23.74,0,3.8
+2778,2025-12-12,Thyroid Care,Chronic Care,3938.34,38.52,1,4.8
+2779,2025-12-13,Diabetes Care,Senior Citizen,3373.9,26.15,0,3.4
+2780,2025-12-13,Skin Care,Chronic Care,7575.65,33.94,1,4.4
+2781,2025-12-13,Heart Care,Chronic Care,2791.29,23.68,1,3.7
+2782,2025-12-13,Asthma Care,New Patient,5834.86,41.84,1,5.0
+2783,2025-12-13,Thyroid Care,New Patient,3220.71,25.6,1,4.5
+2784,2025-12-13,Thyroid Care,Chronic Care,5488.95,0.0,0,3.7
+2785,2025-12-13,Thyroid Care,Senior Citizen,2907.29,48.22,1,4.9
+2786,2025-12-13,Diabetes Care,Caregiver Order,1163.54,25.95,1,4.4
+2787,2025-12-13,Thyroid Care,Chronic Care,4726.69,26.46,1,4.5
+2788,2025-12-14,Diabetes Care,New Patient,4470.28,48.54,1,4.5
+2789,2025-12-14,Skin Care,Caregiver Order,7229.07,33.97,0,4.1
+2790,2025-12-14,Diabetes Care,Chronic Care,2845.12,48.38,1,3.1
+2791,2025-12-14,Diabetes Care,New Patient,4329.58,23.41,1,4.7
+2792,2025-12-14,Skin Care,New Patient,8136.82,28.0,1,4.3
+2793,2025-12-14,Asthma Care,Caregiver Order,6502.69,51.95,1,4.4
+2794,2025-12-14,Skin Care,Caregiver Order,7110.68,23.62,1,4.6
+2795,2025-12-14,Thyroid Care,Chronic Care,4087.32,27.09,1,3.8
+2796,2025-12-14,Diabetes Care,Caregiver Order,4218.23,34.89,1,4.4
+2797,2025-12-15,Vitamins,Caregiver Order,6865.35,20.71,1,3.8
+2798,2025-12-15,Diabetes Care,New Patient,4839.38,24.15,0,4.3
+2799,2025-12-15,Vitamins,Senior Citizen,6433.44,18.15,0,4.2
+2800,2025-12-15,Diabetes Care,Caregiver Order,4554.21,27.41,0,4.5
+2801,2025-12-15,Thyroid Care,Caregiver Order,1783.49,14.62,0,4.0
+2802,2025-12-15,Vitamins,Senior Citizen,7587.16,31.36,0,3.8
+2803,2025-12-15,Diabetes Care,Senior Citizen,3355.29,35.41,1,4.4
+2804,2025-12-15,Thyroid Care,Chronic Care,2673.9,45.07,0,3.8
+2805,2025-12-15,Diabetes Care,Chronic Care,2165.67,19.49,0,3.9
+2806,2025-12-15,Vitamins,New Patient,2858.23,8.86,1,4.1
+2807,2025-12-15,Vitamins,Senior Citizen,8214.8,9.76,1,4.6
+2808,2025-12-16,Skin Care,New Patient,10013.82,30.55,0,5.0
+2809,2025-12-16,Asthma Care,New Patient,6834.63,40.15,0,4.3
+2810,2025-12-16,Thyroid Care,Senior Citizen,3995.04,41.7,1,3.9
+2811,2025-12-16,Heart Care,New Patient,4483.3,36.38,0,4.6
+2812,2025-12-16,Heart Care,Caregiver Order,3286.52,33.23,0,3.7
+2813,2025-12-16,Skin Care,Senior Citizen,7597.2,36.02,1,3.8
+2814,2025-12-17,Skin Care,Caregiver Order,6447.74,34.48,1,3.9
+2815,2025-12-17,Thyroid Care,New Patient,5508.59,30.04,0,3.6
+2816,2025-12-17,Diabetes Care,Senior Citizen,4303.47,24.53,1,3.6
+2817,2025-12-17,Vitamins,New Patient,3641.08,30.3,1,4.1
+2818,2025-12-17,Asthma Care,Caregiver Order,2639.21,31.83,1,4.5
+2819,2025-12-17,Diabetes Care,New Patient,777.14,3.7,0,3.6
+2820,2025-12-18,Diabetes Care,Chronic Care,625.72,27.59,1,5.0
+2821,2025-12-18,Vitamins,New Patient,7516.22,16.7,1,2.8
+2822,2025-12-18,Skin Care,Chronic Care,8063.4,12.16,1,4.4
+2823,2025-12-18,Asthma Care,Chronic Care,3641.97,22.6,1,4.5
+2824,2025-12-18,Thyroid Care,Caregiver Order,5930.29,51.84,0,4.5
+2825,2025-12-18,Vitamins,New Patient,6928.43,51.98,1,4.0
+2826,2025-12-18,Diabetes Care,New Patient,3259.29,1.49,1,3.2
+2827,2025-12-18,Asthma Care,New Patient,7396.77,48.9,1,3.7
+2828,2025-12-19,Heart Care,New Patient,5064.98,28.5,0,3.8
+2829,2025-12-19,Vitamins,Chronic Care,10348.85,50.98,1,3.5
+2830,2025-12-19,Diabetes Care,Senior Citizen,1796.13,14.88,0,3.6
+2831,2025-12-19,Skin Care,Caregiver Order,1476.17,27.5,0,5.0
+2832,2025-12-19,Heart Care,Senior Citizen,986.81,5.9,1,4.7
+2833,2025-12-19,Diabetes Care,Chronic Care,5669.72,34.67,1,3.2
+2834,2025-12-19,Vitamins,Senior Citizen,8409.85,48.55,1,4.2
+2835,2025-12-20,Skin Care,Senior Citizen,9805.1,35.01,0,4.7
+2836,2025-12-20,Diabetes Care,Caregiver Order,685.43,38.26,1,4.2
+2837,2025-12-20,Diabetes Care,Caregiver Order,3120.9,23.45,1,4.2
+2838,2025-12-20,Thyroid Care,Senior Citizen,6542.11,56.32,1,3.9
+2839,2025-12-20,Vitamins,Chronic Care,6028.14,31.89,1,3.1
+2840,2025-12-20,Asthma Care,Senior Citizen,6649.03,26.58,1,5.0
+2841,2025-12-20,Thyroid Care,New Patient,6227.78,50.81,1,4.1
+2842,2025-12-21,Asthma Care,Caregiver Order,5260.81,33.8,0,3.5
+2843,2025-12-21,Heart Care,New Patient,3016.89,39.3,1,4.6
+2844,2025-12-21,Vitamins,Senior Citizen,10337.87,47.77,1,4.3
+2845,2025-12-21,Vitamins,Caregiver Order,9212.49,40.86,1,4.5
+2846,2025-12-21,Diabetes Care,Chronic Care,2215.84,11.38,1,5.0
+2847,2025-12-21,Vitamins,Chronic Care,5575.54,17.87,1,3.1
+2848,2025-12-21,Diabetes Care,Chronic Care,2571.48,42.22,1,5.0
+2849,2025-12-22,Asthma Care,Caregiver Order,4937.77,33.53,0,3.1
+2850,2025-12-22,Diabetes Care,New Patient,2837.18,28.65,1,4.6
+2851,2025-12-22,Thyroid Care,Senior Citizen,2247.48,32.25,1,4.0
+2852,2025-12-22,Asthma Care,Caregiver Order,5247.99,36.96,1,4.1
+2853,2025-12-22,Heart Care,Chronic Care,1571.4,34.55,0,3.7
+2854,2025-12-22,Skin Care,Senior Citizen,7797.04,36.93,1,3.7
+2855,2025-12-22,Asthma Care,New Patient,5220.72,17.88,1,4.1
+2856,2025-12-22,Asthma Care,Caregiver Order,4917.15,14.32,0,3.5
+2857,2025-12-22,Vitamins,Senior Citizen,4721.55,4.72,0,4.4
+2858,2025-12-23,Thyroid Care,New Patient,6753.49,31.69,1,5.0
+2859,2025-12-23,Heart Care,Caregiver Order,5161.12,37.71,0,5.0
+2860,2025-12-23,Skin Care,Caregiver Order,8078.56,33.93,1,2.9
+2861,2025-12-23,Diabetes Care,Chronic Care,3062.27,24.37,1,3.8
+2862,2025-12-23,Asthma Care,Chronic Care,7689.46,25.8,1,3.4
+2863,2025-12-23,Skin Care,New Patient,3088.2,57.41,1,4.4
+2864,2025-12-24,Asthma Care,Caregiver Order,6835.5,22.92,1,4.7
+2865,2025-12-24,Asthma Care,New Patient,7095.19,27.49,1,4.5
+2866,2025-12-24,Skin Care,Chronic Care,8491.59,31.7,0,4.5
+2867,2025-12-24,Asthma Care,New Patient,4796.98,24.38,1,4.9
+2868,2025-12-25,Vitamins,New Patient,10348.85,45.27,1,3.9
+2869,2025-12-25,Vitamins,Chronic Care,6060.45,17.44,1,4.4
+2870,2025-12-25,Skin Care,Senior Citizen,8083.58,41.69,0,4.9
+2871,2025-12-25,Asthma Care,Chronic Care,6178.29,37.68,0,4.6
+2872,2025-12-25,Diabetes Care,Caregiver Order,4179.63,3.58,1,5.0
+2873,2025-12-25,Thyroid Care,Caregiver Order,5442.43,41.08,1,4.6
+2874,2025-12-25,Heart Care,Caregiver Order,3331.23,29.03,0,4.0
+2875,2025-12-25,Thyroid Care,Caregiver Order,3774.52,50.41,1,4.7
+2876,2025-12-25,Heart Care,Chronic Care,4842.71,37.36,1,3.8
+2877,2025-12-25,Vitamins,Caregiver Order,6722.5,32.05,1,4.2
+2878,2025-12-25,Skin Care,Chronic Care,6098.62,22.58,1,4.1
+2879,2025-12-25,Skin Care,Chronic Care,10293.87,52.54,1,4.6
+2880,2025-12-25,Heart Care,New Patient,6812.25,46.81,1,5.0
+2881,2025-12-25,Skin Care,Caregiver Order,6512.55,27.71,1,3.9
+2882,2025-12-25,Thyroid Care,Chronic Care,5527.28,23.47,1,3.3
+2883,2025-12-25,Asthma Care,Senior Citizen,7148.52,49.74,0,4.0
+2884,2025-12-26,Asthma Care,New Patient,7943.39,25.03,0,3.3
+2885,2025-12-26,Heart Care,Senior Citizen,2413.61,39.15,1,4.1
+2886,2025-12-26,Heart Care,Caregiver Order,5248.2,24.68,1,3.5
+2887,2025-12-26,Heart Care,Caregiver Order,6509.96,35.54,0,4.2
+2888,2025-12-26,Skin Care,Caregiver Order,10348.85,59.44,1,4.8
+2889,2025-12-26,Vitamins,Chronic Care,8525.42,43.13,1,5.0
+2890,2025-12-26,Skin Care,New Patient,5620.6,22.29,1,5.0
+2891,2025-12-26,Vitamins,New Patient,3461.46,18.7,1,4.5
+2892,2025-12-26,Diabetes Care,New Patient,2167.58,9.89,1,5.0
+2893,2025-12-26,Heart Care,New Patient,4212.78,21.29,0,4.2
+2894,2025-12-26,Diabetes Care,Chronic Care,2820.43,21.08,0,4.9
+2895,2025-12-27,Heart Care,Chronic Care,3120.2,16.97,0,3.9
+2896,2025-12-27,Asthma Care,Caregiver Order,3763.08,14.43,0,4.6
+2897,2025-12-27,Thyroid Care,Chronic Care,6492.56,17.36,0,3.7
+2898,2025-12-27,Diabetes Care,Senior Citizen,3796.09,18.31,0,3.8
+2899,2025-12-27,Thyroid Care,Senior Citizen,2133.34,2.74,0,5.0
+2900,2025-12-27,Thyroid Care,Caregiver Order,8216.01,43.88,0,4.0
+2901,2025-12-27,Skin Care,Caregiver Order,6141.01,28.07,1,3.9
+2902,2025-12-27,Skin Care,Chronic Care,3984.11,17.28,0,4.0
+2903,2025-12-28,Asthma Care,Caregiver Order,4873.76,32.49,1,4.2
+2904,2025-12-28,Vitamins,New Patient,7470.67,27.47,1,4.6
+2905,2025-12-28,Heart Care,Senior Citizen,3934.39,26.62,0,4.0
+2906,2025-12-28,Diabetes Care,Caregiver Order,3993.35,26.48,1,3.4
+2907,2025-12-28,Vitamins,Senior Citizen,9270.66,48.29,1,3.2
+2908,2025-12-28,Skin Care,Chronic Care,7825.22,40.87,1,4.5
+2909,2025-12-28,Skin Care,Caregiver Order,6503.27,42.47,0,4.2
+2910,2025-12-28,Thyroid Care,Caregiver Order,3494.69,34.63,1,4.3
+2911,2025-12-28,Vitamins,Chronic Care,4484.3,9.82,1,4.2
+2912,2025-12-28,Heart Care,Chronic Care,2447.94,30.52,0,4.2
+2913,2025-12-29,Thyroid Care,Senior Citizen,9493.56,17.5,1,4.1
+2914,2025-12-29,Vitamins,Caregiver Order,6744.24,27.99,1,4.0
+2915,2025-12-29,Heart Care,Senior Citizen,4101.22,32.0,1,4.5
+2916,2025-12-29,Thyroid Care,Chronic Care,1986.28,11.87,0,3.7
+2917,2025-12-29,Thyroid Care,Caregiver Order,3661.13,17.94,0,4.0
+2918,2025-12-29,Heart Care,Caregiver Order,3077.42,19.58,0,4.9
+2919,2025-12-29,Vitamins,Chronic Care,3992.04,44.51,1,4.1
+2920,2025-12-29,Thyroid Care,Senior Citizen,4662.68,35.96,1,4.5
+2921,2025-12-29,Heart Care,New Patient,4096.52,43.2,0,3.8
+2922,2025-12-29,Skin Care,Chronic Care,4600.14,17.01,1,3.4
+2923,2025-12-29,Diabetes Care,Caregiver Order,5430.42,27.33,1,3.7
+2924,2025-12-29,Asthma Care,Chronic Care,2791.67,22.5,0,3.9
+2925,2025-12-30,Heart Care,New Patient,2968.94,12.86,1,4.1
+2926,2025-12-30,Diabetes Care,Chronic Care,5324.51,62.5,0,2.9
+2927,2025-12-30,Diabetes Care,New Patient,1733.53,7.14,0,3.9
+2928,2025-12-30,Heart Care,New Patient,3175.9,26.17,1,4.3
+2929,2025-12-30,Asthma Care,New Patient,4514.9,22.4,0,3.4
+2930,2025-12-30,Thyroid Care,Senior Citizen,4735.55,27.88,0,2.8
+2931,2025-12-30,Diabetes Care,Caregiver Order,3868.38,27.92,1,4.0
+2932,2025-12-31,Thyroid Care,Senior Citizen,5051.92,25.16,0,4.6
+2933,2025-12-31,Asthma Care,Caregiver Order,2894.57,14.48,0,4.6
+2934,2025-12-31,Heart Care,New Patient,4218.42,26.06,1,3.3
+2935,2025-12-31,Asthma Care,Caregiver Order,3146.2,41.97,0,3.2
+2936,2025-12-31,Heart Care,Caregiver Order,4344.12,30.43,1,4.8
+2937,2025-12-31,Thyroid Care,Caregiver Order,5291.56,39.46,1,2.6
+2938,2025-12-31,Vitamins,Caregiver Order,5574.09,50.34,1,4.2
+2939,2025-12-31,Asthma Care,Senior Citizen,8463.76,49.02,1,3.6
+2940,2025-12-31,Skin Care,Chronic Care,4233.15,20.69,1,3.7
